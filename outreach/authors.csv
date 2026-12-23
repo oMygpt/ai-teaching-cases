@@ -1,0 +1,9 @@
+case_id,first_or_corresponding_author,paper_short,request,status,last_contact,note
+ATC-001,Education Endowment Foundation (evaluation team),EEF Aila lesson-planning trial,verify school/teacher counts (108/464 vs 86),未联系,,
+ATC-003,Kestin G. et al.,AI tutoring outperforms in-class active learning (Sci Rep 2025),system prompt from Supplementary Material 1,未联系,,
+ATC-007,Bastani H. et al.,Generative AI without guardrails can harm learning (PNAS 2025),GPT Tutor prompt (SI Appendix A.1) and reuse permission,未联系,,
+ATC-009,Tsinghua MAIC team,MAIC multi-agent classroom,verify user and interaction counts,未联系,,
+ATC-014,Nagaoka University of Technology team,LLM+TTS lesson video system,verify correlation coefficients and questionnaire N,未联系,,
+ATC-016,Li,GenAI-supported music lesson planning (Front Psychol 2026),full phase prompts and sample lesson plans,未联系,,
+ATC-018,Gallegos S.,Guidance Over Adoption (IZA DP 18513),course GPT configuration; Spanish originals of guidance emails,未联系,,
+ATC-019,Suranaree University of Technology team,Voluntary chatbot in pharmacology (KJME),system prompt from Supplement 3,未联系,,

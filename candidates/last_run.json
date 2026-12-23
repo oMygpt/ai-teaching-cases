@@ -1,0 +1,14 @@
+{
+  "fetch": "",
+  "screen": "",
+  "pool_added": 0,
+  "pool_total": 70,
+  "pool_high_pending": 26,
+  "gaps": [
+    "原始资料 非英语",
+    "学段 终身学习",
+    "实施者 普通任课教师",
+    "地区 中国（含港澳台）"
+  ],
+  "log": "candidates/logs/pipeline-20261223-230810.log"
+}

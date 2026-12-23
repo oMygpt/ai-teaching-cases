@@ -1,0 +1,61 @@
+name: 推荐案例线索 / Suggest a case
+description: 推荐一项值得收录的 AI 辅助教学实践或研究 / Suggest an AI-in-teaching practice or study for the collection
+title: "[线索 Lead] "
+labels: ["case-lead"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢推荐！案例卡只收**真实落地**、有**原始出处**、能核实的实践（见 [SCHEMA.md §6](https://github.com/oMygpt/ai-teaching-cases/blob/main/SCHEMA.md)）。如果是你自己的课堂尝试，请改用“实践笔记”。
+        Thanks! Case cards need a real implementation with a verifiable original source. For your own classroom attempt, please use "Practice note" instead.
+  - type: input
+    id: url
+    attributes:
+      label: 原始出处链接 / Link to the original source
+      description: 论文 DOI、报告或项目页面。请尽量给原文，不要给新闻转述。/ DOI, report or project page — the original, not news coverage.
+      placeholder: https://doi.org/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 谁、在哪里、用 AI 做了什么、结果如何（两三句即可）。/ Who, where, what they did with AI, and what happened.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 学段 / Stage
+      options: ["K12", "高校 / Higher education", "终身学习 / Lifelong learning", "不确定 / Not sure"]
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: 证据类型 / Evidence type
+      options:
+        - 随机对照试验 / RCT
+        - 准实验或对照评估 / Quasi-experiment
+        - 大规模运行数据 / Large-scale usage data
+        - 课程实证报告 / Course report
+        - 定性访谈或案例 / Qualitative
+        - 不确定 / Not sure
+  - type: input
+    id: language
+    attributes:
+      label: 原文语言 / Source language
+      description: 我们特别缺非英语原始资料。/ We especially need non-English sources.
+      placeholder: 例如：日语、西班牙语 / e.g. Japanese, Spanish
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得收录 / Why it matters for teachers
+      description: 对老师有什么启发？和已有模式或开放问题有关吗？/ What can teachers learn? Related to an existing pattern or open question?
+  - type: checkboxes
+    id: coi
+    attributes:
+      label: 利益声明 / Conflict of interest
+      options:
+        - label: 我是这项研究的作者或参与者 / I am an author or participant of this work
+        - label: 我与相关 AI 工具有商业关系 / I have a commercial relationship with the AI tool involved

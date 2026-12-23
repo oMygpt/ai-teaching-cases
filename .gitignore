@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 运行日志与抓取原文（可重新生成）
+candidates/logs/
+candidates/raw/*.jsonl
+
+# 网站构建产物（由 scripts/build_site.py 与 mkdocs 生成）
+_site_src/
+site/
+mkdocs.gen.yml

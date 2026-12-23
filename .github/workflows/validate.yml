@@ -1,0 +1,26 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: 校验案例卡、模式页与相对链接
+        run: python scripts/validate_cases.py
+      - name: 生成的索引与数据是否最新
+        run: |
+          python scripts/validate_cases.py --index
+          git diff --exit-code -- INDEX.md INDEX.en.md data/ README.md README.en.md docs/frameworks/unesco-ai-cft.md \
+            || { echo "::error::请在本地运行 python3 scripts/validate_cases.py --index 并提交生成的文件"; exit 1; }

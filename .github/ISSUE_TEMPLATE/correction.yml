@@ -1,0 +1,37 @@
+name: 纠错 / Report an error
+description: 案例卡、模式页或工具包中的事实错误、数字错误或失效链接 / A factual error, wrong number or broken link
+title: "[纠错 Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢！所有更正都会记录在对应页面的核查记录中，处理流程见 [docs/review-process.md](https://github.com/oMygpt/ai-teaching-cases/blob/main/docs/review-process.md)。
+        Thank you. Every correction is logged on the page's verification record.
+  - type: input
+    id: page
+    attributes:
+      label: 哪个页面 / Which page
+      placeholder: 例如 ATC-007 或 patterns/P02
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 哪里错了 / What is wrong
+      description: 请复制原句。/ Please quote the sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: 应该是什么，依据是什么 / What it should say, and your evidence
+      description: 请给出原文出处和页码。/ Please give the original source and page number.
+    validations:
+      required: true
+  - type: checkboxes
+    id: role
+    attributes:
+      label: 你的身份 / Your role
+      options:
+        - label: 我是原研究的作者 / I am an author of the original study

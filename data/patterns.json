@@ -1,0 +1,153 @@
+{
+ "schema_version": 3,
+ "license": "CC-BY-4.0",
+ "source": "https://github.com/oMygpt/ai-teaching-cases",
+ "count": 6,
+ "patterns": [
+  {
+   "id": "P01",
+   "title": "教会用法，而不只是给工具",
+   "title_en": "Teach how to use AI, not just give access",
+   "summary": "只开放 AI 工具、发链接或手册，学生往往不用或用错；把“怎么用”教给学生（可复制的提示词、课堂演示、教师在场引导），才看到学习收益。",
+   "summary_en": "Simply opening up an AI tool, sending a link or a manual, often leads to little or wrong use. Learning gains appeared when students were taught how to use it, with copy-paste prompts, in-class demos and teacher guidance.",
+   "cases": [
+    "ATC-018",
+    "ATC-008",
+    "ATC-019",
+    "ATC-013",
+    "ATC-001"
+   ],
+   "counter_cases": [
+    "ATC-005"
+   ],
+   "evidence_strength": "中等",
+   "stage_scope": [
+    "高校",
+    "K12",
+    "终身学习"
+   ],
+   "updated": "2026-12-23",
+   "path": "patterns/P01-teach-usage-not-just-access.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/patterns/P01-teach-usage-not-just-access.md"
+  },
+  {
+   "id": "P02",
+   "title": "护栏导师：给提示，不给答案",
+   "title_en": "Guardrailed tutor — hints, not answers",
+   "summary": "不加约束的聊天 AI 会被学生当作“答案机”，短期表现上升、独立表现下降；给 AI 加上“只给提示”的规则、标准解答和流程约束，至少能止损，配合完整的教学设计才看到明显收益。",
+   "summary_en": "Unconstrained chat AI gets used as an answer machine, raising short-term performance but lowering independent performance. Guardrails (hints only, reference solutions, enforced steps) at least prevent the harm, and clear gains appeared only alongside a full pedagogical design.",
+   "cases": [
+    "ATC-007",
+    "ATC-003",
+    "ATC-012",
+    "ATC-006",
+    "ATC-002"
+   ],
+   "counter_cases": [],
+   "evidence_strength": "较强",
+   "stage_scope": [
+    "K12",
+    "高校",
+    "终身学习"
+   ],
+   "updated": "2026-12-23",
+   "path": "patterns/P02-guardrailed-tutor-hints-not-answers.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/patterns/P02-guardrailed-tutor-hints-not-answers.md"
+  },
+  {
+   "id": "P03",
+   "title": "AI 模拟练习要配上结构化反馈",
+   "title_en": "Pair AI simulations with rubric-based feedback",
+   "summary": "让 AI 扮演病人等角色供学生练习时，每轮结束后按评分量表给出具体反馈，是看到学习收益的关键；只对话、不反馈，收益不明显。",
+   "summary_en": "When AI plays a role (such as a patient) for students to practise with, rubric-based feedback after each round is what produced learning gains. Conversation without feedback showed no clear benefit.",
+   "cases": [
+    "ATC-011",
+    "ATC-010"
+   ],
+   "counter_cases": [],
+   "evidence_strength": "初步",
+   "stage_scope": [
+    "高校"
+   ],
+   "updated": "2026-12-23",
+   "path": "patterns/P03-simulation-plus-structured-feedback.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/patterns/P03-simulation-plus-structured-feedback.md"
+  },
+  {
+   "id": "P04",
+   "title": "AI 出初稿，教师做本土化与把关",
+   "title_en": "AI drafts, the teacher localises and checks",
+   "summary": "AI 能节省备课时间、让教案结构更完整，但创意、本地情境和关键数据的正确性仍要靠教师；最有效的分工是按环节使用 AI，再由教师改写与核查。",
+   "summary_en": "AI can save planning time and produce more complete lesson structures, but creativity, local context and the correctness of key figures still depend on the teacher. The most effective split is to use AI phase by phase, then have the teacher rewrite and check.",
+   "cases": [
+    "ATC-001",
+    "ATC-017",
+    "ATC-015",
+    "ATC-014",
+    "ATC-016"
+   ],
+   "counter_cases": [],
+   "evidence_strength": "中等",
+   "stage_scope": [
+    "K12",
+    "高校"
+   ],
+   "updated": "2026-12-23",
+   "path": "patterns/P04-ai-drafts-teacher-localizes.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/patterns/P04-ai-drafts-teacher-localizes.md"
+  },
+  {
+   "id": "P05",
+   "title": "撤掉 AI 再测一次",
+   "title_en": "Test again without the AI",
+   "summary": "学生借助 AI 完成的练习和作业成绩，会高估他们真正学会的东西；判断 AI 是否帮助了学习，要在不能用 AI 的条件下检测，并把满意度、使用量和学习效果分开看。",
+   "summary_en": "Scores on practice and homework done with AI overstate what students have actually learned. To judge whether AI helped learning, test without AI access, and keep satisfaction, usage and learning separate.",
+   "cases": [
+    "ATC-007",
+    "ATC-012",
+    "ATC-003",
+    "ATC-008",
+    "ATC-019"
+   ],
+   "counter_cases": [
+    "ATC-009",
+    "ATC-014",
+    "ATC-005"
+   ],
+   "evidence_strength": "较强",
+   "stage_scope": [
+    "K12",
+    "高校",
+    "终身学习"
+   ],
+   "updated": "2026-12-23",
+   "path": "patterns/P05-test-without-ai.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/patterns/P05-test-without-ai.md"
+  },
+  {
+   "id": "P06",
+   "title": "把 AI 对话记录当作学情数据",
+   "title_en": "Treat AI chat logs as learning data",
+   "summary": "学生与 AI 的对话记录能告诉教师学生卡在哪里、是否在索要答案、到底有没有在用；定期抽看并归类，比问卷更真实。",
+   "summary_en": "Student–AI chat logs show teachers where students get stuck, whether they are asking for answers, and whether they use the tool at all. Regular sampling and coding is more truthful than a survey.",
+   "cases": [
+    "ATC-004",
+    "ATC-006",
+    "ATC-009",
+    "ATC-019",
+    "ATC-007",
+    "ATC-002"
+   ],
+   "counter_cases": [],
+   "evidence_strength": "初步",
+   "stage_scope": [
+    "K12",
+    "高校",
+    "终身学习"
+   ],
+   "updated": "2026-12-23",
+   "path": "patterns/P06-chat-logs-as-learning-data.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/patterns/P06-chat-logs-as-learning-data.md"
+  }
+ ]
+}

@@ -1,0 +1,1966 @@
+{
+ "schema_version": 3,
+ "license": "CC-BY-4.0",
+ "source": "https://github.com/oMygpt/ai-teaching-cases",
+ "count": 19,
+ "cases": [
+  {
+   "id": "ATC-001",
+   "title": "英国 Oak National Academy 的 AI 备课助手 Aila：EEF 随机对照试验显示小学教师备课时间减少约四分之一，但使用意愿参差",
+   "title_en": "AI tool reduced primary teachers’ lesson planning time by a quarter, but views on the tool were mixed (EEF evaluation of Aila)",
+   "stage": "K12",
+   "perspective": "教",
+   "ai_role": "备课与教学设计助手",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "小学全科（Key Stage 2）备课",
+   "country_region": "英国",
+   "location": "英国·108 所小学（具体地区出处未披露）·评估方为英国教育基金会（EEF）与国家教育研究基金会（NFER），工具由 Oak National Academy 开发",
+   "time_window": "2025 年秋季学期，持续 10 周；评估结果于 2026-10-06 发布",
+   "participants": "教授 Key Stage 2（7–11 岁）的小学教师；评估方 EEF 委托 NFER 执行",
+   "scale_coverage": "464 名教师、108 所学校，为期 10 周",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "英国教育基金会（EEF）委托国家教育研究基金会（NFER）评估；工具由 Oak National Academy 开发",
+   "tools_models": [
+    "Aila（Oak National Academy 的 AI 备课助手，基于国家课程对齐内容）"
+   ],
+   "stage_of_activity": [
+    "备课",
+    "教学资源制作"
+   ],
+   "reusability": "高",
+   "subject_area": "跨学科或通用",
+   "model_era": "出处未披露",
+   "evidence_detail": {
+    "sample_n": 464,
+    "sample_unit": "教师",
+    "duration": "10 周",
+    "implementer": "任课教师",
+    "outcome_types": [
+     "教师工作量",
+     "作品质量评分",
+     "自评与满意度"
+    ],
+    "tested_without_ai": "不适用",
+    "independent_evaluation": "是"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "低",
+    "class_size": "教师个人使用",
+    "teacher_prep": "低"
+   },
+   "unesco_cft": [
+    "3.2 Application skills",
+    "4.1 AI-assisted teaching"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-22",
+   "source_urls": [
+    "https://educationendowmentfoundation.org.uk/news/ai-tool-reduced-primary-teachers-lesson-planning-time-by-a-quarter-but-views-on-the-tool-were-mixed",
+    "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/aila-teacher-choices-trial",
+    "https://labs.thenational.academy/"
+   ],
+   "tags": [
+    "教师减负",
+    "AI备课",
+    "随机对照试验",
+    "小学",
+    "采纳率"
+   ],
+   "status": "待复核",
+   "evidence_score": 5,
+   "quick_card_zh": {
+    "做了什么": "英格兰 KS2 小学教师用 Oak National Academy 免费的 AI 备课助手 Aila 从零备课，一次生成教案、幻灯片、小测和练习纸；EEF 委托 NFER 做了 10 周的随机对照评估。",
+    "效果如何": "用 Aila 的教师每周备课约 2.5 小时，对照组约 3 小时 19 分钟，节省约 49 分钟（约 24%），质量评估未发现下降；但使用量随时间下降，不到五分之一的教师认为它实质改变了自己的教学。",
+    "我可以怎么试": "【推论】先拿它备你最不熟悉的主题或新课，把省下的时间用来按自己学生的情况改编；熟悉的课继续改编已有的好教案。",
+    "需要准备": "教师账号、一份你认可的课程标准或优质资源作为依据（Aila 对齐的是英格兰国家课程）、逐份审阅的时间。",
+    "最大的坑": "只发工具不会带来持续使用，10 周内使用量一直在下降。"
+   },
+   "quick_card_en": {
+    "What they did": "Primary (Key Stage 2) teachers in England used Aila, Oak National Academy's free AI lesson assistant, to plan lessons from scratch (lesson plan, slides, quizzes, worksheet). EEF commissioned NFER to run a 10-week randomised trial.",
+    "What happened": "Aila users spent about 2.5 hours a week on planning versus about 3 hours 19 minutes in the comparison group, saving about 49 minutes (about 24%), with no drop in assessed quality. Use declined over time, and fewer than one in five teachers said it materially changed their teaching.",
+    "Try it yourself": "Start with the topics you know least or brand-new lessons, and spend the time saved adapting the output to your own class. Keep adapting your existing good plans for familiar lessons.",
+    "What you need": "A teacher account, a curriculum or resource base you trust (Aila is aligned to England's national curriculum), and time to review every output.",
+    "Biggest pitfall": "Handing teachers a tool does not create lasting use; usage kept falling over the 10 weeks."
+   },
+   "followup_due": "2027-12-22",
+   "path": "cases/k12/001-uk-eef-aila-lesson-planning-rct.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/k12/001-uk-eef-aila-lesson-planning-rct.md",
+   "en": {
+    "stage": "K-12",
+    "perspective": "Teaching",
+    "ai_role": "Lesson-planning assistant",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Cross-curricular / general",
+    "country_region": "United Kingdom",
+    "model_era": "Not disclosed",
+    "cost_access": "Free tools are enough",
+    "implementer": "Classroom teacher",
+    "tested_without_ai": "N/A"
+   }
+  },
+  {
+   "id": "ATC-002",
+   "title": "新加坡 Northoaks Primary School 在 SLS 中使用学习助手与批注反馈助手：在教师引导下让小学生有辨别地使用 AI",
+   "title_en": "How primary schools are developing students into discerning, responsible users of AI (Schoolbag, Singapore MOE)",
+   "stage": "K12",
+   "perspective": "教与学",
+   "ai_role": "苏格拉底式导师",
+   "deployment_mode": "政府或学校平台内置",
+   "evidence_level": "定性访谈与一线案例",
+   "subject": "科学（小五“植物繁殖”）、英语写作反馈",
+   "country_region": "新加坡",
+   "location": "新加坡·Northoaks Primary School·平台为新加坡教育部 Student Learning Space（SLS）",
+   "time_window": "出处未披露具体实施学期；报道发布于 2026-07-10",
+   "participants": "Northoaks Primary School 小学生（报道举例为小五科学课）；受访教师为 ICT 主任兼英语教师 Ms Thuhaila Sainy、副校长 Mr John Ow",
+   "scale_coverage": "1 所小学的课堂实践；参与学生人数、班级数出处未披露",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "新加坡 Northoaks Primary School；平台为教育部 Student Learning Space（SLS）",
+   "tools_models": [
+    "SLS Learning Assistant（LEA，校内称为 SALiS）",
+    "SLS Annotated Feedback Assistant（AFA，批注式反馈助手）"
+   ],
+   "stage_of_activity": [
+    "课堂探究任务",
+    "写作反馈与修改",
+    "AI 素养教育"
+   ],
+   "reusability": "中",
+   "subject_area": "跨学科或通用",
+   "model_era": "出处未披露",
+   "evidence_detail": {
+    "sample_n": null,
+    "sample_unit": "学生",
+    "duration": "出处未披露",
+    "implementer": "任课教师",
+    "outcome_types": [
+     "定性访谈与观察"
+    ],
+    "tested_without_ai": "否",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需机构平台或定制开发",
+    "resource_level": "中",
+    "class_size": "出处未披露",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "1.1 Human agency",
+    "2.2 Safe and responsible use",
+    "4.2 AI–pedagogy integration"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://www.schoolbag.edu.sg/story/w-primary-schools-are-developing-students-into-discerning-responsible-users-of-ai/",
+    "https://www.learning.moe.edu.sg/teachers/teaching-and-learning-on-sls/aied-features/"
+   ],
+   "tags": [
+    "小学",
+    "苏格拉底式提问",
+    "AI反馈",
+    "AI素养",
+    "教师监管"
+   ],
+   "status": "已更新",
+   "evidence_score": 0,
+   "quick_card_zh": {
+    "做了什么": "新加坡 Northoaks 小学在教育部学习平台 SLS 里用学生学习助手（LEA）上科学探究课，用批注反馈助手（AFA）做写作反馈；教师限制学生与 AI 的互动次数、查看对话记录，让 AI 提问引导而不是直接给答案。",
+    "效果如何": "只有教师访谈和课堂观察（定性证据）：教师认为学生更会批判性思考，能提出超出课本的方案。没有成绩数据。",
+    "我可以怎么试": "【推论】在你用的平台或通用工具里写明“只提问、每次只给一层提示”，限定每个学生的对话轮数，课后抽看对话记录，并和学生一起讨论 AI 哪里答错了。",
+    "需要准备": "能设互动上限、能查看对话记录的平台；一节配套的 AI 素养小课（AI 会出错、不要分享个人信息）。",
+    "最大的坑": "证据只来自单校的教师陈述；任务设计和课堂监督对教师要求不低。"
+   },
+   "quick_card_en": {
+    "What they did": "Northoaks Primary School in Singapore used two AI features of the national Student Learning Space (SLS): a Learning Assistant (LEA) for science inquiry and an Annotated Feedback Assistant (AFA) for writing feedback. Teachers capped the number of student–AI interactions, read the chat logs, and set the AI to prompt thinking rather than give answers.",
+    "What happened": "Evidence is qualitative only (teacher interviews and classroom observation). Teachers report that students thought more critically and proposed solutions beyond the textbook. No achievement data.",
+    "Try it yourself": "In whatever platform or tool you use, instruct the AI to \"only ask questions and give one hint at a time\", cap the number of turns per student, sample the chat logs after class, and discuss with students where the AI got things wrong.",
+    "What you need": "A platform that can cap interactions and show chat logs, plus a short AI-literacy lesson (AI can be wrong; do not share personal information).",
+    "Biggest pitfall": "The evidence is one school's teacher accounts, and the approach demands careful task design and close supervision."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/k12/002-sg-northoaks-primary-sls-ai-assistants.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/k12/002-sg-northoaks-primary-sls-ai-assistants.md",
+   "en": {
+    "stage": "K-12",
+    "perspective": "Teaching & learning",
+    "ai_role": "Socratic tutor",
+    "deployment_mode": "Built into a government/school platform",
+    "evidence_level": "Qualitative / practitioner account",
+    "subject_area": "Cross-curricular / general",
+    "country_region": "Singapore",
+    "model_era": "Not disclosed",
+    "cost_access": "Needs an institutional platform or custom build",
+    "implementer": "Classroom teacher",
+    "tested_without_ai": "No"
+   }
+  },
+  {
+   "id": "ATC-003",
+   "title": "哈佛大学 PS2 物理课 AI 导师随机交叉试验：按教学最佳实践设计的 AI 导师让学生学得更多、用时更少",
+   "title_en": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting (Kestin et al., Scientific Reports, 2025)",
+   "stage": "高校",
+   "perspective": "学",
+   "ai_role": "苏格拉底式导师",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "物理（生命科学方向的大学物理导论）",
+   "country_region": "美国",
+   "location": "美国·马萨诸塞州剑桥·哈佛大学物理系 Physical Sciences 2（PS2）课程",
+   "time_window": "2023 年秋季学期第 9、10 周；论文发表于 2025 年",
+   "participants": "PS2 课程本科生；研究者 Greg Kestin、Kelly Miller 等（哈佛大学物理系与工程与应用科学学院）",
+   "scale_coverage": "课程共 233 名学生，194 名符合纳入条件；两周、两个主题（表面张力、流体流动）",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "哈佛大学物理系，Physical Sciences 2（PS2）课程",
+   "tools_models": [
+    "GPT-4",
+    "课程团队自研的 AI 导师平台（按题目组织的结构化课程）"
+   ],
+   "stage_of_activity": [
+    "课前/居家自学新内容",
+    "概念理解与习题练习",
+    "即时个性化反馈"
+   ],
+   "reusability": "高",
+   "subject_area": "自然科学",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 194,
+    "sample_unit": "学生",
+    "duration": "2 周（每周 1 个主题，交叉设计）",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "客观学业成绩",
+     "自评与满意度"
+    ],
+    "tested_without_ai": "是",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需机构平台或定制开发",
+    "resource_level": "中",
+    "class_size": "大班或大规模（>60 人）",
+    "teacher_prep": "高"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "4.3 AI-enhanced pedagogical transformation"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://www.nature.com/articles/s41598-025-97652-6",
+    "https://github.com/HarvardAItutor/Study-Data-v4"
+   ],
+   "tags": [
+    "AI导师",
+    "随机对照试验",
+    "交叉设计",
+    "主动学习",
+    "提示词设计",
+    "自定进度"
+   ],
+   "status": "已更新",
+   "evidence_score": 5,
+   "quick_card_zh": {
+    "做了什么": "哈佛大学物理导论课（PS2）把一节课换成按教学原则设计的 GPT-4 导师：学生在家逐题逐步与 AI 对话学习，与课堂同伴教学法做交叉随机对照，共两周、两个主题。",
+    "效果如何": "AI 组后测中位数 4.5，课堂主动学习组 3.5，学习增益是后者的两倍多；分位数回归估计效应量 0.73–1.3 SD；AI 组用时中位数 49 分钟，投入度和动机自评也更高。",
+    "我可以怎么试": "【推论】挑一个学生第一次接触的难点，把题目拆成小步，在提示词里放进你写好的完整分步解答，让 AI 只引导、不代答，作为课前预习；课上时间留给更高阶的讨论。",
+    "需要准备": "每道题的分步解答和系统提示词、能按步骤推进的平台；作者称逐题准备需要几天，平台开发用了几个月。",
+    "最大的坑": "光靠提示词控制不住多步骤题的顺序，AI 会跳步；准确性依赖教师预先写好的答案。"
+   },
+   "quick_card_en": {
+    "What they did": "Harvard's introductory physics course (PS2) replaced one class session with a GPT-4 tutor built on pedagogical best practices. Students worked through problems step by step at home, compared with in-class peer instruction in a two-week randomised crossover trial covering two topics.",
+    "What happened": "Median post-test was 4.5 for the AI group versus 3.5 for in-class active learning, more than double the learning gain. Quantile regression put the effect at 0.73–1.3 SD. AI students spent a median of 49 minutes and reported higher engagement and motivation.",
+    "Try it yourself": "Pick a topic students meet for the first time, break problems into small steps, paste your full worked solution into the prompt, and have the AI guide rather than answer as pre-class work. Use class time for higher-order discussion.",
+    "What you need": "A step-by-step solution and system prompt for each problem, and a platform that enforces the step order. The authors report days of preparation per problem set and months of platform development.",
+    "Biggest pitfall": "A system prompt alone could not keep multi-part problems in sequence, and accuracy depended on teacher-written solutions."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/003-us-harvard-ps2-ai-tutor-rct.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/003-us-harvard-ps2-ai-tutor-rct.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Learning",
+    "ai_role": "Socratic tutor",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Science",
+    "country_region": "United States",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs an institutional platform or custom build",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "Yes"
+   }
+  },
+  {
+   "id": "ATC-004",
+   "title": "悉尼大学一年级生物课的三个 Cogniti 定制 AI 助手：苏格拉底式辅导与提交前写作反馈",
+   "title_en": "Navigating biology with AI: Transforming first-year learning with Socratic tutoring and improved feedback (Teaching@Sydney)",
+   "stage": "高校",
+   "perspective": "教与学",
+   "ai_role": "反馈与批改助手",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "系统化课程实证报告",
+   "subject": "生物学（一年级）与科学报告写作",
+   "country_region": "澳大利亚",
+   "location": "澳大利亚·新南威尔士州悉尼·悉尼大学一年级生物课程",
+   "time_window": "2024 年（具体学期出处未披露）；实践文章发布于 2025-02-25",
+   "participants": "一年级生物课学生；课程教学团队",
+   "scale_coverage": "约 1,500 名学生；三个智能体合计数千次对话，其中 Scientific Writing Assistant 1,500 次对话、720 名独立用户",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "悉尼大学一年级生物课程团队；使用悉尼大学开发的 Cogniti 平台",
+   "tools_models": [
+    "Cogniti（教师可自定义系统指令与资料的 AI 智能体平台）",
+    "GPT-4（Cogniti 可调用的大语言模型之一）"
+   ],
+   "stage_of_activity": [
+    "课程答疑",
+    "苏格拉底式辅导与自测",
+    "科学报告提交前反馈",
+    "学情分析（对话记录分析）"
+   ],
+   "reusability": "高",
+   "subject_area": "自然科学",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 1500,
+    "sample_unit": "学生（课程规模）",
+    "duration": "1 个学期",
+    "implementer": "任课教师",
+    "outcome_types": [
+     "行为与使用数据",
+     "客观学业成绩",
+     "定性访谈与观察"
+    ],
+    "tested_without_ai": "否",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需机构平台或定制开发",
+    "resource_level": "中",
+    "class_size": "大班或大规模（>60 人）",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "2.2 Safe and responsible use"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://educational-innovation.sydney.edu.au/teaching@sydney/navigating-biology-with-ai-transforming-first-year-learning-with-socratic-tutoring-and-improved-feedback/",
+    "https://www.sydney.edu.au/news-opinion/news/2024/11/27/university-of-sydney-ai-assessment-policy.html"
+   ],
+   "tags": [
+    "定制AI智能体",
+    "Cogniti",
+    "苏格拉底式辅导",
+    "写作反馈",
+    "大班教学",
+    "数据隐私顾虑"
+   ],
+   "status": "已更新",
+   "evidence_score": 2,
+   "quick_card_zh": {
+    "做了什么": "悉尼大学一年级生物课（约 1,500 人）在 Cogniti 平台上搭了三个分工明确的 AI 助手：课程答疑、苏格拉底式导师兼出自测题、按评分标准给科学报告草稿即时反馈。",
+    "效果如何": "一学期内三个助手共有数千次对话（写作助手 1,500 次、720 名独立用户）；团队观察到用写作助手的学生报告得分更高，但没有给出具体分数或统计检验，且使用是自选的。",
+    "我可以怎么试": "【推论】把作业说明、评分标准和一两份优秀反馈示例交给 AI，做一个“提交前自查”助手；学期初演示一次怎么用、它会错在哪，再定期翻看对话记录找出学生普遍卡住的地方。",
+    "需要准备": "可上传指令和资料的定制平台（或通用模型的自定义助手）、评分标准、优秀反馈示例；说明数据如何处理。",
+    "最大的坑": "部分学生担心反馈不准、担心隐私而不敢用；需要在学期初就讲清楚工具设计和数据处理。"
+   },
+   "quick_card_en": {
+    "What they did": "A first-year biology course at the University of Sydney (about 1,500 students) built three AI agents on the Cogniti platform: a course helper, a Socratic tutor that also generates self-test MCQs, and a writing assistant that gives instant rubric-based feedback on draft science reports.",
+    "What happened": "The agents logged thousands of conversations in one semester (the writing assistant had 1,500 conversations from 720 unique users). The team observed higher report scores among writing-assistant users, but gave no figures or statistical tests, and use was self-selected.",
+    "Try it yourself": "Give an AI your assignment brief, rubric and one or two examples of good feedback to build a \"check before you submit\" assistant. Demonstrate it, including its failure modes, at the start of term, and review the chat logs periodically to see where students get stuck.",
+    "What you need": "A platform that accepts custom instructions and materials (or a custom assistant in a general model), a rubric, good feedback examples, and a clear statement of how data are handled.",
+    "Biggest pitfall": "Some students avoided the tool over doubts about feedback accuracy and privacy. Explain the design and data handling up front."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/004-au-sydney-biology-cogniti-agents.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/004-au-sydney-biology-cogniti-agents.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Teaching & learning",
+    "ai_role": "Feedback & marking assistant",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Systematic course report",
+    "subject_area": "Science",
+    "country_region": "Australia",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs an institutional platform or custom build",
+    "implementer": "Classroom teacher",
+    "tested_without_ai": "No"
+   }
+  },
+  {
+   "id": "ATC-005",
+   "title": "成人自学者用 ChatGPT 进行自主在线语言学习：276 份问卷与 11 个访谈揭示的用法、效果与局限",
+   "title_en": "Exploring the Utility of ChatGPT for Self-Directed Online Language Learning (Li, Wang & Bonk, Online Learning, 2024)",
+   "stage": "终身学习",
+   "perspective": "学",
+   "ai_role": "个性化练习与自学伴侣",
+   "deployment_mode": "通用大模型+教师设计工作流",
+   "evidence_level": "定性访谈与一线案例",
+   "subject": "外语学习（受访者以西班牙语学习者为主，也有葡萄牙语、希伯来语等）",
+   "country_region": "美国",
+   "location": "美国·线上·课堂外的成人自主语言学习者（研究者来自印第安纳大学伯明顿分校与科尔比学院）",
+   "time_window": "数据采集具体时间出处未披露；论文发表于 2024 年（Online Learning 28(3)）",
+   "participants": "美国的成人语言学习者（访谈志愿者以在人生较晚阶段继续或重返学习的非传统学习者为主）；研究者 Li, Z., Wang, C., & Bonk, C. J.",
+   "scale_coverage": "276 份问卷、11 个一对一访谈",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "美国的自主语言学习者（课堂外、非正式学习场景）；研究者来自印第安纳大学伯明顿分校与科尔比学院",
+   "tools_models": [
+    "ChatGPT",
+    "配合使用：Duolingo、Google 翻译、词典、练习册等"
+   ],
+   "stage_of_activity": [
+    "自主练习（对话、翻译、语法解释）",
+    "学习计划与时间管理",
+    "自我监控与信息核验"
+   ],
+   "reusability": "高",
+   "subject_area": "语言与读写",
+   "model_era": "出处未披露",
+   "evidence_detail": {
+    "sample_n": 276,
+    "sample_unit": "成人学习者（问卷）",
+    "duration": "出处未披露",
+    "implementer": "学习者自主",
+    "outcome_types": [
+     "自评与满意度",
+     "定性访谈与观察"
+    ],
+    "tested_without_ai": "否",
+    "independent_evaluation": "是"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "低",
+    "class_size": "个人自学",
+    "teacher_prep": "低"
+   },
+   "unesco_cft": [
+    "4.1 AI-assisted teaching",
+    "1.1 Human agency"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://olj.onlinelearningconsortium.org/index.php/olj/article/view/4497",
+    "https://files.eric.ed.gov/fulltext/EJ1446866.pdf"
+   ],
+   "tags": [
+    "成人学习",
+    "自主学习",
+    "语言学习",
+    "ChatGPT",
+    "混合方法研究",
+    "信息核验"
+   ],
+   "status": "已更新",
+   "evidence_score": 1,
+   "quick_card_zh": {
+    "做了什么": "美国研究者调查了用 ChatGPT 自学外语的成人（以西班牙语学习者为主），收回 276 份问卷、做了 11 个访谈。学习者把 ChatGPT 与 Duolingo、翻译工具、词典、练习册搭配使用。",
+    "效果如何": "83% 的受访者（28.99% 非常同意、54.35% 有些同意）认为 ChatGPT 提高了自己的目标语言知识。这是自陈感知，没有客观的语言能力测试。",
+    "我可以怎么试": "【推论】给成人学员一套固定的周流程：用 AI 做对话和追问，用词典或翻译工具核对，再用 AI 之外的小测记录进度。",
+    "需要准备": "免费的通用聊天工具、一份“提问 + 核验”清单、AI 之外的测验或练习册。",
+    "最大的坑": "同一个问题问几次答案会不同；ChatGPT 本身不给进度度量，单靠它撑不起自我监控。"
+   },
+   "quick_card_en": {
+    "What they did": "US researchers surveyed adults teaching themselves a foreign language with ChatGPT (mostly Spanish learners): 276 questionnaires and 11 interviews. Learners combined ChatGPT with Duolingo, translation tools, dictionaries and workbooks.",
+    "What happened": "83% of respondents (28.99% strongly agree, 54.35% somewhat agree) said ChatGPT improved their knowledge of the target language. This is self-reported perception; there was no objective proficiency test.",
+    "Try it yourself": "Give adult learners a fixed weekly routine: AI for conversation and follow-up questions, a dictionary or translator to check, and a non-AI quiz to track progress.",
+    "What you need": "A free general chatbot, a one-page \"ask well, then verify\" checklist, and quizzes or workbooks outside the AI.",
+    "Biggest pitfall": "The same question can get different answers, and ChatGPT gives no progress measures, so it cannot carry self-monitoring on its own."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/lifelong/005-us-self-directed-language-learning-chatgpt.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/lifelong/005-us-self-directed-language-learning-chatgpt.md",
+   "en": {
+    "stage": "Lifelong learning",
+    "perspective": "Learning",
+    "ai_role": "Personalised practice & study companion",
+    "deployment_mode": "General-purpose model + teacher-designed workflow",
+    "evidence_level": "Qualitative / practitioner account",
+    "subject_area": "Language & literacy",
+    "country_region": "United States",
+    "model_era": "Not disclosed",
+    "cost_access": "Free tools are enough",
+    "implementer": "Learners on their own",
+    "tested_without_ai": "No"
+   }
+  },
+  {
+   "id": "ATC-006",
+   "title": "哈佛 CS50（含大规模开放在线课程）的 AI 助教 CS50 Duck：从“直接给答案”到像人类助教一样引导，以及教学团队的持续评估改进",
+   "title_en": "Improving AI in CS50: Leveraging Human Feedback for Better Learning (Liu et al., SIGCSE TS 2025)",
+   "stage": "终身学习",
+   "perspective": "教与学",
+   "ai_role": "助教与答疑分流",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "大规模运行数据分析",
+   "subject": "编程（计算机科学入门）",
+   "country_region": "美国",
+   "location": "美国·马萨诸塞州剑桥·哈佛大学 CS50 课程（同时面向校内学生与通过开放在线课程自学的全球学习者）",
+   "time_window": "2023 年开发部署（夏季 70 名学生测试，秋季扩展）；运行数据截至 2024 年 11 月中旬；助教评估在 2024 年夏与 2024 年秋；论文发表于 SIGCSE TS 2025",
+   "participants": "哈佛校内学生与开放在线课程的全球学习者；CS50 助教（含哈佛和耶鲁的在任助教）；CS50 课程团队（David J. Malan 等）",
+   "scale_coverage": "截至 2024 年 11 月中旬约 211,000 名学生使用过 duck，累计 1,000 万次提问；2024 年夏 29 名助教完成 1,309 次比较，2024 年秋 72 名助教完成 480 次比较",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "哈佛大学 CS50 课程团队（David J. Malan 等）；CS50 同时面向校内学生与通过开放在线课程自学的全球学习者",
+   "tools_models": [
+    "CS50 Duck（CS50.ai 后端）",
+    "GPT-4 / GPT-4o / GPT-4o-mini（含微调）",
+    "检索增强生成（RAG，基于课程讲义字幕）",
+    "Ed 讨论区上的 duck、VS Code 代码解释与风格建议扩展"
+   ],
+   "stage_of_activity": [
+    "编程答疑",
+    "调试引导",
+    "代码解释与风格建议",
+    "AI 助教质量评估与迭代"
+   ],
+   "reusability": "高",
+   "subject_area": "计算机与编程",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 211000,
+    "sample_unit": "学生（使用者）",
+    "duration": "2023 年至 2024 年 11 月",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "行为与使用数据",
+     "作品质量评分"
+    ],
+    "tested_without_ai": "否",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需机构平台或定制开发",
+    "resource_level": "高",
+    "class_size": "大规模开放课程",
+    "teacher_prep": "高"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "3.3 Creating with AI",
+    "5.2 AI to enhance organizational learning"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://cs.harvard.edu/malan/publications/fp0627-liu.pdf",
+    "https://seas.harvard.edu/news/quacking-computer-programming",
+    "https://cs50.ai/"
+   ],
+   "tags": [
+    "AI助教",
+    "编程学习",
+    "开放在线课程",
+    "提示词",
+    "微调",
+    "人在回路评估",
+    "直接给答案"
+   ],
+   "status": "已更新",
+   "evidence_score": 2,
+   "quick_card_zh": {
+    "做了什么": "哈佛 CS50（含开放在线课程）为学生提供全天候 AI 助教 CS50 Duck，设定教学护栏“引导而不代答”，并用检索增强（RAG）基于课程讲义回答；截至 2024 年 11 月约 21.1 万名学生用过，累计 1,000 万次提问。",
+    "效果如何": "分析发现 22% 的回复含代码块，换用 GPT-4o 后代码块反而增多；团队让助教对新旧回答做成对比较，约 60% 的情况下助教更偏好少样本提示版或微调版。论文没有报告学生成绩变化。",
+    "我可以怎么试": "【推论】每月抽 20–50 条真实学生提问，让两三位助教或同事比较 AI 回答“是在引导还是在代答”，据此修改提示词；每次换模型都重测一遍。",
+    "需要准备": "可记录对话的平台、熟悉课程的助教、几十条高质量师生对话示例；论文报告人均成本约每生每年 1.50 美元。",
+    "最大的坑": "系统提示词写得太长（近 1,000 token）时规则会被“稀释”，AI 仍会给出稍改即可交的答案；模型升级可能悄悄让行为退步。"
+   },
+   "quick_card_en": {
+    "What they did": "Harvard's CS50 (including its open online course) gives students a 24/7 AI teaching assistant, the CS50 Duck, with pedagogical guardrails (\"guide, don't solve\") and retrieval over lecture transcripts. By mid-November 2024 about 211,000 students had used it, asking 10 million questions.",
+    "What happened": "22% of responses contained code blocks, and switching to GPT-4o unexpectedly increased this. Teaching assistants compared old and new responses side by side and preferred the few-shot or fine-tuned versions about 60% of the time. The paper reports no student achievement outcomes.",
+    "Try it yourself": "Each month, sample 20–50 real student questions and have two or three TAs or colleagues judge whether the AI guides or gives away the answer, then revise your prompt. Re-test whenever the model changes.",
+    "What you need": "A platform that logs conversations, TAs who know the course, and a few dozen high-quality tutor–student dialogue examples. The paper reports an average cost of about USD 1.50 per student per year.",
+    "Biggest pitfall": "Long system prompts (close to 1,000 tokens) \"dilute\" the rules, so the AI still produced near-complete solutions, and a model upgrade can silently make behaviour worse."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/lifelong/006-us-cs50-duck-ai-teaching-assistant.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/lifelong/006-us-cs50-duck-ai-teaching-assistant.md",
+   "en": {
+    "stage": "Lifelong learning",
+    "perspective": "Teaching & learning",
+    "ai_role": "Teaching assistant & Q&A triage",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Large-scale usage data",
+    "subject_area": "Computing & programming",
+    "country_region": "United States",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs an institutional platform or custom build",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "No"
+   }
+  },
+  {
+   "id": "ATC-007",
+   "title": "土耳其高中数学课堂 GPT-4 导师随机对照试验：无护栏的 GPT Base 让练习成绩提高 48%，但撤掉 AI 后的考试成绩比对照组低 17%；带护栏的 GPT Tutor 基本消除了这一下降",
+   "title_en": "Generative AI without guardrails can harm learning: Evidence from high school mathematics (Bastani et al., PNAS, 2025)",
+   "stage": "K12",
+   "perspective": "学",
+   "ai_role": "苏格拉底式导师",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "数学（组合、数列等，约占学期数学课程的 15%）",
+   "country_region": "土耳其",
+   "location": "土耳其·安卡拉（论文致谢合作学校为 TED Ankara Koleji）·一所大型高中",
+   "time_window": "2023–2024 学年秋季学期；论文 2025-06-25 在线发表于 PNAS",
+   "participants": "9、10、11 年级高中生；授课数学教师与现场工作人员；宾夕法尼亚大学研究团队（Hamsa Bastani、Osbert Bastani、Alp Sungu 等）与合作学校",
+   "scale_coverage": "约 50 个班级、近 1,000 名学生；4 次 90 分钟实验课；共 57 道练习题",
+   "language": "英语（论文语言；课堂授课语言出处未单独说明）",
+   "source_language": "英语",
+   "institution_or_role": "宾夕法尼亚大学沃顿商学院等研究团队与土耳其一所大型高中合作开展的现场随机对照试验",
+   "tools_models": [
+    "GPT-4（OpenAI）",
+    "研究团队定制的数学辅导程序：GPT Base（模仿 ChatGPT 的普通对话界面）与 GPT Tutor（加入教师设计护栏）"
+   ],
+   "stage_of_activity": [
+    "课堂复习后的练习环节",
+    "无 AI 的闭卷考试",
+    "学生与 AI 对话行为分析"
+   ],
+   "reusability": "高",
+   "subject_area": "数学",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 1000,
+    "sample_unit": "学生（约数）",
+    "duration": "4 次 90 分钟实验课（一个学期内）",
+    "implementer": "研究团队",
+    "outcome_types": [
+     "客观学业成绩",
+     "行为与使用数据"
+    ],
+    "tested_without_ai": "是",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需付费订阅或商业产品",
+    "resource_level": "中",
+    "class_size": "小班（≤30 人）",
+    "teacher_prep": "高"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "2.2 Safe and responsible use"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/",
+    "https://github.com/obastani/GenAICanHarmLearning"
+   ],
+   "tags": [
+    "拐杖效应",
+    "护栏设计",
+    "随机对照试验",
+    "高中数学",
+    "过度依赖",
+    "反例与警示"
+   ],
+   "status": "已更新",
+   "evidence_score": 5,
+   "quick_card_zh": {
+    "做了什么": "土耳其一所高中近 1,000 名学生在数学练习课上随机分成三组：对照组用课本，GPT Base 组用类似 ChatGPT 的普通 GPT-4 对话，GPT Tutor 组用加了教师护栏的 GPT-4（只给提示、提示词里写好正确解答和常见错误）。随后都参加不能用电脑的闭卷考试。",
+    "效果如何": "有 AI 时练习成绩分别提高 48%（Base）和 127%（Tutor）；撤掉 AI 后，Base 组考试比对照组低 17%，Tutor 组与对照组没有差异，也没有正向效果。",
+    "我可以怎么试": "【推论】让 AI 辅导练习时，先在提示词里写明“只给提示、不给答案”，并贴入你的标准解答和学生常见错误；练习后安排一次不用 AI 的同类题小测，看学生是否真的学会了。",
+    "需要准备": "逐题的标准解答与常见错误清单（劳动密集）、学生人手一台设备、一次不用 AI 的检测。",
+    "最大的坑": "练习成绩上涨会骗人。无护栏时学生会索要并照抄答案，而且学生自己意识不到这在损害学习。"
+   },
+   "quick_card_en": {
+    "What they did": "Nearly 1,000 students at a Turkish high school were randomised by class in maths practice sessions: a control group with textbooks, a \"GPT Base\" group with a plain ChatGPT-like GPT-4 chat, and a \"GPT Tutor\" group whose GPT-4 had teacher-designed guardrails (hints only, with correct solutions and common mistakes in the prompt). All then sat a closed-book exam without computers.",
+    "What happened": "With AI, practice scores rose 48% (Base) and 127% (Tutor). Once AI was removed, the Base group scored 17% lower than the control on the exam, while the Tutor group was no different from the control and showed no gain either.",
+    "Try it yourself": "If AI supports practice, tell it in the prompt to give hints and never answers, and paste in your worked solutions and common errors. Follow practice with a short AI-free quiz on similar items to check real learning.",
+    "What you need": "Worked solutions and common-error lists per problem (labour-intensive), a device per student, and an AI-free check.",
+    "Biggest pitfall": "Practice scores can mislead. Without guardrails, students ask for and copy answers, and they do not realise it harms their learning."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/k12/007-tr-high-school-math-gpt-tutor-guardrails-rct.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/k12/007-tr-high-school-math-gpt-tutor-guardrails-rct.md",
+   "en": {
+    "stage": "K-12",
+    "perspective": "Learning",
+    "ai_role": "Socratic tutor",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Mathematics",
+    "country_region": "Türkiye",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs a paid subscription or product",
+    "implementer": "Research team",
+    "tested_without_ai": "Yes"
+   }
+  },
+  {
+   "id": "ATC-008",
+   "title": "尼日利亚埃多州高中生 AI 课后英语辅导随机对照试验：教师引导下用 Microsoft Copilot（GPT-4）六周，综合评估成绩提高 0.31 个标准差",
+   "title_en": "From Chalkboards to Chatbots: Evaluating the Impact of Generative AI on Learning Outcomes in Nigeria (De Simone et al., World Bank Policy Research Working Paper 11125, 2025)",
+   "stage": "K12",
+   "perspective": "教与学",
+   "ai_role": "个性化练习与自学伴侣",
+   "deployment_mode": "通用大模型+教师设计工作流",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "英语（语法与写作），同时测量 AI 知识与数字技能",
+   "country_region": "尼日利亚",
+   "location": "尼日利亚·埃多州贝宁城·9 所公立中学（课后计算机实验室）",
+   "time_window": "2024 年 6–7 月，为期 6 周；工作论文 2025 年 5 月发布",
+   "participants": "高中一年级学生（约 15 岁）；指导教师；负责现场督导的监察员小组；世界银行研究团队（Martín De Simone 等）与埃多州教育部门",
+   "scale_coverage": "9 所公立学校；随机分配处理组 657 人、对照组 671 人；最终分析样本 759 人（处理组 422、对照组 337）；12 次 90 分钟课后课，学生平均出勤率 72%",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "世界银行与尼日利亚埃多州教育部门合作实施并评估",
+   "tools_models": [
+    "Microsoft Copilot（基于 GPT-4 的免费通用大模型）"
+   ],
+   "stage_of_activity": [
+    "课后辅导",
+    "英语语法与写作练习",
+    "提示词引导的个性化学习",
+    "教师巡视与课后反思"
+   ],
+   "reusability": "高",
+   "subject_area": "语言与读写",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 759,
+    "sample_unit": "学生（分析样本）",
+    "duration": "6 周（12 次 90 分钟课后课）",
+    "implementer": "研究团队设计、教师实施",
+    "outcome_types": [
+     "客观学业成绩",
+     "行为与使用数据"
+    ],
+    "tested_without_ai": "是",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "中",
+    "class_size": "出处未披露",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "3.2 Application skills"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099548105192529324",
+    "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-in-Nigeria",
+    "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria"
+   ],
+   "tags": [
+    "全球南方",
+    "课后辅导",
+    "随机对照试验",
+    "提示词设计",
+    "教师引导",
+    "成本效益"
+   ],
+   "status": "已更新",
+   "evidence_score": 5,
+   "quick_card_zh": {
+    "做了什么": "尼日利亚埃多州 9 所公立高中的一年级学生参加 6 周课后英语项目（12 次、每次 90 分钟），两人一组用免费的 Microsoft Copilot（GPT-4）练语法和写作；教师给建议提示词、巡视辅导，提示词按学习科学设计，让 AI 当导师而不是答题机。",
+    "效果如何": "综合成绩提高 0.31 个标准差，英语 +0.24，第三学期常规课程考试 +0.21；女生获益更大；作者估算边际成本约每生 9 美元。",
+    "我可以怎么试": "【推论】把一节练习课分成四段：教师导入并给出两三条示范提示词 → 学生结对与 AI 练习 → 教师巡视补充提示 → 最后 5 分钟反思“今天 AI 帮我弄懂了什么”。",
+    "需要准备": "机房或共享设备、免费 AI 账号（提前注册好）、一页师生提示词工具包、稳定的电力和网络。",
+    "最大的坑": "前几周大量时间花在建邮箱、注册账号和学用电脑上；停电断网频繁打断学习。"
+   },
+   "quick_card_en": {
+    "What they did": "First-year senior secondary students in nine public schools in Edo State, Nigeria, joined a 6-week after-school English programme (12 sessions of 90 minutes). Working in pairs with free Microsoft Copilot (GPT-4), they practised grammar and writing. Teachers supplied suggested prompts and circulated, and the prompts drew on learning science so the AI acted as a tutor, not an answer machine.",
+    "What happened": "The overall score rose 0.31 SD, English 0.24 SD, and the regular end-of-term school exam 0.21 SD. Girls benefited more. The authors estimate a marginal cost of about USD 9 per student.",
+    "Try it yourself": "Run practice lessons in four steps: teacher introduction with two or three model prompts, paired practice with the AI, teacher circulating with extra prompts, and a 5-minute reflection on \"what the AI helped me understand today\".",
+    "What you need": "A computer lab or shared devices, free AI accounts set up in advance, a one-page prompt toolkit for teachers and students, and reliable power and internet.",
+    "Biggest pitfall": "The first weeks went largely on creating email and Copilot accounts and learning to use a computer, and frequent power and internet cuts interrupted sessions."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/k12/008-ng-edo-ai-afterschool-english-rct.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/k12/008-ng-edo-ai-afterschool-english-rct.md",
+   "en": {
+    "stage": "K-12",
+    "perspective": "Teaching & learning",
+    "ai_role": "Personalised practice & study companion",
+    "deployment_mode": "General-purpose model + teacher-designed workflow",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Language & literacy",
+    "country_region": "Nigeria",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Free tools are enough",
+    "implementer": "Designed by researchers, delivered by teachers",
+    "tested_without_ai": "Yes"
+   }
+  },
+  {
+   "id": "ATC-009",
+   "title": "清华大学 MAIC 多智能体课堂：AI 教师、AI 助教与 AI 学伴共同授课，500 多名学生三个多月的教学实践与行为分析",
+   "title_en": "From MOOC to MAIC: Reshaping Online Teaching and Learning through LLM-driven Agents (Yu et al., arXiv:2409.03512, 2024)",
+   "stage": "高校",
+   "perspective": "教与学",
+   "ai_role": "课堂协作与探究脚手架",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "系统化课程实证报告",
+   "subject": "人工智能（“迈向通用人工智能”）、学习科学（“大学如何学”）",
+   "country_region": "中国",
+   "location": "中国·北京·清华大学（教育研究院与计算机科学与技术系）·MAIC 平台",
+   "time_window": "论文发布于 2024-09-05；教学实践持续三个多月，具体学期出处未披露",
+   "participants": "500 多名学生志愿者；教师志愿者；清华大学教育研究院与计算机科学与技术系研究团队；平台开发人员",
+   "scale_coverage": "2 门课程、500 多名学生、超过 100,000 条学习行为记录；三个多月的教学实践",
+   "language": "英语（论文语言；课程授课语言出处未单独说明）",
+   "source_language": "英语",
+   "institution_or_role": "清华大学 MAIC（Massive AI-empowered Course）项目团队",
+   "tools_models": [
+    "MAIC 平台上的大语言模型驱动多智能体：AI 教师、AI 助教、AI 学伴（课堂小丑、深度思考者、笔记员、好奇者）、管理者智能体、分析智能体",
+    "GPT-4V（课件多模态预处理）",
+    "多种基座模型（通过微调或提示调优）",
+    "检索增强生成（RAG，用于整合拓展课程材料）"
+   ],
+   "stage_of_activity": [
+    "课程准备（课件结构化与教学脚本生成）",
+    "AI 主导的课堂讲授与提问",
+    "课堂讨论与学伴互动",
+    "模块测验与期末考试",
+    "学习分析"
+   ],
+   "reusability": "中",
+   "subject_area": "跨学科或通用",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 500,
+    "sample_unit": "学生（约数）",
+    "duration": "三个多月",
+    "implementer": "研究团队",
+    "outcome_types": [
+     "客观学业成绩",
+     "行为与使用数据",
+     "自评与满意度"
+    ],
+    "tested_without_ai": "否",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需机构平台或定制开发",
+    "resource_level": "高",
+    "class_size": "大班或大规模（>60 人）",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.3 AI-enhanced pedagogical transformation",
+    "1.1 Human agency"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://arxiv.org/abs/2409.03512",
+    "https://learning.tsinghua.edu.cn/"
+   ],
+   "tags": [
+    "多智能体课堂",
+    "AI教师",
+    "AI学伴",
+    "中国高校",
+    "在线课程",
+    "学习分析"
+   ],
+   "status": "待复核",
+   "evidence_score": 2,
+   "quick_card_zh": {
+    "做了什么": "清华大学在 MAIC 平台上开了两门由 AI 教师、AI 助教和四类性格各异的 AI 学伴共同授课的课程；教师只需上传课件并校对系统生成的教学脚本，500 多名学生志愿者参加了三个多月。",
+    "效果如何": "学生认为 AI 教师讲清了课程目标（4.12/5），但对“帮我了解自己的优势和不足”评分最低（3.51/5）；课内聊天越积极，测验成绩越高。没有对照组，高阶思维结果是自陈感知。",
+    "我可以怎么试": "【推论】先只用一个 AI 学伴：给它设定“好奇的同学”人设，在你的录播课或自学材料旁边追问学生，比一下就上整套 AI 授课风险小得多。",
+    "需要准备": "完整的课件、校对 AI 生成讲稿的时间；整套多智能体课堂需要专门平台。",
+    "最大的坑": "学生更喜欢“连续模式”被动听课，主动参与反而减少；有学生觉得 AI 授课机械、课后无法追问不同的解释。"
+   },
+   "quick_card_en": {
+    "What they did": "Tsinghua University ran two courses on its MAIC platform taught by an AI teacher, an AI teaching assistant and four AI classmates with distinct personalities. Teachers uploaded slides and proofread the generated teaching scripts. More than 500 student volunteers took part over three-plus months.",
+    "What happened": "Students rated the AI teacher highly for communicating course goals (4.12/5) but lowest for helping them understand their own strengths and weaknesses (3.51/5). More in-class chat was associated with higher quiz scores. There was no control group, and the higher-order-thinking results are self-reported.",
+    "Try it yourself": "Start with a single AI classmate, for example a \"curious peer\" persona that asks students questions alongside your recorded lecture or reading. That is far lower risk than a full AI-taught course.",
+    "What you need": "Complete slides and time to proofread AI-generated scripts. A full multi-agent classroom requires a dedicated platform.",
+    "Biggest pitfall": "Students preferred the passive \"continuous\" mode, which reduced active participation, and some found the AI lectures mechanical, with no way to ask the teacher for a different explanation afterwards."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/009-cn-tsinghua-maic-multi-agent-classroom.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/009-cn-tsinghua-maic-multi-agent-classroom.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Teaching & learning",
+    "ai_role": "Collaboration & inquiry scaffold",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Systematic course report",
+    "subject_area": "Cross-curricular / general",
+    "country_region": "China",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs an institutional platform or custom build",
+    "implementer": "Research team",
+    "tested_without_ai": "No"
+   }
+  },
+  {
+   "id": "ATC-010",
+   "title": "安徽医科大学五年级医学生用定制 GPT 模拟病人进行问诊训练：随机对照试验显示训练后结构化临床考核成绩显著高于教师扮演病人的传统角色扮演组",
+   "title_en": "Feasibility study of using GPT for history-taking training in medical education: a randomized clinical trial (Wang et al., BMC Medical Education, 2025)",
+   "stage": "高校",
+   "perspective": "教与学",
+   "ai_role": "情景模拟与角色扮演",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "医学诊断学·病史采集（问诊）",
+   "country_region": "中国",
+   "location": "中国·安徽省·安徽医科大学（伦理审批单位为安徽医科大学第二附属医院）",
+   "time_window": "定制 GPT 于 2024 年 10 月开发；训练为每周 3 次、连续 4 周，具体实施日期出处未披露；论文 2025-07-10 发表",
+   "participants": "安徽医科大学五年级医学生 56 名；扮演模拟病人并提供反馈的临床技能教师；两名资深临床医生负责审核 GPT 输出；两名对分组不知情的临床教师担任考核评分员",
+   "scale_coverage": "56 名学生，GPT 组与对照组各 28 名；每周 3 次、每次 30 分钟、连续 4 周",
+   "language": "英语（论文语言；学生与 GPT 互动所用语言出处未单独说明）",
+   "source_language": "英语",
+   "institution_or_role": "安徽医科大学研究团队",
+   "tools_models": [
+    "基于 OpenAI ChatGPT GPTs 平台定制的 GPT（平台默认使用当时可用的 GPT-4 系列模型）",
+    "自动语音识别与语音合成（支持语音对话）"
+   ],
+   "stage_of_activity": [
+    "临床问诊技能训练",
+    "模拟病人对话",
+    "训练后结构化反馈",
+    "客观结构化临床考试（OSCE）"
+   ],
+   "reusability": "中",
+   "subject_area": "医学与健康",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 56,
+    "sample_unit": "学生",
+    "duration": "4 周（每周 3 次、每次 30 分钟）",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "表现性评估",
+     "自评与满意度"
+    ],
+    "tested_without_ai": "是",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需付费订阅或商业产品",
+    "resource_level": "中",
+    "class_size": "小班（≤30 人）",
+    "teacher_prep": "高"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "3.3 Creating with AI"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://link.springer.com/article/10.1186/s12909-025-07614-9"
+   ],
+   "tags": [
+    "医学教育",
+    "模拟病人",
+    "问诊训练",
+    "随机对照试验",
+    "即时反馈",
+    "中国高校"
+   ],
+   "status": "已更新",
+   "evidence_score": 4,
+   "quick_card_zh": {
+    "做了什么": "安徽医科大学 56 名五年级医学生随机分两组练问诊：一组和定制 GPT 扮演的病人语音对话（上传了教材和病历规范），每次结束后按四个维度自动给反馈；另一组由临床技能教师扮演病人并给同样框架的反馈。每周 3 次、每次 30 分钟，共 4 周。",
+    "效果如何": "训练后结构化临床考核 GPT 组 86.79 分，教师角色扮演组 73.64 分（Cohen's d = 2.57）；GPT 组学习热情和满意度也更高。样本小、单中心。",
+    "我可以怎么试": "【推论】把病例要点、病人性格和“不主动透露信息”的规则写进自定义 GPT，让学生课后随时练；先请一两位资深同事试玩并纠错，再沿用你现有的评分量表给反馈。",
+    "需要准备": "权威教材和规范作为知识来源、一套评分框架、资深教师审核对话（本研究由两名资深临床医生逐条审核并迭代提示词）。",
+    "最大的坑": "AI 病人没有表情、眼神、手势等非语言线索，可能放大了它相对真人模拟的优势；评分者之间没有计算正式信度。"
+   },
+   "quick_card_en": {
+    "What they did": "Fifty-six fifth-year medical students at Anhui Medical University were randomised to practise history-taking either by voice with a custom GPT acting as the patient (loaded with textbooks and records standards, giving automatic four-dimension feedback after each session) or with clinical-skills teachers role-playing patients and giving feedback on the same framework. Three 30-minute sessions a week for 4 weeks.",
+    "What happened": "On the post-training structured clinical exam, the GPT group scored 86.79 versus 73.64 for teacher role-play (Cohen's d = 2.57), and reported higher enthusiasm and satisfaction. The sample was small and single-site.",
+    "Try it yourself": "Write the case details, the patient's personality and a \"don't volunteer information\" rule into a custom GPT so students can practise any time. Have one or two senior colleagues test and correct it first, and reuse your existing rubric for feedback.",
+    "What you need": "Authoritative textbooks and standards as the knowledge source, a scoring framework, and expert review of the dialogues. Here two senior clinicians reviewed every output and iterated the prompt.",
+    "Biggest pitfall": "The AI patient had no facial expressions, eye contact or gestures, which may have inflated its advantage over human role-play, and no formal inter-rater reliability was computed."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/010-cn-anhui-medical-gpt-history-taking-rct.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/010-cn-anhui-medical-gpt-history-taking-rct.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Teaching & learning",
+    "ai_role": "Simulation & role-play",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Medicine & health",
+    "country_region": "China",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs a paid subscription or product",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "Yes"
+   }
+  },
+  {
+   "id": "ATC-011",
+   "title": "德国明斯特大学医学 LLM 模拟病人问诊与结构化反馈随机对照试验：在 AI 病人对话之外加入 AI 反馈，学生临床决策表现显著提高",
+   "title_en": "Large language models improve clinical decision making of medical students through patient simulation and structured feedback: a randomized controlled trial (Brügge et al., BMC Medical Education, 2024)",
+   "stage": "高校",
+   "perspective": "学",
+   "ai_role": "情景模拟与角色扮演",
+   "deployment_mode": "通用大模型+教师设计工作流",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "医学·临床决策与病史采集（神经科/神经外科急症情景）",
+   "country_region": "德国",
+   "location": "德国·北莱茵-威斯特法伦州明斯特·明斯特大学医学院",
+   "time_window": "2023/2024 冬季学期；2023 年 11 月至 2024 年 2 月招募；论文 2024-11-28 发表",
+   "participants": "明斯特大学医学专业学生；研究团队设计提示词并现场监督；两名对分组不知情的独立评分员",
+   "scale_coverage": "最终样本 21 名医学生（平均年龄 22.10 岁，平均第 4 学期，女性 14 名）；反馈组 10 名、对照组 11 名；每人 4 个病例，每个病例 6 分钟",
+   "language": "德语（与 ChatGPT 的对话以德语进行）",
+   "source_language": "英语",
+   "institution_or_role": "明斯特大学研究团队；病例选择与明斯特大学医院神经外科合作",
+   "tools_models": [
+    "ChatGPT 3.5（OpenAI，免费版，Playground 界面）"
+   ],
+   "stage_of_activity": [
+    "模拟病史采集",
+    "临床决策训练",
+    "训练后结构化反馈"
+   ],
+   "reusability": "中",
+   "subject_area": "医学与健康",
+   "model_era": "早期聊天模型（2022–2023，如 GPT-3.5）",
+   "evidence_detail": {
+    "sample_n": 21,
+    "sample_unit": "学生",
+    "duration": "1 次训练（4 个病例，每个 6 分钟）",
+    "implementer": "研究团队",
+    "outcome_types": [
+     "表现性评估",
+     "自评与满意度"
+    ],
+    "tested_without_ai": "否",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "中",
+    "class_size": "小班（≤30 人）",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "3.3 Creating with AI"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://link.springer.com/article/10.1186/s12909-024-06399-7"
+   ],
+   "tags": [
+    "医学教育",
+    "模拟病人",
+    "AI反馈",
+    "随机对照试验",
+    "双盲",
+    "欧洲高校"
+   ],
+   "status": "已更新",
+   "evidence_score": 3,
+   "quick_card_zh": {
+    "做了什么": "明斯特大学 21 名医学生与免费版 ChatGPT 3.5 扮演的急症病人做 4 个 6 分钟问诊练习；随机一半学生在每个病例后还会收到 ChatGPT 按临床推理量表（CRI-HTI）给出的三条个性化改进建议，另一半只对话、没有反馈。",
+    "效果如何": "仅 4 次练习后，有反馈组 CRI-HTI 得分 3.60，无反馈组 3.02（偏 η² = 0.198）；无反馈组从基线 3.21 反而下降。样本很小。",
+    "我可以怎么试": "【推论】做 AI 角色扮演练习时，一定在每轮结束后加一个“按评分量表打分并给三条改进建议”的反馈步骤，量表用你课程里已有的那份。",
+    "需要准备": "免费聊天工具、病例情境提示词（请临床专家把关）、一份经过验证的评分量表。",
+    "最大的坑": "学生为了绕过 AI 的响应延迟，把多个问题塞进一条消息，这在真实问诊中并不现实；AI 病人也没有非语言线索。"
+   },
+   "quick_card_en": {
+    "What they did": "Twenty-one medical students at the University of Münster did four 6-minute history-taking exercises with emergency \"patients\" simulated by free ChatGPT 3.5. A random half also received three personalised improvement suggestions from ChatGPT after each case, scored against a clinical-reasoning rubric (CRI-HTI); the other half chatted without feedback.",
+    "What happened": "After just four cases, the feedback group scored 3.60 on the CRI-HTI versus 3.02 without feedback (partial η² = 0.198). The no-feedback group actually fell from its 3.21 baseline. The sample was very small.",
+    "Try it yourself": "Whenever you use AI role-play, add a step after each round where the AI scores the student against your course's existing rubric and gives three concrete suggestions.",
+    "What you need": "A free chatbot, a case-scenario prompt checked by a clinical expert, and a validated rubric.",
+    "Biggest pitfall": "To get around response lag, students packed several questions into one message, which is unrealistic in a real consultation, and the AI patient gives no non-verbal cues."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/011-de-munster-llm-patient-simulation-feedback-rct.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/011-de-munster-llm-patient-simulation-feedback-rct.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Learning",
+    "ai_role": "Simulation & role-play",
+    "deployment_mode": "General-purpose model + teacher-designed workflow",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Medicine & health",
+    "country_region": "Germany",
+    "model_era": "Early chat models (2022–23, e.g. GPT-3.5)",
+    "cost_access": "Free tools are enough",
+    "implementer": "Research team",
+    "tested_without_ai": "No"
+   }
+  },
+  {
+   "id": "ATC-012",
+   "title": "荷兰高校研究生编程课现场研究与德国实验室实验：让 ChatGPT 代写解答的“替代式使用”与请求讲解的“补充式使用”对学习的影响不同",
+   "title_en": "AI Meets the Classroom: When Do Large Language Models Harm Learning? (Lehmann, Cornelius & Sting, arXiv:2409.09047, 2025)",
+   "stage": "高校",
+   "perspective": "学",
+   "ai_role": "个性化练习与自学伴侣",
+   "deployment_mode": "通用大模型+教师设计工作流",
+   "evidence_level": "准实验或对照评估",
+   "subject": "Python 编程（研究生信息系统与商业分析课程；实验室实验为 Python 学习）",
+   "country_region": "荷兰",
+   "location": "荷兰·一所公立大学（现场研究，校名出处未披露）；实验室实验在德国一所公立大学的实验室受试者库中进行",
+   "time_window": "现场研究为 2023 年春季；实验室实验于 2024 年 6 月进行；论文 v2 发布于 2025-03-08",
+   "participants": "两门研究生编程课的学生；实验室实验参与者为在读学生；科隆大学与鹿特丹管理学院（伊拉斯姆斯大学）研究者",
+   "scale_coverage": "现场研究：信息系统课程 56 名学生、商业分析课程 57 名学生，共 6,594 个有效“学生—题目”观测；实验室实验 2 招募 108 人、分析 107 人，实验 3 分析 69 人",
+   "language": "英语（论文语言）",
+   "source_language": "英语",
+   "institution_or_role": "科隆大学、鹿特丹管理学院研究者开展的现场研究与实验室实验",
+   "tools_models": [
+    "ChatGPT（现场研究期间主要可用的大语言模型聊天机器人，对应 gpt-3.5-turbo-0613）",
+    "实验室实验中的大语言模型"
+   ],
+   "stage_of_activity": [
+    "每周编程作业",
+    "自主练习",
+    "前后测"
+   ],
+   "reusability": "中",
+   "subject_area": "计算机与编程",
+   "model_era": "早期聊天模型（2022–2023，如 GPT-3.5）",
+   "evidence_detail": {
+    "sample_n": 113,
+    "sample_unit": "学生（现场研究；另有实验室实验 107 人与 69 人）",
+    "duration": "现场研究 4–5 周；实验室实验 45 分钟学习阶段",
+    "implementer": "学习者自主",
+    "outcome_types": [
+     "客观学业成绩"
+    ],
+    "tested_without_ai": "是",
+    "independent_evaluation": "是"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "中",
+    "class_size": "常规班（31–60 人）",
+    "teacher_prep": "低"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "1.1 Human agency"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://arxiv.org/abs/2409.09047"
+   ],
+   "tags": [
+    "编程学习",
+    "替代式使用",
+    "补充式使用",
+    "准实验",
+    "实验室实验",
+    "反例与警示",
+    "欧洲高校"
+   ],
+   "status": "已更新",
+   "evidence_score": 4,
+   "quick_card_zh": {
+    "做了什么": "荷兰两门研究生 Python 课（共 113 人）中，研究者用“提交代码与 ChatGPT 生成代码的相似度”识别学生是否让 AI 代写，并利用 ChatGPT 宕机做准实验；另在德国做了两项预注册的实验室实验。",
+    "效果如何": "完全照交 AI 代码不影响当前题目成绩，但之后所有题目的成绩下降 0.06；实验室里“能不能用 AI”对整体学习无显著影响，但请 AI 讲解的人理解更深，请 AI 给解答的人覆盖更广、理解更浅。",
+    "我可以怎么试": "【推论】明确告诉学生“请 AI 解释，不请 AI 代写”，在课程工具里关闭粘贴代码；再用一次口头讲解代码或不借助 AI 的小测，帮学生校准对自己水平的判断。",
+    "需要准备": "一条清楚的 AI 使用规则、可禁用复制粘贴的工具（可选）、不借助 AI 的检测。",
+    "最大的坑": "AI 帮了基础好的学生、却拖累基础弱的学生；能用 AI 的学生高估了自己学到的东西；靠学生自觉遵守规则很难落实。"
+   },
+   "quick_card_en": {
+    "What they did": "In two graduate Python courses in the Netherlands (113 students), researchers estimated AI ghost-writing from how similar submitted code was to ChatGPT-generated code, using ChatGPT outages as a quasi-experiment. They also ran two pre-registered lab experiments in Germany.",
+    "What happened": "Submitting code identical to ChatGPT's did not change the score on that exercise but lowered scores on all later exercises by 0.06. In the lab, access to an LLM had no significant overall effect, but students who asked for explanations understood more deeply, while those who asked for solutions covered more topics but understood each less.",
+    "Try it yourself": "Tell students plainly to \"ask the AI to explain, not to write it for you\", disable code pasting in course tools, and use an oral code walkthrough or an AI-free quiz to help students calibrate how much they have actually learned.",
+    "What you need": "A clear AI-use rule, optionally a tool that can block copy-paste, and an AI-free check.",
+    "Biggest pitfall": "The LLM helped students with more prior knowledge but hurt those with less, students with access overestimated what they had learned, and voluntary use rules are hard to keep."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/012-nl-graduate-programming-llm-substitutive-use.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/012-nl-graduate-programming-llm-substitutive-use.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Learning",
+    "ai_role": "Personalised practice & study companion",
+    "deployment_mode": "General-purpose model + teacher-designed workflow",
+    "evidence_level": "Quasi-experiment / controlled evaluation",
+    "subject_area": "Computing & programming",
+    "country_region": "Netherlands",
+    "model_era": "Early chat models (2022–23, e.g. GPT-3.5)",
+    "cost_access": "Free tools are enough",
+    "implementer": "Learners on their own",
+    "tested_without_ai": "Yes"
+   }
+  },
+  {
+   "id": "ATC-013",
+   "title": "斯坦福 Code in Place 全球免费编程课的 GPT-4 随机对照试验：提供 GPT-4 聊天降低了整体课程参与，但使用者的考试成绩估计有所提高",
+   "title_en": "The GPT Surprise: Offering Large Language Model Chat in a Massive Coding Class Reduced Engagement but Increased Adopters' Exam Performances (Nie et al., arXiv:2407.09975)",
+   "stage": "终身学习",
+   "perspective": "学",
+   "ai_role": "个性化练习与自学伴侣",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "编程入门（Python）",
+   "country_region": "跨国（146 个国家）",
+   "location": "线上·斯坦福大学 Code in Place 免费在线编程课·学习者来自 146 个国家",
+   "time_window": "2023 年；课程 2023-04-24 开始，5 月 8 日随机分组，GPT-4 在第 4 周开始提供，5 月 24–26 日进行可选的诊断性考试；论文 v2 发布于 2025-07-15",
+   "participants": "免费在线编程课的成年学习者（实验组与对照组平均年龄均为 31.4 岁）；斯坦福大学计算机科学系与教育学院研究团队（Allen Nie、Chris Piech 等）",
+   "scale_coverage": "获准注册 8,762 名学生；第 1 周后仍活跃的 5,831 名进入实验，其中处理组 3,581 名（60%）、对照组 2,250 名（40%）；处理组中 510 名（14.2%）在期中考试前使用了 GPT-4；来自 146 个国家",
+   "language": "英语",
+   "source_language": "英语",
+   "institution_or_role": "斯坦福大学 Code in Place 课程与研究团队",
+   "tools_models": [
+    "GPT-4（通过课程内定制的类 ChatGPT 聊天界面提供）"
+   ],
+   "stage_of_activity": [
+    "编程概念答疑",
+    "自主编程练习",
+    "可选诊断性考试",
+    "课程参与度分析"
+   ],
+   "reusability": "中",
+   "subject_area": "计算机与编程",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 5831,
+    "sample_unit": "学习者",
+    "duration": "课程第 4 周起提供，至 2023 年 5 月 24–26 日诊断性考试",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "客观学业成绩",
+     "行为与使用数据"
+    ],
+    "tested_without_ai": "出处未披露",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需机构平台或定制开发",
+    "resource_level": "中",
+    "class_size": "大规模开放课程",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "2.2 Safe and responsible use"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://arxiv.org/abs/2407.09975"
+   ],
+   "tags": [
+    "大规模开放课程",
+    "终身学习",
+    "随机对照试验",
+    "参与度下降",
+    "跨国",
+    "采纳率"
+   ],
+   "status": "已更新",
+   "evidence_score": 5,
+   "quick_card_zh": {
+    "做了什么": "斯坦福免费在线编程课 Code in Place 把 5,831 名活跃学习者（来自 146 个国家）随机分组，从第 4 周起给六成学生开放课程内的 GPT-4 聊天界面，提示词里预先放入作业内容以防直接给答案。",
+    "效果如何": "只有 14.2% 的学生真正用了；开放 GPT-4 反而让参加诊断考试的比例下降 4.3 个百分点，作业和小班课出勤也下降；不过低 HDI 国家学生参考率上升 14.8 个百分点，作者估计使用者考试成绩提高 6.8 个百分点。",
+    "我可以怎么试": "【推论】开放 AI 时把入口放在学生做题的地方，讲清“什么时候该用”；同时盯住完成率和出勤，按学习者群体分开看影响。",
+    "需要准备": "嵌入课程的聊天界面或课程专用助手、一份简短的使用说明、按群体拆分的参与数据。",
+    "最大的坑": "“提供 AI”本身可能降低整体参与，而且对不同国家、不同年龄的学习者影响方向不同。"
+   },
+   "quick_card_en": {
+    "What they did": "Stanford's free online programming course Code in Place randomised 5,831 active learners from 146 countries. From week 4, 60% got an in-course GPT-4 chat interface whose prompt included the assignment content to discourage giving away answers.",
+    "What happened": "Only 14.2% actually used it. Offering GPT-4 cut participation in the diagnostic exam by 4.3 percentage points, with similar drops in assignment completion and section attendance. Exam participation among learners from lower-HDI countries rose 14.8 points, and the authors estimate a 6.8-point exam gain for those who used it.",
+    "Try it yourself": "When you introduce AI, put the entry point where students do the work and explain when to use it. Track completion and attendance alongside scores, broken down by learner group.",
+    "What you need": "A chat interface embedded in the course or a course-specific assistant, a short usage guide, and participation data you can split by group.",
+    "Biggest pitfall": "Simply offering AI can lower overall engagement, and the effect can go in opposite directions for learners in different countries and age groups."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/lifelong/013-global-stanford-code-in-place-gpt4-rct.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/lifelong/013-global-stanford-code-in-place-gpt4-rct.md",
+   "en": {
+    "stage": "Lifelong learning",
+    "perspective": "Learning",
+    "ai_role": "Personalised practice & study companion",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Computing & programming",
+    "country_region": "Multinational (146 countries)",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs an institutional platform or custom build",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "Not disclosed"
+   }
+  },
+  {
+   "id": "ATC-014",
+   "title": "日本长冈技术科学大学半自动 AI 课程视频生成系统：245 名高中生自评显示 TTS 讲授不逊于教师录音，教师审核在交付前拦截 AI 算例矛盾",
+   "title_en": "A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential",
+   "stage": "K12",
+   "perspective": "教",
+   "ai_role": "备课与教学设计助手",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "准实验或对照评估",
+   "subject": "高中探究学习与数据驱动生涯教育",
+   "country_region": "日本",
+   "location": "日本·新潟县某县立高中（具体校名出处未披露）；系统由长冈技术科学大学与早稻田大学研究团队设计并在该校实施",
+   "time_window": "2025 年 5 月 21 日、6 月 25 日、7 月 23 日（三节视频课）；论文于 2026-11-23 发表于 IEEE Access",
+   "participants": "245 名高一年级学生；长冈技术科学大学（云井玄道等）与早稻田大学研究与教学团队",
+   "scale_coverage": "1 所县立高中、245 名高一学生依次体验 3 种视频课形态；单人 TTS 问卷回收 229 份、对话 TTS 问卷回收 206 份、三形态同批回溯对比 N≤183",
+   "language": "日语（论文为英语）",
+   "source_language": "英语",
+   "institution_or_role": "长冈技术科学大学与早稻田大学研究团队、新潟县立高中",
+   "tools_models": [
+    "Claude 3.5 Sonnet（生成 Marp 幻灯片与讲稿）",
+    "Marp（Markdown 幻灯片排版）",
+    "Gemini TTS API（gemini-2.5-pro-preview-tts，语音合成）"
+   ],
+   "stage_of_activity": [
+    "备课与课件制作",
+    "讲授脚本编写与审核",
+    "教学视频合成"
+   ],
+   "reusability": "高",
+   "subject_area": "跨学科或通用",
+   "model_era": "GPT-4 级模型（2023–2024）",
+   "evidence_detail": {
+    "sample_n": 245,
+    "sample_unit": "学生",
+    "duration": "3 节视频课（2025 年 5–7 月）",
+    "implementer": "研究团队",
+    "outcome_types": [
+     "自评与满意度"
+    ],
+    "tested_without_ai": "否",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "需付费订阅或商业产品",
+    "resource_level": "中",
+    "class_size": "出处未披露",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.1 AI-assisted teaching",
+    "3.3 Creating with AI"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-22",
+   "source_urls": [
+    "https://doi.org/10.1109/ACCESS.2026.3756639",
+    "https://www.nagaokaut.ac.jp/e/news/riac/20261217_4890.html"
+   ],
+   "tags": [
+    "日本",
+    "备课减负",
+    "视频课生成",
+    "人机协同审核",
+    "语音合成",
+    "高中"
+   ],
+   "status": "待复核",
+   "evidence_score": 3,
+   "quick_card_zh": {
+    "做了什么": "长冈技术科学大学团队用 Claude 3.5 Sonnet 把教材生成 Marp 幻灯片和讲稿，再用 Gemini TTS 合成语音视频课；第 1、2 阶段后各设一道教师审核关卡。一所县立高中的 245 名高一学生依次看了教师录音版、单人 TTS 版和“专家—新手”对话 TTS 版。",
+    "效果如何": "学生自评的 4 项核心体验指标上，TTS 版与教师录音版等效（等效边界 ±0.5 分）；对话版让学生更相信自己懂了，但音质评分更低、外在认知负荷更高。教师审核拦下了一个前后矛盾的 AI 算例。没有测验知识掌握。",
+    "我可以怎么试": "【推论】用 AI 把讲义转成幻灯片和讲稿，自己逐页核对算例和数据，连续试听一遍删掉重复的过渡语，再合成语音，做成课前预习或复习微课。",
+    "需要准备": "可调用的大模型和 TTS 服务、一份固定的排版与讲稿结构模板、留给审核和试听的时间。",
+    "最大的坑": "AI 算例会自相矛盾（先说 4 家店都在 10 分钟步行内，表格里又写 15 分钟），不审核就交付会直接教错；“双人对话”形式不一定更好。"
+   },
+   "quick_card_en": {
+    "What they did": "A Nagaoka University of Technology team used Claude 3.5 Sonnet to turn textbook material into Marp slides and narration scripts, then Gemini TTS to produce narrated video lessons, with a mandatory teacher review after stages 1 and 2. 245 first-year students at a Japanese prefectural high school watched a teacher-recorded lesson, a single-speaker TTS lesson and an \"expert–novice\" dialogue TTS lesson.",
+    "What happened": "On four self-reported core experience measures, the TTS lessons were equivalent to the teacher recording (equivalence bound ±0.5 points). The dialogue version raised students' confidence that they understood, but got lower audio-quality ratings and higher extraneous cognitive load. Teacher review caught a self-contradictory AI-generated worked example. Knowledge gains were not tested.",
+    "Try it yourself": "Have AI turn your notes into slides and a script, check every worked example and number yourself, listen through once and cut repetitive transitions, then synthesise the audio as a pre-class or revision micro-lesson.",
+    "What you need": "Access to an LLM and a TTS service, a fixed layout and script template, and time for review and a test listen.",
+    "Biggest pitfall": "AI worked examples can contradict themselves (all four shops \"within a 10-minute walk\", then one listed at 15 minutes in the table). Without review you teach an error, and the \"dialogue\" format is not automatically better."
+   },
+   "followup_due": "2027-12-22",
+   "path": "cases/k12/014-jp-nagaoka-llm-tts-lesson-video-system.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/k12/014-jp-nagaoka-llm-tts-lesson-video-system.md",
+   "en": {
+    "stage": "K-12",
+    "perspective": "Teaching",
+    "ai_role": "Lesson-planning assistant",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Quasi-experiment / controlled evaluation",
+    "subject_area": "Cross-curricular / general",
+    "country_region": "Japan",
+    "model_era": "GPT-4-class models (2023–24)",
+    "cost_access": "Needs a paid subscription or product",
+    "implementer": "Research team",
+    "tested_without_ai": "No"
+   }
+  },
+  {
+   "id": "ATC-015",
+   "title": "韩国职前地球科学教师将 ChatGPT 嵌入 5E 探究式教案设计：导入与拓展环节启发最强，探索与解释环节须教师本土化改写",
+   "title_en": "Integrating ChatGPT into the Design of 5E-Based Earth Science Lessons",
+   "stage": "高校",
+   "perspective": "教",
+   "ai_role": "备课与教学设计助手",
+   "deployment_mode": "通用大模型+教师设计工作流",
+   "evidence_level": "定性访谈与一线案例",
+   "subject": "地球科学（5E 探究式教学设计）",
+   "country_region": "韩国",
+   "location": "韩国·某高校（作者机构为韩国釜山国立大学教育学院地球科学教育系，实施校在论文正文中按匿名惯例写为“一所韩国大学”）",
+   "time_window": "持续 4 周的 5E 教案设计工作坊（具体实施年份与月份出处未披露）；论文于 2025-06-26 发表于 Education Sciences",
+   "participants": "8 名韩国职前地球科学教师；研究者为釜山国立大学 Yoonsung Choi",
+   "scale_coverage": "8 名职前教师、4 周工作坊，三角互证教案成品、ChatGPT 对话日志、反思日记与访谈记录",
+   "language": "韩语（论文为英语）",
+   "source_language": "英语",
+   "institution_or_role": "韩国釜山国立大学地球科学教育系研究者与 8 名韩国职前地球科学教师",
+   "tools_models": [
+    "ChatGPT（具体子版本出处未披露）"
+   ],
+   "stage_of_activity": [
+    "5E 探究式教案设计",
+    "科学类比与情境构思",
+    "实验活动与评价题设计"
+   ],
+   "reusability": "高",
+   "subject_area": "教师教育",
+   "model_era": "出处未披露",
+   "evidence_detail": {
+    "sample_n": 8,
+    "sample_unit": "职前教师",
+    "duration": "4 周工作坊",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "定性访谈与观察"
+    ],
+    "tested_without_ai": "不适用",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "低",
+    "class_size": "教师个人使用",
+    "teacher_prep": "低"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "5.1 AI enabling lifelong professional learning"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://doi.org/10.3390/educsci15070815",
+    "https://www.mdpi.com/2227-7102/15/7/815"
+   ],
+   "tags": [
+    "韩国",
+    "5E教学模式",
+    "科学备课",
+    "职前教师",
+    "教学本土化"
+   ],
+   "status": "已更新",
+   "evidence_score": 0,
+   "quick_card_zh": {
+    "做了什么": "釜山国立大学 8 名职前地球科学教师在 4 周工作坊里用 ChatGPT 设计 5E 探究式教案：按导入、探索、解释、拓展、评价五个阶段分别提问，再筛选、改写、本土化，并保留 AI 对话日志和反思日记。",
+    "效果如何": "定性研究、没有对照组。ChatGPT 在导入（类比、情境）和拓展（迁移任务）阶段最有帮助；探索活动和概念解释常常深度不够、探究导向弱或与学段不匹配，不能照搬。",
+    "我可以怎么试": "【推论】备课时按环节分开问 AI，重点让它帮你想导入类比和拓展任务；每条建议都改成学生身边的场景，并在教案旁批注“采纳了什么、改了什么”。",
+    "需要准备": "免费聊天工具、一个教学模型框架（如 5E）、保存对话和修改记录的习惯。",
+    "最大的坑": "AI 默认给出通用的远方例子（如“沙漠峡谷”），不改写就会让教案空泛、脱离学生生活。"
+   },
+   "quick_card_en": {
+    "What they did": "Eight pre-service Earth science teachers at Pusan National University used ChatGPT over a 4-week workshop to design 5E inquiry lessons. They asked separately for each phase (Engage, Explore, Explain, Elaborate, Evaluate), then filtered, rewrote and localised the suggestions, keeping chat logs and reflective journals.",
+    "What happened": "Qualitative study with no control group. ChatGPT helped most in Engage (analogies, scenarios) and Elaborate (transfer tasks). Its Explore activities and concept explanations often lacked depth or inquiry focus, or did not fit the grade level, and could not be used as-is.",
+    "Try it yourself": "Ask the AI phase by phase, using it mainly for hook analogies and extension tasks. Rewrite every suggestion around things your students can see locally, and annotate your plan with what you kept and what you changed.",
+    "What you need": "A free chatbot, a lesson framework such as 5E, and the habit of saving chats and edits.",
+    "Biggest pitfall": "The AI defaults to generic, distant examples (a \"desert canyon\"). Left unedited, lessons become abstract and detached from students' lives."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/015-kr-pusan-5e-earth-science-lesson-planning.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/015-kr-pusan-5e-earth-science-lesson-planning.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Teaching",
+    "ai_role": "Lesson-planning assistant",
+    "deployment_mode": "General-purpose model + teacher-designed workflow",
+    "evidence_level": "Qualitative / practitioner account",
+    "subject_area": "Teacher education",
+    "country_region": "South Korea",
+    "model_era": "Not disclosed",
+    "cost_access": "Free tools are enough",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "N/A"
+   }
+  },
+  {
+   "id": "ATC-016",
+   "title": "中国高校音乐师范生 6 周 GenAI 备课实证：整合 AI 学科教学知识增幅最大（dz=0.902），但 12 份小组教案在“负责任 AI 护栏”得分最低",
+   "title_en": "GenAI-supported music lesson planning in teacher education: perceived GenAI-TPACK change, group artifacts, and planning-stage professional reflection",
+   "stage": "高校",
+   "perspective": "教",
+   "ai_role": "备课与教学设计助手",
+   "deployment_mode": "商业教育产品试点",
+   "evidence_level": "系统化课程实证报告",
+   "subject": "音乐教育（中小学音乐教案设计）",
+   "country_region": "中国",
+   "location": "中国·某公立大学四年制本科音乐师范教育专业（具体校名与城市出处未披露）",
+   "time_window": "2024–2025 学年秋季学期，持续 6 周（每周 1 次、每次 1 小时）；论文发表于 Frontiers in Psychology（2026）",
+   "participants": "59 名音乐师范本科生（平均年龄 19.31 岁，女 43 人、男 16 人，平均正式音乐演奏学习 5.98 年），其中 15 人参与半结构化访谈；另有独立量表验证样本 362 人与预试样本 39 人",
+   "scale_coverage": "59 名职前音乐教师、6 周课程干预、12 份小组 5E 音乐教案产出（每组 4–5 人）、15 份深度访谈",
+   "language": "中文（论文为英语）",
+   "source_language": "英语",
+   "institution_or_role": "中国某公立大学音乐教师教育课程团队",
+   "tools_models": [
+    "CocoClass（生成式 AI 教学与教案设计平台）",
+    "SkyMusic（AI 音乐生成、风格探索与音乐特征分析工具）"
+   ],
+   "stage_of_activity": [
+    "5E 音乐教案设计",
+    "音乐素材生成与风格对比",
+    "讨论题与教学资源制作",
+    "备课反思与 AI 输出核查"
+   ],
+   "reusability": "高",
+   "subject_area": "教师教育",
+   "model_era": "出处未披露",
+   "evidence_detail": {
+    "sample_n": 59,
+    "sample_unit": "职前教师",
+    "duration": "6 周（每周 1 次、每次 1 小时）",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "自评与满意度",
+     "作品质量评分",
+     "定性访谈与观察"
+    ],
+    "tested_without_ai": "不适用",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "出处未披露",
+    "resource_level": "中",
+    "class_size": "常规班（31–60 人）",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "2.2 Safe and responsible use",
+    "5.1 AI enabling lifelong professional learning"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://doi.org/10.3389/fpsyg.2026.1941445"
+   ],
+   "tags": [
+    "中国",
+    "音乐教学",
+    "备课与教案设计",
+    "TPACK",
+    "师范生培养",
+    "具身教学"
+   ],
+   "status": "已更新",
+   "evidence_score": 1,
+   "quick_card_zh": {
+    "做了什么": "中国一所高校的 59 名职前音乐教师上了 6 周（每周 1 小时）GenAI 备课课程，组合使用教案平台 CocoClass 和音乐生成分析工具 SkyMusic，分组完成 12 份 5E 音乐教案。",
+    "效果如何": "GenAI-TPACK 自评四个维度都显著提升，整合维度增幅最大（dz = 0.902）；但教案六维评分中“负责任 AI 护栏”最低（3.56/5），“情境适配度”次低（3.70/5）。单组前后测，没有对照组。",
+    "我可以怎么试": "【推论】在 AI 备课模板里加两个必填栏：“学生何时可以用 AI、用完怎么核查”和“本班器材与年级是否做得到”；艺术课把 AI 用在风格对比聆听和创作脚手架上，示范仍由你来做。",
+    "需要准备": "一个文本教案工具加一个学科专用 AI 工具、一份含护栏维度的教案量规。",
+    "最大的坑": "即使经过系统训练，教师写进教案的 AI 护栏仍然不够具体、不够稳定；AI 给出的乐理解释可能流畅但不准确。"
+   },
+   "quick_card_en": {
+    "What they did": "Fifty-nine pre-service music teachers at a Chinese university took a 6-week GenAI lesson-planning course (one hour a week), combining the lesson-design platform CocoClass with the music generation and analysis tool SkyMusic, and produced 12 group 5E music lesson plans.",
+    "What happened": "All four GenAI-TPACK self-report dimensions rose significantly, most of all the integrated dimension (dz = 0.902). On a six-dimension rubric, the plans scored lowest on \"responsible AI guardrails\" (3.56/5) and next lowest on contextual fit (3.70/5). Single-group pre–post design with no control group.",
+    "Try it yourself": "Add two mandatory fields to your AI lesson-plan template: \"when students may use AI and how they check its output\" and \"is this feasible with this class's equipment and grade level\". In arts lessons, use AI for style-comparison listening and creative scaffolds, and keep live demonstration yourself.",
+    "What you need": "A general lesson-planning AI plus a subject-specific AI tool, and a lesson-plan rubric that includes a guardrails dimension.",
+    "Biggest pitfall": "Even after structured training, the AI guardrails teachers wrote into plans stayed vague and inconsistent, and AI explanations of music theory can be fluent but wrong."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/016-cn-music-teacher-education-genai-lesson-planning.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/016-cn-music-teacher-education-genai-lesson-planning.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Teaching",
+    "ai_role": "Lesson-planning assistant",
+    "deployment_mode": "Commercial product pilot",
+    "evidence_level": "Systematic course report",
+    "subject_area": "Teacher education",
+    "country_region": "China",
+    "model_era": "Not disclosed",
+    "cost_access": "Not disclosed",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "N/A"
+   }
+  },
+  {
+   "id": "ATC-017",
+   "title": "菲律宾西北萨马州立大学职前教师教案编写随机对照实验：ChatGPT 显著提升教案结构与内容深度，但人类独立备课在创造力上反胜一筹",
+   "title_en": "Analyzing the effect of ChatGPT on lesson plan development: An experimental approach",
+   "stage": "高校",
+   "perspective": "教",
+   "ai_role": "备课与教学设计助手",
+   "deployment_mode": "通用大模型+教师设计工作流",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "中学菲律宾语教学（教案编写）",
+   "country_region": "菲律宾",
+   "location": "菲律宾·西萨马省卡尔巴约格市（Calbayog City）·西北萨马州立大学（Northwest Samar State University）",
+   "time_window": "具体实施年月出处未披露（论文于 2025-08-08 投稿、2025-11-13 录用，2026 年发表于 Journal of Digital Educational Technology）",
+   "participants": "16 名中学教育学士（菲律宾语专业）大三职前教师；3 位菲律宾语教学法专家进行盲评",
+   "scale_coverage": "16 名职前教师随机分为 ChatGPT 组（n=8）与无 AI 对照组（n=8），同题限时独立编写教案并由 3 名专家盲评",
+   "language": "菲律宾语 / 英语（论文为英语）",
+   "source_language": "英语",
+   "institution_or_role": "菲律宾西北萨马州立大学（Julie Ann De Asis Edraga）",
+   "tools_models": [
+    "ChatGPT（具体子版本出处未披露）"
+   ],
+   "stage_of_activity": [
+    "教案起草",
+    "教学内容组织与拓展",
+    "课程标准对齐"
+   ],
+   "reusability": "高",
+   "subject_area": "教师教育",
+   "model_era": "出处未披露",
+   "evidence_detail": {
+    "sample_n": 16,
+    "sample_unit": "职前教师",
+    "duration": "单次教案编写（时长出处未披露）",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "作品质量评分"
+    ],
+    "tested_without_ai": "不适用",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "低",
+    "class_size": "教师个人使用",
+    "teacher_prep": "低"
+   },
+   "unesco_cft": [
+    "4.1 AI-assisted teaching",
+    "5.1 AI enabling lifelong professional learning"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://doi.org/10.30935/jdet/17523",
+    "https://www.jdet.net/download/analyzing-the-effect-of-chatgpt-on-lesson-plan-development-an-experimental-approach-17523.pdf"
+   ],
+   "tags": [
+    "菲律宾",
+    "全球南方",
+    "教案设计",
+    "随机对照试验",
+    "创造力权衡",
+    "职前教师"
+   ],
+   "status": "已更新",
+   "evidence_score": 3,
+   "quick_card_zh": {
+    "做了什么": "菲律宾西北萨马州立大学 16 名菲律宾语方向的职前教师随机分两组，围绕同一主题独立写教案，一组可用 ChatGPT，一组不用；3 名专家用 5 分制盲评。",
+    "效果如何": "ChatGPT 组在内容组织（4.6 vs 4.2）和内容深度（4.7 vs 4.3）上更高，但创造力反而更低（4.1 vs 4.5）；课标对齐无差异。每组只有 8 人。",
+    "我可以怎么试": "【推论】先自己想好这节课的核心活动和本地情境，再让 AI 帮你补结构和背景知识；拿到 AI 草稿后，至少把一个通用活动换成你班学生会感兴趣的原创活动。",
+    "需要准备": "免费聊天工具、一份含“原创性”和“情境适配”维度的教案评价表。",
+    "最大的坑": "AI 教案看起来工整、知识全面，但活动容易平淡、千篇一律。"
+   },
+   "quick_card_en": {
+    "What they did": "Sixteen pre-service Filipino-language teachers at Northwest Samar State University were randomised to write a lesson plan on the same topic with or without ChatGPT. Three experts scored the plans blind on a 5-point scale.",
+    "What happened": "The ChatGPT group scored higher on organisation (4.6 vs 4.2) and depth of content (4.7 vs 4.3) but lower on creativity (4.1 vs 4.5). Curriculum alignment did not differ. Each group had only 8 people.",
+    "Try it yourself": "Decide the core activity and local context yourself first, then let the AI fill in structure and background. Once you have the AI draft, replace at least one generic activity with an original one your students would care about.",
+    "What you need": "A free chatbot and a lesson-plan rubric that includes originality and contextual fit.",
+    "Biggest pitfall": "AI lesson plans look tidy and complete, but their activities tend to be bland and interchangeable."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/017-ph-preservice-filipino-lesson-plan-experiment.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/017-ph-preservice-filipino-lesson-plan-experiment.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Teaching",
+    "ai_role": "Lesson-planning assistant",
+    "deployment_mode": "General-purpose model + teacher-designed workflow",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Teacher education",
+    "country_region": "Philippines",
+    "model_era": "Not disclosed",
+    "cost_access": "Free tools are enough",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "N/A"
+   }
+  },
+  {
+   "id": "ATC-018",
+   "title": "智利阿道夫·伊瓦涅斯大学计量经济学课程两项随机对照试验：只鼓励用课程定制 AI 零提分，教授“导师式用法”使期末成绩提升 0.21 SD、及格率增 12 个百分点",
+   "title_en": "Guidance Over Adoption: Experimental Evidence on AI-Assisted Learning",
+   "stage": "高校",
+   "perspective": "教与学",
+   "ai_role": "苏格拉底式导师",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "随机对照试验（RCT）",
+   "subject": "本科计量经济学",
+   "country_region": "智利",
+   "location": "智利·阿道夫·伊瓦涅斯大学商学院（UAI Business School, Universidad Adolfo Ibáñez）",
+   "time_window": "2025 年第二学期（2025 年 8 月至 12 月；RCT 1 于 9 月底期中前实施，RCT 2 于 11 月底期末前实施）；IZA 工作论文于 2026 年 3 月发布",
+   "participants": "经济学与工商管理“3+2”项目本科三年级计量经济学必修课学生；课程教师兼研究者 Sebastian Gallegos 及课程协调团队",
+   "scale_coverage": "7 个平行教学班（每班 40–50 人），约 300 余名学生；分析样本 RCT 1 为 303 人（约占选课人数 80%）、RCT 2 为 289 人（约占 75%）",
+   "language": "西班牙语（课程）/ 英语（论文）",
+   "source_language": "英语",
+   "institution_or_role": "智利阿道夫·伊瓦涅斯大学商学院（UAI Business School）",
+   "tools_models": [
+    "GPT-UAI（基于 OpenAI ChatGPT 自定义 GPT，导入该校 10 个学期的计量经济学讲义、习题、历年试卷与解答）"
+   ],
+   "stage_of_activity": [
+    "课程知识库定制",
+    "考前自主复习与答疑",
+    "结构化学习导向用法引导"
+   ],
+   "reusability": "高",
+   "subject_area": "社会科学与经管",
+   "model_era": "出处未披露",
+   "evidence_detail": {
+    "sample_n": 303,
+    "sample_unit": "学生（RCT 1；RCT 2 为 289 人）",
+    "duration": "2025 年第二学期；两次干预各为考前 3 封邮件或通知",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "客观学业成绩",
+     "自评与满意度"
+    ],
+    "tested_without_ai": "是",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "中",
+    "class_size": "常规班（31–60 人）",
+    "teacher_prep": "低"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "2.2 Safe and responsible use"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://docs.iza.org/dp18513.pdf"
+   ],
+   "tags": [
+    "智利",
+    "拉美",
+    "随机对照试验",
+    "课程定制GPT",
+    "使用引导",
+    "高利害考试"
+   ],
+   "status": "已更新",
+   "evidence_score": 5,
+   "quick_card_zh": {
+    "做了什么": "智利阿道夫·伊瓦涅斯大学计量经济学课（7 个平行班、约 300 人）用 10 个学期的讲义、习题和历年试卷做了一个课程专用 GPT，通过免费 ChatGPT 链接开放。先后做了两项随机对照：期中前只发 3 条“去用一下”的鼓励通知；期末前发 3 封邮件，教学生把它当导师用、用它出题纠错、核验它的答案，邮件里附有可直接复制的提示词。",
+    "效果如何": "只鼓励使用：使用率上升，成绩没变。教会用法：期末成绩 +0.21 SD，及格率 +12 个百分点，增益集中在需要结构化推理的开放题上。",
+    "我可以怎么试": "【推论】考前一两天给学生发三条可复制的提示词：①“当我的导师，不给最终答案，先问我三个诊断问题再一步步引导”；②“出五道考试风格的题，不给答案，我逐题作答你来纠错”；③“解完题后列出前提假设、两个常见错误和可能出错的地方”。",
+    "需要准备": "课程资料（讲义、习题、往年试卷与解答）、一个课程专用助手（或通用聊天工具）、三条写好的提示词。",
+    "最大的坑": "只发链接、催学生去用，对成绩没有效果。"
+   },
+   "quick_card_en": {
+    "What they did": "An econometrics course at Universidad Adolfo Ibáñez in Chile (7 parallel sections, about 300 students) built a course-specific GPT from ten semesters of notes, problem sets and past exams, shared through a free ChatGPT link. Two randomised trials followed. Before the midterm, the treatment group got three \"try it\" encouragement messages. Before the final, it got three emails teaching students to use the GPT as a tutor, to generate practice questions with corrections, and to verify its answers, each with a copy-paste prompt.",
+    "What happened": "Encouragement alone raised use but not grades. Usage guidance raised final-exam scores by 0.21 SD and the pass rate by 12 percentage points, with gains concentrated in open-response questions requiring structured reasoning.",
+    "Try it yourself": "A day or two before an exam, send students three copy-paste prompts: (1) \"Act as my tutor, don't give the final answer, ask me three diagnostic questions, then guide me step by step\"; (2) \"Give me five exam-style questions without solutions, I'll answer one by one and you correct me\"; (3) \"After solving, list the assumptions, two common mistakes and the part most likely to be wrong\".",
+    "What you need": "Course materials (notes, problem sets, past exams with solutions), a course-specific assistant or general chatbot, and three ready-made prompts.",
+    "Biggest pitfall": "Sharing a link and nudging students to use it did nothing for grades."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/018-cl-uai-econometrics-gpt-guidance-rcts.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/018-cl-uai-econometrics-gpt-guidance-rcts.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Teaching & learning",
+    "ai_role": "Socratic tutor",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Randomised controlled trial",
+    "subject_area": "Social sciences & business",
+    "country_region": "Chile",
+    "model_era": "Not disclosed",
+    "cost_access": "Free tools are enough",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "Yes"
+   }
+  },
+  {
+   "id": "ATC-019",
+   "title": "泰国苏兰拉里理工大学药理学自愿 AI 聊天机器人准实验：缺乏结构化教学支持导致 44.4% 学生零使用，成绩无差异且对照组投入度更高",
+   "title_en": "Voluntary access without structured support: a quasi-experimental study of adoption barriers, engagement, and learning outcomes of an artificial intelligence chatbot among Thai medical students in pharmacology education",
+   "stage": "高校",
+   "perspective": "学",
+   "ai_role": "个性化练习与自学伴侣",
+   "deployment_mode": "机构自建或定制系统",
+   "evidence_level": "准实验或对照评估",
+   "subject": "医学药理学（抗菌药物）",
+   "country_region": "泰国",
+   "location": "泰国·呵叻府（Nakhon Ratchasima）·苏兰拉里理工大学医学院（Institute of Medicine, Suranaree University of Technology）",
+   "time_window": "2025 学年第三学期，持续 3 周（3 小时抗菌药物大课至期中考试之间）；论文于 2026-11-30 发表于 Korean Journal of Medical Education",
+   "participants": "选修《MED31 1103 医学药理学与毒理学原理》的一年级医学生；研究者为该院 Pimradasiri Srijiwangsa、Thapanee Roengrit、Suporn Pholwat",
+   "scale_coverage": "92 名注册学生（2 个既有班级随机分派：AI 组 48 人、对照组 44 人），87 人完成前后测纳入分析（AI 组 45 人、对照组 42 人），另开展焦点小组访谈",
+   "language": "泰语 / 英语（论文为英语）",
+   "source_language": "英语",
+   "institution_or_role": "泰国苏兰拉里理工大学医学院",
+   "tools_models": [
+    "PharmBot（基于 Google Apps Script + Gemini API gemini-2.5-flash-lite 自建抗菌药物对话复习助手）"
+   ],
+   "stage_of_activity": [
+    "课后自主复习",
+    "苏格拉底式追问与即时纠错"
+   ],
+   "reusability": "高",
+   "subject_area": "医学与健康",
+   "model_era": "推理与多模态模型（2025 起）",
+   "evidence_detail": {
+    "sample_n": 87,
+    "sample_unit": "学生（分析样本）",
+    "duration": "3 周",
+    "implementer": "研究者兼任课教师",
+    "outcome_types": [
+     "客观学业成绩",
+     "行为与使用数据",
+     "自评与满意度"
+    ],
+    "tested_without_ai": "是",
+    "independent_evaluation": "否"
+   },
+   "practicality": {
+    "cost_access": "免费工具即可复现",
+    "resource_level": "低",
+    "class_size": "常规班（31–60 人）",
+    "teacher_prep": "中"
+   },
+   "unesco_cft": [
+    "4.2 AI–pedagogy integration",
+    "3.3 Creating with AI"
+   ],
+   "followup": {
+    "status": "未回访",
+    "last_checked": null,
+    "note": ""
+   },
+   "verified_date": "2026-12-23",
+   "source_urls": [
+    "https://doi.org/10.3946/kjme.2026.219"
+   ],
+   "tags": [
+    "泰国",
+    "全球南方",
+    "负向或中性结果",
+    "采纳障碍",
+    "医学教育",
+    "教学设计警示"
+   ],
+   "status": "已更新",
+   "evidence_score": 3,
+   "quick_card_zh": {
+    "做了什么": "泰国苏兰拉里理工大学药理学课在抗菌药物大课后，给 AI 组学生开放自建的复习机器人 PharmBot（Google Apps Script + Gemini 2.5 Flash-Lite，限定学科范围、会追问、即时纠错），只发了一份书面手册和一封提醒邮件，没有课堂演示，也不计分，自愿使用 3 周。",
+    "效果如何": "44.4% 的学生一条消息都没发，只有 11.1% 达到最低有效使用量；两组成绩没有差异（校正均分 9.67 vs 9.80），对照组行为投入反而更高；但 AI 组满意度达 3.95/5。",
+    "我可以怎么试": "【推论】开放 AI 复习助手时，在课上花 10–15 分钟现场演示，让每个学生当堂问出前三个问题；再布置一个计少量平时分的小任务（如提交一次与 AI 讨论错题的记录）。",
+    "需要准备": "一个限定学科范围、会追问的助手（低成本模型即可）、后台使用日志、一次课堂演示。",
+    "最大的坑": "满意度高不等于有人在用，要看后台的真实使用数据。"
+   },
+   "quick_card_en": {
+    "What they did": "After a lecture on antimicrobials, a pharmacology course at Suranaree University of Technology in Thailand gave the AI group a home-built review chatbot, PharmBot (Google Apps Script with Gemini 2.5 Flash-Lite, restricted to the topic, asking follow-up questions and correcting errors). Students got only a written manual and one reminder email: no in-class demo and no graded task, with voluntary use for 3 weeks.",
+    "What happened": "44.4% never sent a single message, and only 11.1% reached the minimum meaningful exposure. Scores did not differ (adjusted means 9.67 vs 9.80), and the control group showed higher behavioural engagement. Yet the AI group rated satisfaction at 3.95/5.",
+    "Try it yourself": "When you launch an AI review assistant, spend 10–15 minutes demonstrating it in class and have every student ask their first three questions on the spot. Add a small graded task, such as submitting one AI conversation about a mistake they made.",
+    "What you need": "A topic-restricted assistant that asks follow-up questions (a low-cost model is enough), usage logs, and one in-class demo.",
+    "Biggest pitfall": "High satisfaction does not mean anyone is using it. Check the actual usage logs."
+   },
+   "followup_due": "2027-12-23",
+   "path": "cases/higher-ed/019-th-sut-pharmacology-voluntary-chatbot-quasi-exp.md",
+   "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/higher-ed/019-th-sut-pharmacology-voluntary-chatbot-quasi-exp.md",
+   "en": {
+    "stage": "Higher education",
+    "perspective": "Learning",
+    "ai_role": "Personalised practice & study companion",
+    "deployment_mode": "Custom-built system",
+    "evidence_level": "Quasi-experiment / controlled evaluation",
+    "subject_area": "Medicine & health",
+    "country_region": "Thailand",
+    "model_era": "Reasoning & multimodal models (2025–)",
+    "cost_access": "Free tools are enough",
+    "implementer": "Researcher who also teaches the course",
+    "tested_without_ai": "Yes"
+   }
+  }
+ ]
+}

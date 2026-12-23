@@ -1,0 +1,26 @@
+# 维护者请在申请 Zenodo DOI 前，把 authors 换成真实姓名（可加 ORCID 与单位）。
+# Maintainers: before minting a Zenodo DOI, replace authors with real names (and ORCID/affiliation if wished).
+cff-version: 1.2.0
+message: "如果使用本案例库，请按以下信息引用。If you use this collection, please cite it as below."
+type: dataset
+title: "全球 AI 辅助教学案例库 / AI Teaching Cases: a verified global collection of AI-assisted teaching and learning cases"
+authors:
+  - name: "alonegg and contributors"
+repository-code: "https://github.com/oMygpt/ai-teaching-cases"
+url: "https://github.com/oMygpt/ai-teaching-cases"
+abstract: >-
+  A curated, source-verified collection of real-world cases of AI-assisted teaching and learning
+  across K-12, higher education and lifelong learning. Each case card separates findings from the
+  original source from curator inferences, anchors key numbers to page locations, and includes a
+  bilingual teacher quick card. Cross-case teaching patterns, a toolkit of reusable prompts,
+  checklists and rubrics, and a mapping to the UNESCO AI Competency Framework for Teachers are included.
+keywords:
+  - artificial intelligence in education
+  - generative AI
+  - teaching cases
+  - teacher professional development
+  - evidence-based practice
+  - UNESCO AI competency framework
+license: CC-BY-4.0
+version: "3.0.0"
+date-released: "2026-12-23"

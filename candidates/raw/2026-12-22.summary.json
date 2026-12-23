@@ -1,0 +1,105 @@
+{
+  "days": 30,
+  "since": "2026-11-22",
+  "fetched": 1644,
+  "rule_passed": 1098,
+  "rule_rejected": {
+    "未命中场景词": 181,
+    "类型排除:erratum": 5,
+    "类型排除:review": 36,
+    "类型排除:software": 12,
+    "类型排除:dataset": 51,
+    "纯模型测评/数据集": 13,
+    "类型排除:study-registration": 29,
+    "未命中技术词": 147,
+    "综述/系统评价": 68,
+    "类型排除:book-review": 2,
+    "类型排除:supplementary-materials": 2
+  },
+  "duplicates_removed": 144,
+  "existing_cases_removed": [],
+  "candidates": 954,
+  "sources": {
+    "openalex": {
+      "ok": true,
+      "n": 800,
+      "secs": 6.6
+    },
+    "ce": {
+      "ok": true,
+      "n": 12,
+      "secs": 0.1
+    },
+    "ceai": {
+      "ok": true,
+      "n": 81,
+      "secs": 0.1
+    },
+    "bjet": {
+      "ok": true,
+      "n": 5,
+      "secs": 0.1
+    },
+    "li": {
+      "ok": true,
+      "n": 49,
+      "secs": 0.1
+    },
+    "arxiv": {
+      "ok": true,
+      "n": 334,
+      "secs": 0.1
+    },
+    "edarxiv": {
+      "ok": true,
+      "n": 125,
+      "secs": 113.0
+    },
+    "eric": {
+      "ok": true,
+      "n": 119,
+      "secs": 4.9
+    },
+    "jisc": {
+      "ok": true,
+      "n": 10,
+      "secs": 1.2
+    },
+    "edtechhub": {
+      "ok": true,
+      "n": 2,
+      "secs": 1.2
+    },
+    "oecd": {
+      "ok": true,
+      "n": 2,
+      "secs": 0.0
+    },
+    "sydney": {
+      "ok": true,
+      "n": 1,
+      "secs": 3.7
+    },
+    "nus": {
+      "ok": true,
+      "n": 0,
+      "secs": 1.0
+    },
+    "hku": {
+      "ok": true,
+      "n": 4,
+      "secs": 2.0
+    },
+    "mit": {
+      "ok": true,
+      "n": 0,
+      "secs": 0.1
+    },
+    "paperdaily": {
+      "ok": true,
+      "n": 100,
+      "secs": 3.8
+    }
+  },
+  "output": "candidates/raw/2026-12-22.jsonl"
+}

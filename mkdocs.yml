@@ -1,0 +1,64 @@
+# 网站基础配置。导航由 scripts/build_site.py 生成到 mkdocs.gen.yml（INHERIT 本文件）。
+# 构建：python3 scripts/build_site.py && mkdocs build -f mkdocs.gen.yml --strict
+site_name: 全球 AI 辅助教学案例库 · AI Teaching Cases
+site_description: 经过原文核实的全球 AI 辅助教学案例、教学模式与教师工具包 / Source-verified AI teaching cases, patterns and a teacher toolkit
+site_url: https://omygpt.github.io/ai-teaching-cases/
+repo_url: https://github.com/oMygpt/ai-teaching-cases
+repo_name: oMygpt/ai-teaching-cases
+edit_uri: ""
+copyright: 内容 CC BY 4.0 · 代码 MIT · Content CC BY 4.0 · Code MIT
+docs_dir: _site_src
+site_dir: site
+use_directory_urls: false
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      toggle:
+        icon: material/weather-night
+        name: 深色模式 Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      toggle:
+        icon: material/weather-sunny
+        name: 浅色模式 Light mode
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+      # 保留中文等非 ASCII 字符，锚点与 GitHub 一致（如 #2-新案例卡核查清单）
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+extra_css:
+  - assets/css/extra.css
+extra_javascript:
+  - assets/js/browser.js
+
+validation:
+  omitted_files: warn
+  absolute_links: info
+  unrecognized_links: warn
+  anchors: info

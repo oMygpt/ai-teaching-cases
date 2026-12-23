@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 没有 GitHub 账号？/ No GitHub account?
+    url: https://github.com/oMygpt/ai-teaching-cases/blob/main/docs/submission-form.md
+    about: 用在线表单投稿（链接见此页）/ Use the online form (link on this page)

@@ -1,0 +1,23 @@
+{
+  "title": "全球 AI 辅助教学案例库 / AI Teaching Cases: a verified global collection of AI-assisted teaching and learning cases",
+  "upload_type": "dataset",
+  "description": "<p>A curated, source-verified collection of real-world cases of AI-assisted teaching and learning across K-12, higher education and lifelong learning. Each case card separates findings from the original source from curator inferences, anchors key numbers to page locations, and includes a bilingual teacher quick card. The release also contains cross-case teaching patterns, a toolkit of reusable prompts, checklists and rubrics, structured data (data/cases.json) and a mapping to the UNESCO AI Competency Framework for Teachers.</p><p>Content is licensed CC BY 4.0; scripts are MIT. Quoted third-party material remains under its original copyright.</p>",
+  "creators": [
+    {"name": "alonegg and contributors"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "artificial intelligence in education",
+    "generative AI",
+    "teaching cases",
+    "teacher professional development",
+    "evidence-based practice",
+    "UNESCO AI competency framework"
+  ],
+  "related_identifiers": [
+    {"identifier": "10.54675/ZJTE2084", "relation": "references", "scheme": "doi"}
+  ],
+  "language": "zho",
+  "version": "3.0.0"
+}

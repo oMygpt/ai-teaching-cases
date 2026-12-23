@@ -1,0 +1,40 @@
+{
+  "_comment": "自动采集信源清单。依据 docs/channels-strategy.md 中 2026-12-22 已核实可用的入口。enabled=false 可临时停用某个源。任何源失败只记日志，不中断其他源。",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) ai-teaching-cases-intake/1.0",
+  "sources": [
+    {
+      "id": "openalex",
+      "name": "OpenAlex API",
+      "layer": "L1",
+      "kind": "openalex",
+      "enabled": true,
+      "base": "https://api.openalex.org/works",
+      "per_query": 100,
+      "queries": [
+        {"name": "对照/准实验", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|GPT-4o|AI tutor|AI chatbot|chatbot|GenAI|artificial intelligence,title.search:randomized|randomised|random assignment|control group|quasi-experimental|quasi-experimental|field experiment|controlled experiment|RCT", "priority": 3},
+        {"name": "负向/风险结果", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|AI tutor|chatbot|GenAI,title.search:harm|harms|detrimental|dependence|dependency|over-reliance|overreliance|undermine|undermines|impair|impairs|cognitive offloading|metacognitive laziness|reduced engagement|no significant", "priority": 3},
+        {"name": "全球南方机构", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|AI tutor|chatbot|GenAI|artificial intelligence,title.search:students|teachers|classroom|learners|pupils|school,authorships.institutions.country_code:NG|KE|IN|BR|ZA|PK|GH|ID|BD|CO|MX|PH|VN|EG|ET|TZ|RW|PE|CL|AR|UG|MA", "priority": 2},
+        {"name": "K12", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|AI tutor|chatbot|GenAI|artificial intelligence,title.search:K-12|K–12|primary school|secondary school|high school|middle school|pupils|elementary", "priority": 2},
+        {"name": "教师侧（教）", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|GenAI|artificial intelligence,title.search:teachers|teacher|lesson planning|grading|feedback to teachers|professional development", "priority": 2},
+        {"name": "终身学习/自主学习", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|AI tutor|chatbot|GenAI,title.search:self-directed|lifelong learning|adult learners|adult learner|language learning|self-regulated|MOOC|online learners|informal learning", "priority": 2},
+        {"name": "东亚（中国/日本/韩国）机构", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|AI tutor|chatbot|GenAI|artificial intelligence,title.search:students|teachers|classroom|learners|course,authorships.institutions.country_code:CN|JP|KR|HK|TW", "priority": 2},
+        {"name": "教育 AI 实证（宽口径）", "filter": "title.search:generative AI|generative artificial intelligence|large language model|large language models|LLM|LLMs|ChatGPT|GPT-4|AI tutor|AI chatbot|GenAI,title.search:students|classroom|learners|course|undergraduate|lecture", "primary_subfield": "3304|3204", "priority": 1}
+      ]
+    },
+    {"id": "ce", "name": "Computers & Education RSS", "layer": "L1", "kind": "rss", "enabled": true, "url": "https://rss.sciencedirect.com/publication/science/03601315", "undated_policy": "keep"},
+    {"id": "ceai", "name": "Computers and Education: Artificial Intelligence RSS", "layer": "L1", "kind": "rss", "enabled": true, "url": "https://rss.sciencedirect.com/publication/science/2666920X", "undated_policy": "keep"},
+    {"id": "bjet", "name": "British Journal of Educational Technology RSS", "layer": "L1", "kind": "rss", "enabled": true, "url": "https://bera-journals.onlinelibrary.wiley.com/feed/14678535/most-recent"},
+    {"id": "li", "name": "Learning and Instruction RSS", "layer": "L1", "kind": "rss", "enabled": true, "url": "https://rss.sciencedirect.com/publication/science/09594752", "undated_policy": "keep"},
+    {"id": "arxiv", "name": "arXiv cs.CY + cs.HC API", "layer": "L1", "kind": "arxiv", "enabled": true, "url": "https://export.arxiv.org/api/query", "rss_fallback": "https://rss.arxiv.org/rss/cs.CY+cs.HC", "max_results": 400},
+    {"id": "edarxiv", "name": "EdArXiv (OSF API)", "layer": "L1", "kind": "osf", "enabled": true, "url": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=edarxiv&sort=-date_published", "max_pages": 15},
+    {"id": "eric", "name": "ERIC API", "layer": "L1", "kind": "eric", "enabled": true, "url": "https://api.ies.ed.gov/eric/", "rows": 200, "retries": 3, "searches": ["generative artificial intelligence classroom", "ChatGPT students", "large language model teachers", "artificial intelligence education experiment"]},
+    {"id": "jisc", "name": "Jisc 国家 AI 中心 RSS", "layer": "L2", "kind": "rss", "enabled": true, "url": "https://nationalcentreforai.jiscinvolve.org/wp/feed/"},
+    {"id": "edtechhub", "name": "EdTech Hub RSS", "layer": "L2", "kind": "rss", "enabled": true, "url": "https://edtechhub.org/feed/"},
+    {"id": "oecd", "name": "OECD 教育博客 RSS", "layer": "L2", "kind": "rss", "enabled": true, "url": "https://oecdedutoday.com/feed/"},
+    {"id": "sydney", "name": "Teaching@Sydney RSS", "layer": "L3", "kind": "rss", "enabled": true, "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/feed/"},
+    {"id": "nus", "name": "NUS Teaching Connections RSS", "layer": "L3", "kind": "rss", "enabled": true, "url": "https://blog.nus.edu.sg/teachingconnections/feed/"},
+    {"id": "hku", "name": "HKU TALIC RSS", "layer": "L3", "kind": "rss", "enabled": true, "url": "https://talic.hku.hk/feed/"},
+    {"id": "mit", "name": "MIT Teaching + Learning Lab RSS", "layer": "L3", "kind": "rss", "enabled": true, "url": "https://tll.mit.edu/feed/"},
+    {"id": "paperdaily", "name": "PaperDaily 主题 T14414（本地 CLI，只读列表，不调用问答）", "layer": "L1", "kind": "paperdaily", "enabled": true, "cli": "/workspace/paperdaily-skills/paperdaily/scenarios/pd.py", "topic": "T14414", "limit": 100}
+  ]
+}

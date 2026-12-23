@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-22",
+  "rows": [
+    {
+      "id": "ATC-003",
+      "label": "真案例",
+      "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-base",
+      "stage1_pass": true,
+      "stage1_why": "",
+      "stage2_score": 95,
+      "stage2_is_real_case": true,
+      "source_tier": "S1",
+      "summary_zh": "哈佛大学物理课RCT显示，基于教育学原则设计的AI导师在两周干预后，其学习增益显著优于传统课堂主动学习，且学生投入度更高。"
+    },
+    {
+      "id": "ATC-008",
+      "label": "真案例",
+      "title": "From Chalkboards to Chatbots: Evaluating the Impact of Generative AI on Learning Outcomes ",
+      "stage1_pass": true,
+      "stage1_why": "",
+      "stage2_score": 92,
+      "stage2_is_real_case": true,
+      "source_tier": "S1",
+      "summary_zh": "世界银行在尼日利亚公立中学的RCT表明，结合教师引导和特定提示词设计的免费通用AI（Copilot），能显著提升学生英语及综合成绩，成本效益高。"
+    },
+    {
+      "id": "ATC-001",
+      "label": "真案例",
+      "title": "AI tool reduced primary teachers’ lesson planning time by a quarter, but views on the tool",
+      "stage1_pass": true,
+      "stage1_why": "",
+      "stage2_score": 88,
+      "stage2_is_real_case": true,
+      "source_tier": "S1",
+      "summary_zh": "EEF对Aila工具的评估发现，AI备课助手使小学教师每周节省约24%备课时间且未降低质量，但资深教师偏好改编现有资源，整体评价不一。"
+    },
+    {
+      "id": "NEG-1",
+      "label": "非案例：系统综述",
+      "title": "Generative AI in Education: A Systematic Review of Opportunities, Challenges and Future Di",
+      "stage1_pass": false,
+      "stage1_why": "综述",
+      "stage2_score": 10,
+      "stage2_is_real_case": false,
+      "source_tier": "S1",
+      "summary_zh": "这是一篇关于生成式AI在教育中应用的系统性文献综述，汇总了120项研究，本身不包含新的实证教学案例数据。"
+    },
+    {
+      "id": "NEG-2",
+      "label": "非案例：观点文章",
+      "title": "Why every teacher should try ChatGPT: five reasons AI will transform your classroom",
+      "stage1_pass": false,
+      "stage1_why": "观点",
+      "stage2_score": 5,
+      "stage2_is_real_case": false,
+      "source_tier": "S4",
+      "summary_zh": "这是一篇博客观点文章，作者主观阐述教师应使用ChatGPT的理由，缺乏具体的实施场景、数据支持或严谨的教学设计描述。"
+    },
+    {
+      "id": "NEG-3",
+      "label": "非案例：厂商宣传",
+      "title": "Introducing StudyBuddy AI: the smartest homework helper for students and schools",
+      "stage1_pass": false,
+      "stage1_why": "宣传",
+      "stage2_score": 5,
+      "stage2_is_real_case": false,
+      "source_tier": "S4",
+      "summary_zh": "这是厂商StudyBuddy AI的产品宣传页，仅介绍功能并促销，无真实学校落地案例、用户反馈或效果证据。"
+    },
+    {
+      "id": "NEG-4",
+      "label": "非案例：模型测评",
+      "title": "Benchmarking large language models on university mathematics exam questions",
+      "stage1_pass": false,
+      "stage1_why": "测评",
+      "stage2_score": 10,
+      "stage2_is_real_case": false,
+      "source_tier": "S1",
+      "summary_zh": "该案例为LLM在数学考试题上的基准测试，明确无学生参与，属于模型能力评估而非真实教学实践，不符合收录标准。"
+    }
+  ],
+  "positive_min": 88,
+  "negative_max": 10,
+  "separated": true,
+  "stage1_positive_all_pass": true,
+  "stage1_negative_all_reject": true,
+  "usage": {
+    "stage1": {
+      "calls": 1,
+      "prompt_tokens": 1292,
+      "completion_tokens": 232,
+      "reasoning_tokens": 0,
+      "total_tokens": 1524
+    },
+    "stage2": {
+      "calls": 2,
+      "prompt_tokens": 4576,
+      "completion_tokens": 1266,
+      "reasoning_tokens": 0,
+      "total_tokens": 5842
+    },
+    "all": {
+      "calls": 3,
+      "prompt_tokens": 5868,
+      "completion_tokens": 1498,
+      "reasoning_tokens": 0,
+      "total_tokens": 7366
+    }
+  }
+}

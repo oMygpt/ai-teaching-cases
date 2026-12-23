@@ -1,0 +1,32 @@
+{
+  "input": "/workspace/ai-teaching-cases/candidates/raw/2026-12-22.jsonl",
+  "candidates_total": 954,
+  "sent_stage1": 70,
+  "stage1_passed": 46,
+  "stage2_scored": 46,
+  "usage": {
+    "stage1": {
+      "calls": 5,
+      "prompt_tokens": 8510,
+      "completion_tokens": 2199,
+      "reasoning_tokens": 0,
+      "total_tokens": 10709
+    },
+    "stage2": {
+      "calls": 8,
+      "prompt_tokens": 23009,
+      "completion_tokens": 8605,
+      "reasoning_tokens": 0,
+      "total_tokens": 31614
+    },
+    "all": {
+      "calls": 13,
+      "prompt_tokens": 31519,
+      "completion_tokens": 10804,
+      "reasoning_tokens": 0,
+      "total_tokens": 42323
+    }
+  },
+  "output": "/workspace/ai-teaching-cases/candidates/screened/2026-12-22.jsonl",
+  "note": "含补判第一级通过但超出第二级上限的 6 条（4247 token）"
+}

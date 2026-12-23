@@ -1,0 +1,82 @@
+name: 实践笔记投稿 / Submit a practice note
+description: 分享你自己课堂里的 AI 教学尝试，包括没成功的 / Share your own AI classroom attempt, including ones that didn't work
+title: "[实践笔记 Practice note] "
+labels: ["practice-note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        实践笔记会标注 **“未经实证”** 发布，编者只核对基本信息。可以用任何语言写。规则见 [practice-notes/README.md](https://github.com/oMygpt/ai-teaching-cases/blob/main/practice-notes/README.md)。
+        Practice notes are published as **"Not empirically verified"**. Write in any language.
+  - type: input
+    id: author
+    attributes:
+      label: 署名 / Name to publish
+      description: 可以用化名，或只写“某市公立初中英语教师”。/ A pseudonym or role description is fine.
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: 国家地区、学校类型、学段、学科、班级人数 / Country, school type, stage, subject, class size
+      placeholder: 例如：肯尼亚，乡村公立中学，九年级，数学，60 人
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: 用了什么 AI 工具 / AI tools used
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题 / The problem you wanted to solve
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: 怎么做的 / What you did
+      description: 课前准备、AI 用在哪个环节、给学生的提示词或指令、设了什么限制。/ Preparation, where AI fit in the lesson, prompts given to students, limits set.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 学生的反应和结果，你怎么判断的 / What happened and how you judged it
+    validations:
+      required: true
+  - type: textarea
+    id: failed
+    attributes:
+      label: 哪里没成功、下次怎么改 / What didn't work and what you'd change
+      description: 最有价值的部分。/ The most valuable part.
+    validations:
+      required: true
+  - type: dropdown
+    id: self_rated
+    attributes:
+      label: 你觉得效果如何 / Your overall judgement
+      options: ["有效 / Worked", "部分有效 / Partly worked", "无效 / Did not work", "说不清 / Unclear"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 同意与声明 / Consent and declarations
+      options:
+        - label: 这是我实际做过的教学，不是设想 / This actually happened in my teaching
+          required: true
+        - label: 内容中没有学生真实姓名或可识别身份的信息 / No student names or identifying information
+          required: true
+        - label: 如引用学生作品或对话，已获得学生（未成年人含监护人）和学校同意 / If student work is quoted, I have consent from students (and guardians for minors) and the school
+        - label: 我同意以 CC BY 4.0 发布，署上面填写的名字 / I agree to publish under CC BY 4.0 with the name above
+          required: true
+  - type: input
+    id: coi
+    attributes:
+      label: 利益声明 / Conflict of interest
+      description: 你是否开发、销售或受雇于相关 AI 工具？没有就写“无”。/ Do you develop, sell or work for the tool? Write "none" if not.
+    validations:
+      required: true
