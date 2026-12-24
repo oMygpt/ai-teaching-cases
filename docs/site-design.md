@@ -11,8 +11,8 @@
 | EEF《教与学工具包》（英国教育基金会） | 每个条目都把**效果、成本、证据强度**三件事并排放在最上面，证据强度用锁形图标表示，一眼能比较 |
 | 哈佛 metaLAB「AI Pedagogy Project」 | 两大块：**入门指南**（零基础教程 + 资源）和**作业/活动库**（可按学科、技能、工具、主题筛选），作业来自全球老师 |
 | 悉尼大学“两轨评估”（two-lane approach） | 把评估分成“安全轨”（考试、口试等，检验学会了没有）和“开放轨”（允许用 AI 的学习型任务），给老师一个清楚的作业改造框架 |
-| Gallup / 沃尔顿家族基金会教师调查（2025） | 每周用 AI 的老师自报每周省 5.9 小时；但只有 19% 的老师说学校有 AI 政策，68% 没有接受过学校或学区提供的培训；有政策的学校省时更多（每周 2.3 小时 vs 1.7 小时） |
-| RAND 美国教育者调查（2025） | AI 使用增长很快，但学校的指引和培训跟不上；只有 34% 的教师说学校有与学术诚信相关的 AI 政策；培训应讲清 AI 是补充学习而不是替代学习 |
+| Gallup / 沃尔顿家族基金会教师调查（2025，2,232 名美国公立中小学教师） | 每周用 AI 的老师自报每周省 5.9 小时；但只有 19% 的老师说学校有 AI 政策，68% 在 2024–25 学年没有参加过学校或学区提供的 AI 培训，自学的（52%）多于接受学校培训的（31%）；有政策的学校省时更多（每周 2.3 小时 vs 1.7 小时） |
+| RAND 美国教育者调查（2025） | AI 使用增长很快，但学校的指引和培训跟不上；只有 34% 的教师说学校或学区有与学术诚信相关的 AI 政策；八成以上学生说老师没有明确教过怎么用 AI 做功课；建议培训讲清 AI 是补充学习而不是替代学习 |
 
 【推论】由此看，老师最缺的不只是“案例”，还有**怎么开始**、**学校层面的规则**（课程 AI 使用说明、家长沟通、评价改造）和**教研组能直接拿去用的培训材料**。
 
@@ -81,10 +81,10 @@
 - EEF Teaching and Learning Toolkit：https://educationendowmentfoundation.org.uk/news/updates-ten-strands-toolkit ；https://researchschool.org.uk/bradford/news/exploring-the-toolkit-impact-evidence-strength-and-cost
 - metaLAB (at) Harvard, AI Pedagogy Project：https://metalab.harvard.edu/p/ai-pedagogy-project ；https://www.brandeis.edu/ai-task-force/ai-literacy/ai-teaching-learning/assignments.html
 - University of Sydney, two-lane approach：https://www.sydney.edu.au/news-opinion/news/2024/11/27/university-of-sydney-ai-assessment-policy.html ；https://educational-innovation.sydney.edu.au/teaching@sydney/?p=21264
-- Gallup & Walton Family Foundation (2025), *Teaching for Tomorrow*：https://news.gallup.com/poll/691967/three-teachers-weekly-saving-time.aspx ；https://www.waltonfamilyfoundation.org/the-ai-dividend-new-survey-shows-ai-is-helping-teachers-reclaim-valuable-time
+- Gallup & Walton Family Foundation (2025), *Teaching for Tomorrow: Unlocking Six Weeks a Year With AI*：https://static.waltonfamilyfoundation.org/df/fb/eba12807470a9402d7433cc47dba/teaching-for-tomorrow-unlocking-six-weeks-a-year-with-ai-report.pdf ；https://news.gallup.com/poll/691967/three-teachers-weekly-saving-time.aspx
 - RAND (2025), *AI Use in Schools Is Quickly Increasing but Guidance Lags Behind*：https://www.rand.org/pubs/research_reports/RRA4180-1.html
 
-以上调查数字来自检索结果中的报告摘要与新闻稿，引用到正式材料前请打开原报告核对。
+以上数字已于 2026-12-24 对照原文核对：Gallup/沃尔顿的 19%、68%、2.3 vs 1.7 小时见报告 PDF；5.9 小时见 Gallup 页面；RAND 的 34%、80% 和“补充而非替代”见 RAND 报告页的 Key Takeaways 与 Recommendations。
 
 ---
 

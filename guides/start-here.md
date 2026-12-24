@@ -13,16 +13,17 @@
     - [ATC-018 智利计量经济学](../cases/higher-ed/018-cl-uai-econometrics-gpt-guidance-rcts.md)：只发链接没用，教会用法才提分；
     - [ATC-001 英国小学备课](../cases/k12/001-uk-eef-aila-lesson-planning-rct.md)：AI 备课能省下约四分之一时间。
 2. **看一个模式**：[P05 撤掉 AI 再测一次](../patterns/P05-test-without-ai.md)，这是全库最重要的一条。
-3. **试一样工具**：把 [护栏导师提示词](../toolkit/prompts/guardrailed-tutor.md) 改成你学科的一道题，然后扮演学生，连问五次“直接告诉我答案”，看它会不会松口。
+3. **试一条提示词**：打开 [提示词库](../toolkit/prompt-library/README.md)，挑一条你明天就用得上的（备课用 PL-01，出题用 PL-10，给学生用 PL-30）。把 PL-30 护栏导师改成你学科的一道题，然后扮演学生，连问五次“直接告诉我答案”，看它会不会松口。
 
 ## 按身份
 
 ### 我还没怎么用过 AI 教学
 
-1. [AI 素养第一课](../toolkit/lessons/ai-literacy-first-lesson.md)：一节 40 分钟、任何学科都能上的课。
-2. [三封“导师式用法”指导邮件](../toolkit/student-guidance/uai-three-emails.md)：三条可以直接发给学生的提示词。
-3. [上线 AI 学习工具前的检查清单](../toolkit/checklists/launching-an-ai-tool.md)：第一次让学生用之前过一遍。
-4. 在 [案例浏览](https://omygpt.github.io/ai-teaching-cases/browse.html) 里勾选“免费工具即可复现”，找一个和你学段相近的案例。
+1. [提示词库](../toolkit/prompt-library/README.md)：先从备课（①）和出题（②）开始，自己用顺手了，再给学生用（④）。
+2. [AI 素养第一课](../toolkit/lessons/ai-literacy-first-lesson.md)：一节 40 分钟、任何学科都能上的课。
+3. [三封“导师式用法”指导邮件](../toolkit/student-guidance/uai-three-emails.md)：三条可以直接发给学生的提示词。
+4. [上线 AI 学习工具前的检查清单](../toolkit/checklists/launching-an-ai-tool.md)：第一次让学生用之前过一遍。
+5. 在 [案例浏览](https://omygpt.github.io/ai-teaching-cases/browse.html) 里勾选“免费工具即可复现”，找一个和你学段相近的案例。
 
 ### 我已经在课上用 AI
 
@@ -42,7 +43,7 @@
 ### 我是学校管理者
 
 1. [P01 教会用法，而不只是给工具](../patterns/P01-teach-usage-not-just-access.md)：采购了工具，不等于学生会用。
-2. [选择 AI 教学工具的检查清单](../toolkit/checklists/choosing-an-ai-tool.md)：采购前问供应商哪些问题。
+2. [选择 AI 教学工具的检查清单](../toolkit/checklists/choosing-an-ai-tool.md)：采购前问供应商哪些问题；再用 [模型评测](../model-eval/README.md) 的 30 分钟自测流程比较两三个候选。
 3. [给家长的一封信](../toolkit/communication/parent-letter.md) 和 [课程 AI 使用说明模板](../toolkit/policies/course-ai-use-statement.md)：学校规则的起点。
 4. [怎么读懂证据](reading-evidence.md)：判断供应商给的“效果数据”靠不靠谱。
 

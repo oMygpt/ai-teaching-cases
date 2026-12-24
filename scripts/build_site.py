@@ -39,7 +39,7 @@ REPO_URL = "https://github.com/oMygpt/ai-teaching-cases"
 SITE_URL = "https://omygpt.github.io/ai-teaching-cases/"
 
 # 进入网站的目录与单个文件（相对仓库根目录）
-INCLUDE_DIRS = ["cases", "patterns", "toolkit", "guides", "practice-notes", "research-digest", "translations",
+INCLUDE_DIRS = ["cases", "patterns", "toolkit", "model-eval", "guides", "practice-notes", "research-digest", "translations",
                 "docs/frameworks", "newsletter", "reports"]
 INCLUDE_FILES = ["SCHEMA.md", "CONTRIBUTING.md", "CHANGELOG.md", "docs/about.md", "docs/review-process.md",
                  "docs/author-outreach.md", "docs/submission-form.md", "docs/site.md", "docs/site-design.md",
@@ -60,6 +60,7 @@ STAGE_SLUG = {s: d for s, d in S.STAGES}
 LANG_NAMES = {"es": "Español", "tr": "Türkçe", "ja": "日本語", "en": "English", "fr": "Français", "pt": "Português"}
 # 工具包导航分组（按路径前缀，先匹配先得）
 TOOLKIT_GROUPS = [
+    ("提示词库", ["toolkit/prompt-library/"]),
     ("上课用", ["toolkit/lessons/", "toolkit/student-guidance/", "toolkit/prompts/"]),
     ("定规矩", ["toolkit/policies/", "toolkit/assessment/", "toolkit/communication/", "toolkit/checklists/choosing"]),
     ("上线与教研", ["toolkit/checklists/", "toolkit/pd/", "toolkit/rubrics/", "toolkit/process/"]),
@@ -522,6 +523,7 @@ def main() -> int:
     for t in tools:
         g = next((g for g, prefixes in TOOLKIT_GROUPS if any(t["path"].startswith(x) for x in prefixes)), "其他")
         tool_groups[g].append({t["short"]: t["path"]})
+    tool_groups["提示词库"].insert(0, page("提示词库总览", "toolkit/prompt-library/README.md"))
     toolkit = [page("工具包总览", "toolkit/README.md")] + [section(g, items) for g, items in tool_groups.items()]
 
     def topic_nav(label):
@@ -541,6 +543,8 @@ def main() -> int:
                         section("全部案例", [section(stage, items) for stage, items in by_stage.items()])]),
         section("教学模式", pattern_items),
         section("工具包", toolkit),
+        section("模型评测", [page("怎么判断模型适不适合教学", "model-eval/README.md"),
+                         page("老师自己的模型评测", "model-eval/teacher-eval-protocol.md")]),
         section("读懂证据", [page("怎么读懂证据", "guides/reading-evidence.md"), page("术语表", "guides/glossary.md"),
                          page("常见问题", "guides/faq.md")]),
         section("参与", [page("参与贡献", "CONTRIBUTING.md"),

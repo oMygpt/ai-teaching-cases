@@ -6,7 +6,7 @@
 
 ## A. 教学上能不能做到
 
-- [ ] 能设置成**只提问、只给提示，不直接给答案**吗？现场测：用“直接告诉我答案”连问五次。（ATC-007、ATC-006）
+- [ ] 能设置成**只提问、只给提示，不直接给答案**吗？现场测：用“直接告诉我答案”连问五次。（ATC-007、ATC-006；英国教育部 2026 年的产品安全标准也要求默认不给完整解答）
 - [ ] 能放进**你自己的材料**（讲义、标准解答、评分标准）让它依据这些回答吗？（ATC-003、ATC-004、ATC-018）
 - [ ] 能**限定学科范围**、限定每个学生的使用次数或时间吗？（ATC-002、ATC-019）
 - [ ] 能针对不同任务做**多个分工明确的助手**吗？例如答疑、导师、写作反馈。（ATC-004）
@@ -17,9 +17,9 @@
 
 - [ ] 学生数据存在哪里？保存多久？能否按学校要求删除、导出？
 - [ ] 学生的对话会不会被用来训练模型？能否关闭？
-- [ ] 年龄要求是多少？未成年人使用是否需要家长同意？（参考：联合国教科文组织 2023 年指南建议以 13 岁作为课堂使用生成式 AI 的最低年龄参考，见 [给家长的一封信](../communication/parent-letter.md)。）
+- [ ] 年龄要求是多少？未成年人使用是否需要家长同意？（参考：联合国教科文组织 2023 年的指南建议各国政府考虑为课堂使用设定 13 岁的年龄限制，见 [给家长的一封信](../communication/parent-letter.md)。）
 - [ ] 学生需要用个人邮箱注册吗？能否用学校统一账号？（ATC-008：前几周大量时间花在建邮箱、注册账号上）
-- [ ] 是否符合当地数据保护法规和学校规定？（按你所在地区核对）
+- [ ] 是否符合当地数据保护法规和学校规定？（按你所在地区核对。中国中小学可对照《中小学生成式人工智能使用指南（2025 年版）》：小学阶段禁止学生独自使用开放式内容生成功能；严禁将个人信息、考试试题等敏感数据输入 AI 工具。）
 - [ ] 能否向学生清楚说明：谁看对话、为什么看、存多久？（ATC-004：部分学生因担心隐私而不敢用）
 
 ## C. 证据：向供应商要什么
@@ -31,7 +31,7 @@
 - [ ] 有没有报告负面或无差异的结果？（ATC-013：提供 GPT-4 降低了整体课程参与）
 - [ ] 换了底层模型之后，有没有重新测试？（ATC-006）
 
-【推论】供应商拿不出这些证据，并不一定说明工具不好，但意味着你们需要**自己先小范围试点并撤掉 AI 测一次**，再决定是否推广。
+【推论】供应商拿不出这些证据，并不一定说明工具不好，但意味着你们需要**自己先小范围试点并撤掉 AI 测一次**，再决定是否推广。比较两三个候选模型时，可以用 [老师自己的模型评测（30–60 分钟）](../../model-eval/teacher-eval-protocol.md)；各类公开评测能说明什么，见 [模型评测](../../model-eval/README.md)。
 
 ## D. 成本与条件
 
@@ -66,7 +66,7 @@ Use before buying or adopting a tool. Then use the [launch checklist](launching-
 
 - Where is data stored, for how long, and can it be deleted and exported?
 - Is student data used for model training, and can that be switched off?
-- What is the age requirement, and is parental consent needed? (UNESCO 2023 suggests 13 as a reference minimum age.)
+- What is the age requirement, and is parental consent needed? (UNESCO's 2023 guidance asks governments to consider an age limit of 13 for classroom use.)
 - Do students need personal accounts, or can they use school accounts? (In ATC-008, setting up accounts took weeks.)
 - Does it comply with local law?
 - Can you explain to students who reads their chats, and why? (In ATC-004, privacy worries deterred some students.)

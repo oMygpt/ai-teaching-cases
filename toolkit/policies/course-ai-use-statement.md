@@ -6,7 +6,7 @@
 
 ## 为什么需要
 
-- 【出处】RAND 2025 年的美国调查显示，只有 34% 的教师说学校有与学术诚信相关的 AI 政策（[RAND RRA4180-1](https://www.rand.org/pubs/research_reports/RRA4180-1.html)）；Gallup 与沃尔顿家族基金会 2025 年的调查中，只有 19% 的教师说学校有 AI 使用政策（[Gallup](https://news.gallup.com/poll/691967/three-teachers-weekly-saving-time.aspx)）。
+- 【出处】RAND 2025 年的美国调查显示，只有 34% 的教师说学校有与学术诚信相关的 AI 政策（[RAND RRA4180-1](https://www.rand.org/pubs/research_reports/RRA4180-1.html)）；Gallup 与沃尔顿家族基金会 2025 年的调查中，只有 19% 的教师说学校有 AI 使用政策（[报告](https://static.waltonfamilyfoundation.org/df/fb/eba12807470a9402d7433cc47dba/teaching-for-tomorrow-unlocking-six-weeks-a-year-with-ai-report.pdf)）。另据上面的 RAND 报告，八成以上的学生说老师没有明确教过他们怎么用 AI 做功课。
 - 【推论】学校层面没有规则时，最小的可行单位是**一门课、一份说明**：每项作业写清楚能不能用 AI、怎么用、怎么说明。
 - 【出处】只给工具、不讲用法，效果有限（ATC-018 只发“去用一下”的通知，成绩没有变化；ATC-019 只发书面手册，44.4% 的学生从未使用）。所以说明里除了“禁止什么”，也要写“推荐怎么用”。
 

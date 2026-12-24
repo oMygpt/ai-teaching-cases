@@ -15,7 +15,7 @@
 有。在 [案例浏览](https://omygpt.github.io/ai-teaching-cases/browse.html) 里把“成本”选成“免费工具即可复现”，目前有 9 个案例。ATC-008 用的是免费的 Microsoft Copilot，ATC-018 用的是免费 ChatGPT 里的课程定制 GPT。
 
 **学生年龄小，能用 AI 吗？**
-先看学校和当地的规定，以及工具的用户协议。联合国教科文组织 2023 年的指南建议把 13 岁作为课堂使用生成式 AI 的最低年龄参考。低年级可以由老师操作、全班一起看，学生不用自己的账号，见 [AI 素养第一课](../toolkit/lessons/ai-literacy-first-lesson.md) 和 [给家长的一封信](../toolkit/communication/parent-letter.md)。
+先看学校和当地的规定，以及工具的用户协议。据[联合国新闻](https://news.un.org/en/story/2023/09/1140477)报道，联合国教科文组织 2023 年的指南建议各国政府“考虑”为课堂使用生成式 AI 设定 13 岁的年龄限制。这是建议各国考虑的做法，不是统一规定。在中国，教育部基础教育教学指导委员会《中小学生成式人工智能使用指南（2025 年版）》规定：小学阶段禁止学生独自使用开放式内容生成功能，教师可在课内适当使用辅助教学；初中可适度探索生成内容的逻辑性分析；高中允许结合技术原理开展探究性学习。低年级可以由老师操作、全班一起看，学生不用自己的账号，见 [AI 素养第一课](../toolkit/lessons/ai-literacy-first-lesson.md) 和 [给家长的一封信](../toolkit/communication/parent-letter.md)。
 
 **用 AI 会不会让学生偷懒、学不会？**
 可能会，要看怎么用。ATC-007 中直接用普通 AI 的学生，撤掉 AI 后考试成绩更低；加了“只给提示”的护栏后，这种下降基本消失。见 [P02 护栏导师](../patterns/P02-guardrailed-tutor-hints-not-answers.md) 和 [作业与评价改造指南](../toolkit/assessment/assessment-redesign.md)。
@@ -43,7 +43,7 @@
 - **Is the evidence score official?** No. It is a transparent heuristic; see [How to read the evidence](reading-evidence.en.md).
 - **Why include negative results?** Knowing when something fails matters most. Six of the 19 cases are negative, null or mixed.
 - **No budget?** Filter the browser for "Free tools are enough". Nine cases qualify, for example ATC-008 (free Copilot) and ATC-018 (a custom GPT on free ChatGPT).
-- **Young students?** Follow local rules and the tool's terms. UNESCO 2023 suggests 13 as a reference minimum age for classroom use of generative AI. With younger pupils, the teacher operates the tool on a shared screen.
+- **Young students?** Follow local rules and the tool's terms. UNESCO's 2023 guidance asks governments to *consider* an age limit of 13 for classroom use of generative AI (UN News); it is not a binding rule. With younger pupils, the teacher operates the tool on a shared screen.
 - **Will AI make students lazy?** It can. Unguarded AI lowered AI-free exam scores in ATC-007, and guardrails removed that drop. See P02 and the assessment redesign guide.
 - **Why mostly English sources?** It is a gap we want to close. Please suggest non-English cases.
 - **Can I reuse the content?** Yes, under CC BY 4.0 with attribution. Quoted source material stays under its original copyright.

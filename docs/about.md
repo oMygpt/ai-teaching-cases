@@ -24,7 +24,13 @@
 
 ## 利益声明
 
-【待维护者填写】请在这里写明：维护者是否与任何 AI 公司、教育科技公司或所收录研究的作者存在雇佣、资助或合作关系。如果有，相关案例卡会单独标注。
+本库的维护者是一名**独立的高等教育研究者**，在高校任教（高级实验师）。本库是个人的独立研究与公益项目：
+
+- 不受任何 AI 公司、教育科技公司或出版机构委托，也不接受它们的资助、赞助或付费推广；
+- 与所收录研究的作者没有雇佣、资助或合作关系；
+- 案例的选择和评价只依据公开的 [收录门槛](../SCHEMA.md#6-收录门槛真案例) 和 [证据强度规则](../SCHEMA.md#5-证据强度05编者启发式评分)，与维护者所在单位无关，也不代表所在单位的立场。
+
+如果将来出现任何可能影响判断的关系（例如收录了维护者本人或其合作者的研究），会在这里和相关案例卡上单独注明。
 
 本库不接受付费收录，不收厂商宣传稿，也不做工具推荐排名。
 
@@ -63,7 +69,7 @@
 
 **Who.** Maintained by alonegg and contributors at [oMygpt/ai-teaching-cases](https://github.com/oMygpt/ai-teaching-cases). Cards are drafted with AI assistance, and every number and quotation is checked against the original by a curator. External reviewers are welcome.
 
-**Conflicts of interest.** [To be completed by the maintainers.] No paid inclusion, no vendor copy, no tool rankings.
+**Conflicts of interest.** The maintainer is an independent higher-education researcher who teaches at a university (Senior Laboratory Engineer). This is an independent, non-commercial project: it is not commissioned or funded by any AI company, edtech company or publisher. The maintainer has no employment, funding or collaboration ties with the authors of the included studies. Cases are selected and rated only by the public inclusion criteria and evidence rules, and the library does not represent the maintainer's institution. Any future relationship that could affect judgement, such as including the maintainer's own or collaborators' research, will be disclosed here and on the case card. There is no paid inclusion, no vendor copy and no tool ranking.
 
 **Privacy.** The site is hosted on GitHub Pages, with no analytics, ads, trackers or cookies. It uses system fonts, and search runs in your browser. The repository widget reads public data from the GitHub API, and GitHub handles access logs under its privacy statement. Contact details from submissions are never published.
 

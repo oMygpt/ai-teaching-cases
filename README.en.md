@@ -14,6 +14,8 @@ Case write-ups are in Chinese. **Every case opens with an English Teacher Quick 
 
 | I want to… | Go to |
 |---|---|
+| Use AI for planning, quizzes or tutoring right away | [Prompt library](toolkit/prompt-library/README.md): 50 copy-ready prompts by task (Chinese, with English versions) |
+| Choose a model for teaching | [Model evaluation](model-eval/README.md): what each kind of benchmark tells you, a current snapshot, and a 30-minute teacher protocol |
 | Not sure where to begin | [Start here](guides/start-here.en.md): reading paths by role |
 | See topics, pitfalls and how to judge evidence | [Topics](https://omygpt.github.io/ai-teaching-cases/en/topics.html) · [Pitfall digest](https://omygpt.github.io/ai-teaching-cases/en/pitfalls.html) · [How to read the evidence](guides/reading-evidence.en.md) |
 | Understand a case in five minutes | The **Teacher Quick Card** at the top of every case: what they did, what happened, try it yourself, what you need, biggest pitfall |

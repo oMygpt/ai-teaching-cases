@@ -16,7 +16,7 @@ Real classroom cases of teaching and learning with AI, each **verified line by l
 
 <!-- site:stats -->
 
-[Start here](../guides/start-here.en.md){ .md-button .md-button--primary } [Browse all cases](browse.md){ .md-button } [中文](../index.md){ .md-button }
+[Prompt library: 50 ready-to-use prompts](../toolkit/prompt-library/README.md){ .md-button .md-button--primary } [Start here](../guides/start-here.en.md){ .md-button } [Browse all cases](browse.md){ .md-button } [中文](../index.md){ .md-button }
 
 </div>
 
@@ -63,6 +63,14 @@ Real classroom cases of teaching and learning with AI, each **verified line by l
     Scores achieved with AI do not show learning. Decide which tasks are AI-free and which are open.
 
     [P05](../patterns/P05-test-without-ai.en.md) · [Assessment redesign](../toolkit/assessment/assessment-redesign.md) · [Course AI-use statement](../toolkit/policies/course-ai-use-statement.md)
+
+-   **Choose a model**
+
+    ---
+
+    Leading models now score 91–93% on pedagogy exam questions, so leaderboards no longer separate them. Test on your own students' mistakes.
+
+    [Model evaluation](../model-eval/README.md) · [Teacher protocol](../model-eval/teacher-eval-protocol.md)
 
 -   **Lead colleagues and set school rules**
 

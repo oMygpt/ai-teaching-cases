@@ -7,7 +7,7 @@
 ## 发信前先确认
 
 - [ ] 学校和当地对学生使用 AI、对学生数据的规定（是否需要家长同意）。
-- [ ] 所用工具的**年龄要求**和用户协议。不少 AI 服务对用户年龄有限制。联合国教科文组织 2023 年的《教育与研究中的生成式人工智能指南》建议把 13 岁作为在课堂上使用生成式 AI 的最低年龄参考（[联合国新闻](https://news.un.org/en/story/2023/09/1140477)）。这只是参考，不是统一规定，各地要求不同。
+- [ ] 所用工具的**年龄要求**和用户协议。不少 AI 服务对用户年龄有限制。联合国教科文组织 2023 年发布了《教育与研究中的生成式人工智能指南》。据[联合国新闻](https://news.un.org/en/story/2023/09/1140477)报道，指南建议各国政府“考虑”为课堂使用生成式 AI 设定 13 岁的年龄限制（原文：considering an age limit of 13 for their use in the classroom）。这是建议各国考虑的做法，不是统一规定，各地要求不同。在中国，《中小学生成式人工智能使用指南（2025 年版）》规定小学阶段禁止学生独自使用开放式内容生成功能，教师可在课内适当使用辅助教学（[全文](https://www.eol.cn/zhengce/wenjian/202505/t20250512_2667831.shtml)）。
 - [ ] 学生是用自己的账号，还是只看老师操作的屏幕。低年级建议由老师操作。
 - [ ] 对话记录谁能看、存多久、能不能删除。
 
@@ -50,7 +50,7 @@
 
 ## English version
 
-**Check before sending:** school and local rules on student AI use and data (is parental consent required?); the tool's age requirements and terms. UNESCO's 2023 guidance suggests 13 as a reference minimum age for classroom use of generative AI (a reference point, not a universal rule; local rules differ). Decide whether students log in or only watch the teacher's screen, and who can see chat logs and for how long.
+**Check before sending:** school and local rules on student AI use and data (is parental consent required?); the tool's age requirements and terms. UNESCO's 2023 guidance asks governments to consider "an age limit of 13 for their use in the classroom" (UN News). It is a recommendation to consider, not a universal rule, and local rules differ. Decide whether students log in or only watch the teacher's screen, and who can see chat logs and for how long.
 
 **Template**
 

@@ -50,6 +50,10 @@ markdown_extensions:
   - admonition
   - attr_list
   - md_in_html
+  # 代码块（提示词）右上角的一键复制按钮需要 highlight + superfences
+  - pymdownx.highlight:
+      use_pygments: true
+  - pymdownx.superfences
   - toc:
       permalink: true
       # 保留中文等非 ASCII 字符，锚点与 GitHub 一致（如 #2-新案例卡核查清单）

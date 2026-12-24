@@ -11,7 +11,7 @@ Pick the role closest to yours and work through three to five items. Case write-
     - [ATC-018, econometrics in Chile](../cases/higher-ed/018-cl-uai-econometrics-gpt-guidance-rcts.md): access alone did nothing; teaching students how to use AI raised grades.
     - [ATC-001, lesson planning in English primary schools](../cases/k12/001-uk-eef-aila-lesson-planning-rct.md): planning time fell by about a quarter.
 2. **Read one pattern:** [P05 Test without AI](../patterns/P05-test-without-ai.en.md), the most important lesson in the library.
-3. **Try one tool:** adapt the [guardrailed tutor prompt](../toolkit/prompts/guardrailed-tutor.md) to a problem in your subject. Then play the student and demand the answer five times.
+3. **Try one prompt:** pick one from the [prompt library](../toolkit/prompt-library/README.md) (PL-01 for planning, PL-10 for quizzes, PL-30 for a student tutor). Adapt the [guardrailed tutor prompt](../toolkit/prompts/guardrailed-tutor.md) to a problem in your subject. Then play the student and demand the answer five times.
 
 ## By role
 
@@ -20,7 +20,7 @@ Pick the role closest to yours and work through three to five items. Case write-
 **Already using AI in class.**
 
 - Check your practice against [P02 Guardrailed tutor](../patterns/P02-guardrailed-tutor-hints-not-answers.en.md) and [P05](../patterns/P05-test-without-ai.en.md).
-- Then work through the [assessment redesign guide](../toolkit/assessment/assessment-redesign.md), the [course AI-use statement](../toolkit/policies/course-ai-use-statement.md) and the [chat-log review routine](../toolkit/process/chat-log-review-routine.md).
+- Before choosing a model, run the [teacher evaluation protocol](../model-eval/teacher-eval-protocol.md). Then work through the [assessment redesign guide](../toolkit/assessment/assessment-redesign.md), the [course AI-use statement](../toolkit/policies/course-ai-use-statement.md) and the [chat-log review routine](../toolkit/process/chat-log-review-routine.md).
 - Share what happened, good or bad, as a [practice note](../practice-notes/README.md).
 
 **Department head or PD lead.** Use the [workshop kit](../toolkit/pd/teacher-workshop-kit.md), the [patterns overview](../patterns/README.md), the [lesson-plan rubric](../toolkit/rubrics/ai-integrated-lesson-plan-rubric.md) and the [AI-TA review loop](../toolkit/process/ai-ta-review-loop.md).

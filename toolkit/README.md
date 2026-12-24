@@ -6,6 +6,9 @@
 
 ## 目录
 
+> **先从 [提示词库](prompt-library/README.md) 开始**：50 条按场景分类、可一键复制的提示词，覆盖备课、出题、反馈、给学生用、课堂活动、沟通和教研。
+
+
 | 类别 | 物料 | 来自 | 对应模式 |
 |---|---|---|---|
 | 学生指导 | [三封“导师式用法”指导邮件（含可复制提示词）](student-guidance/uai-three-emails.md) | ATC-018 | [P01](../patterns/P01-teach-usage-not-just-access.md) |
@@ -49,7 +52,7 @@
 
 ## English summary
 
-Ready-to-use materials for teachers: prompt templates, student guidance messages, launch checklists, rubrics and team routines. Each item names the case it comes from.
+Start with the [prompt library](prompt-library/README.md): 50 copy-ready prompts by task. Ready-to-use materials for teachers: prompt templates, student guidance messages, launch checklists, rubrics and team routines. Each item names the case it comes from.
 
 - **[Source]** marks text quoted verbatim from the original publication, with page numbers. Copyright stays with the original authors or publisher.
 - **[Author-provided]** marks material shared by authors with permission.

@@ -16,7 +16,7 @@ hide:
 
 <!-- site:stats -->
 
-[从这里开始](guides/start-here.md){ .md-button .md-button--primary } [浏览全部案例](browse.md){ .md-button } [English](en/index.md){ .md-button }
+[提示词库：50 条拿来就用](toolkit/prompt-library/README.md){ .md-button .md-button--primary } [从这里开始](guides/start-here.md){ .md-button } [浏览全部案例](browse.md){ .md-button } [English](en/index.md){ .md-button }
 
 </div>
 
@@ -63,6 +63,14 @@ hide:
     用 AI 时的成绩不能说明学会了。哪些任务不用 AI、哪些任务放开用？
 
     [P05 撤掉 AI 再测一次](patterns/P05-test-without-ai.md) · [作业与评价改造指南](toolkit/assessment/assessment-redesign.md) · [课程 AI 使用说明](toolkit/policies/course-ai-use-statement.md)
+
+-   **选一个合适的模型**
+
+    ---
+
+    主流模型在教学法选择题上都接近满分，排行榜已经分不出高下。要用你自己学生的错误去测。
+
+    [模型评测](model-eval/README.md) · [30 分钟自测流程](model-eval/teacher-eval-protocol.md) · [攻破你的 AI 助手](toolkit/prompt-library/07-pd-reflection.md)
 
 -   **带同事、定学校规则**
 

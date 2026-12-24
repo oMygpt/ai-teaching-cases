@@ -32,7 +32,7 @@ Every case page has a **Tested without AI** row (Yes / No / N/A / Not disclosed)
 
 ## 4. How big was the effect?
 
-- Kraft (2020) offers benchmarks for causal studies with standardised achievement outcomes: **below 0.05 SD is small, 0.05–0.20 medium, and 0.20 or more large** ([*Educational Researcher*](https://doi.org/10.3102/0013189X20912798)).
+- Kraft (2020), drawing on 1,942 effect sizes from 747 RCTs, proposes benchmarks for causal studies of preK–12 interventions with student-achievement outcomes: **below 0.05 SD is small, 0.05 to under 0.20 medium, and 0.20 or more large**. They were built for schools, so use them only loosely for university courses ([*Educational Researcher*](https://doi.org/10.3102/0013189X20912798)).
 - Short researcher-designed tests usually show larger effects than standardised exams. For example, ATC-003 reports 0.73–1.3 SD on a two-week topic test, while ATC-008 reports +0.21 SD on regular term exams.
 - Check what a percentage is a percentage of: "practice scores +127%" and "pass rate +12 percentage points" are different kinds of number.
 - The EEF Toolkit converts effect sizes to months of progress. We do not.

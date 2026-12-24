@@ -6,7 +6,7 @@
 
 ## 为什么这样设计
 
-- 【出处】Gallup 与沃尔顿家族基金会 2025 年的调查中，68% 的教师说没有接受过学校或学区提供的 AI 培训；每周使用 AI 的教师自报平均每周节省 5.9 小时（[Gallup](https://news.gallup.com/poll/691967/three-teachers-weekly-saving-time.aspx)）。RAND 2025 年的调查建议，培训要讲清楚 AI 是**补充学习**而不是**替代学习**（[RAND RRA4180-1](https://www.rand.org/pubs/research_reports/RRA4180-1.html)）。
+- 【出处】Gallup 与沃尔顿家族基金会 2025 年的调查中，68% 的美国公立中小学教师在 2024–25 学年没有参加过学校或学区提供的 AI 培训，自学的（52%）多于接受学校培训的（31%）（[报告](https://static.waltonfamilyfoundation.org/df/fb/eba12807470a9402d7433cc47dba/teaching-for-tomorrow-unlocking-six-weeks-a-year-with-ai-report.pdf)）；每周使用 AI 的教师自报平均每周节省 5.9 小时（[Gallup](https://news.gallup.com/poll/691967/three-teachers-weekly-saving-time.aspx)）。RAND 2025 年的调查建议，培训要讲清楚 AI 是**补充学习**而不是**替代学习**（[RAND RRA4180-1](https://www.rand.org/pubs/research_reports/RRA4180-1.html)）。
 - 【出处】只发工具不够：ATC-001 中教师的使用量在 10 周内持续下降，ATC-019 中 44.4% 的学生从未使用。
 - 【推论】所以工作坊不讲“AI 是什么”，而是让老师们**读真实证据、亲手试、带走一个小计划**。
 
