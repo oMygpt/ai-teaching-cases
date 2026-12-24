@@ -47,7 +47,7 @@ followup:
   status: 未回访
   last_checked: null
   note: ""
-verified_date: 2026-12-22
+verified_date: 2026-12-23
 source_urls:
   - https://educationendowmentfoundation.org.uk/news/ai-tool-reduced-primary-teachers-lesson-planning-time-by-a-quarter-but-views-on-the-tool-were-mixed
   - https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/aila-teacher-choices-trial
@@ -58,7 +58,7 @@ tags:
   - 随机对照试验
   - 小学
   - 采纳率
-status: 待复核
+status: 已更新
 notion_page_id: "43e58c9276f7816d81e9f8ea27858094"
 ---
 
@@ -142,6 +142,7 @@ notion_page_id: "43e58c9276f7816d81e9f8ea27858094"
 - [Oak National Academy：Oak AI Experiments / Aila 介绍](https://labs.thenational.academy/)
 - 核查记录：2026-12-22 打开上述页面核对数字、引语与时间；新闻稿与 Oak 页面链接可访问（EEF 项目页对脚本访问有时返回 403，浏览器可打开）。
 - **关键数字定位**：
-  - 每周约 2.5 小时 vs 3 小时 19 分钟、节省约 49 分钟、24%、76%、81%、“不到五分之一”：EEF 新闻稿（2026-10-06）正文。待人工核对：EEF 站点在 2026-12-23 对脚本返回 403，未能重新打开；二手报道 EdTech Innovation Hub 与“10 周、2025 年秋季、Year 3–6、76%、约 2.5 vs 3.3 小时”一致。
-  - 464 名教师、108 所学校：待人工核对。2026-12-23 的搜索引擎摘要显示 EEF 项目页写有“86 所学校、为期三个月”，与本卡数字不一致，需在浏览器中打开 EEF 项目页或评估报告确认。
-- 核查记录（v3 回填）：2026-12-23 重新获取原始出处，逐项定位关键数字，并为教学设计要点标注【出处】/【推论】。标“待人工核对”的条目未能在原文中重新确认。
+  - 每周约 2.5 小时 vs 3 小时 19 分钟、节省约 49 分钟、24%、76%、81%、“不到五分之一”：EEF 新闻稿（2026-10-06）正文；EEF 项目页正文与评估报告（2026-10-05 上传）执行摘要一致（评估报告写作 2.51 小时 vs 3.32 小时）。已人工核对（2026-12-23）。
+  - 464 名教师、108 所学校：已人工核对（2026-12-23），准确。EEF 新闻稿：“a randomised controlled trial involving 464 teachers in 108 schools”；评估报告执行摘要：“randomly allocated 464 teachers from 108 schools”；报告表 11：随机分组 464 名（Aila 组 232、非 Aila 组 232），进入主要分析 416 名。EEF 项目页顶部信息栏确有“Schools: 86”，但同一页面正文写“The evaluation included data from 416 teachers from 108 primary schools across England”，与报告一致；“86”在评估报告和研究计划中均未作为学校数出现，判断为项目页信息栏的数据问题，不影响本卡。口径说明：464 名、108 所是随机分组时的样本，主要分析样本为 416 名教师（流失 48 名，10.3%）。
+- 核查记录（v3 回填）：2026-12-23 重新获取原始出处，逐项定位关键数字，并为教学设计要点标注【出处】/【推论】。
+- 人工核对记录：2026-12-23 重新打开 EEF 新闻稿、EEF 项目页，并下载[评估报告 PDF](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/aila-lesson-planning_teacher-choices_evaluation-report.pdf)，原先标“待人工核对”的条目均已确认，数字不变。

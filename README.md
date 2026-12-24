@@ -12,10 +12,12 @@
 
 | 我想…… | 去哪里 |
 |---|---|
+| 不知道从哪儿看起 | [从这里开始](guides/start-here.md)：按身份（新手、已在用、教研组长、学校管理者、师范教育者、研究者）给出阅读路径 |
 | 5 分钟看懂一个案例 | 每张案例卡最上面的**教师速读卡**：做了什么、效果如何、我可以怎么试、需要准备、最大的坑 |
 | 按条件找案例 | [案例浏览](https://omygpt.github.io/ai-teaching-cases/browse.html)（学段、学科、证据强度、免费可复现、撤掉 AI 测过……）或 [案例索引](INDEX.md) |
 | 知道哪些做法反复有效 | [教学模式](patterns/README.md)：把多个案例放在一起看，哪些做法在不同地方都有效、在哪里失效 |
-| 直接拿走能用的东西 | [工具包](toolkit/README.md)：提示词模板、发给学生的指导语、上线检查清单、评分量规 |
+| 直接拿走能用的东西 | [工具包](toolkit/README.md)：提示词模板、学生指导语、AI 素养第一课、课程 AI 使用说明、作业与评价改造、家长信、选型清单、教研工作坊包 |
+| 按学科或用途看、看别人踩过的坑 | [专题](https://omygpt.github.io/ai-teaching-cases/topics/index.html) · [避坑清单](https://omygpt.github.io/ai-teaching-cases/pitfalls.html) · [怎么读懂证据](guides/reading-evidence.md) |
 | 分享我自己的尝试 | [实践笔记](practice-notes/README.md)，没成功的也欢迎 |
 
 ## 六个教学模式
@@ -56,7 +58,9 @@
 ai-teaching-cases/
 ├── cases/                 案例卡（k12/、higher-ed/、lifelong/）
 ├── patterns/              跨案例教学模式（中英文）与开放问题
-├── toolkit/               提示词、学生指导语、清单、量规、教研流程
+├── toolkit/               提示词、学生指导语、清单、量规、教案、规则模板、教研流程
+├── guides/                从这里开始、怎么读懂证据、术语表、常见问题
+├── web/                   网站首页模板（只用于网站）
 ├── practice-notes/        一线教师实践笔记（未经实证）
 ├── research-digest/       研究速递
 ├── translations/          其他语言版本（试点：西班牙语、土耳其语、日语）

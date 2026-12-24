@@ -14,6 +14,8 @@ Case write-ups are in Chinese. **Every case opens with an English Teacher Quick 
 
 | I want to… | Go to |
 |---|---|
+| Not sure where to begin | [Start here](guides/start-here.en.md): reading paths by role |
+| See topics, pitfalls and how to judge evidence | [Topics](https://omygpt.github.io/ai-teaching-cases/en/topics.html) · [Pitfall digest](https://omygpt.github.io/ai-teaching-cases/en/pitfalls.html) · [How to read the evidence](guides/reading-evidence.en.md) |
 | Understand a case in five minutes | The **Teacher Quick Card** at the top of every case: what they did, what happened, try it yourself, what you need, biggest pitfall |
 | Find cases by stage, subject or evidence | [Browse cases](https://omygpt.github.io/ai-teaching-cases/en/browse.html) or the [English index](INDEX.en.md) |
 | See which practices work across settings | [Teaching patterns](patterns/README.md#teaching-patterns) |

@@ -48,7 +48,7 @@ followup:
   status: 未回访
   last_checked: null
   note: ""
-verified_date: 2026-12-22
+verified_date: 2026-12-23
 source_urls:
   - https://doi.org/10.1109/ACCESS.2026.3756639
   - https://www.nagaokaut.ac.jp/e/news/riac/20261217_4890.html
@@ -59,7 +59,7 @@ tags:
   - 人机协同审核
   - 语音合成
   - 高中
-status: 待复核
+status: 已更新
 notion_page_id: "43e58c9276f781d68a52fb77ccee6837"
 ---
 
@@ -136,5 +136,6 @@ notion_page_id: "43e58c9276f781d68a52fb77ccee6837"
 - 核查记录：2026-12-22 查阅 IEEE Access 开放获取全文与大学官方新闻稿，核对日期、样本量（N=245、229、206、≤183）、工具栈（Claude 3.5 Sonnet + Marp + Gemini TTS）、三节视频时长及 RQ1–RQ3 统计结果。
 - **关键数字定位**：
   - 245 名高中生、准实验、三种视频形态、4 项核心指标无显著差异且等效边界 ±0.5 分、12 项中 9 项无差异、对话模式信心更高但音质更低且外在认知负荷更高、7 项审核标准、算例内部矛盾在交付前被修正、仅为学生自评且三节课内容/顺序/时长不同、单校样本：长冈技术科学大学新闻稿（2026-12-17）正文。
-  - Kendall 协调系数 ≤ 0.011、r = +0.130 / −0.182 / +0.171、问卷 N = 229 / 206 / ≤183、单人 TTS 视频 41 分 47 秒、三节课日期：待人工核对（IEEE Xplore 在 2026-12-23 拒绝脚本访问，未能重新打开论文全文）。
-- 核查记录（v3 回填）：2026-12-23 重新获取原始出处，逐项定位关键数字，并为教学设计要点标注【出处】/【推论】。标“待人工核对”的条目未能在原文中重新确认。
+  - Kendall 协调系数 ≤ 0.011、r = +0.130 / −0.182 / +0.171、问卷 N = 229 / 206 / ≤183、单人 TTS 视频 41 分 47 秒、三节课日期：已人工核对（2026-12-23），准确。依据 IEEE Access 正式发表版 PDF（arnumber 11810626，另与 arXiv:2607.12235 对照）：三节课日期“May 21, 2025 / June 25, 2025 / July 23, 2025”（第 III 节）；“The running times of the three videos were 20 min 17 s (instructor voice), 41 min 47 s (single TTS), and 22 min 14 s (dialogue TTS)”；问卷“yielding 229 (response rate 93.5%) and 206 (response rate 84.1%) valid responses”；分析框架“within-subject core analysis … (direct comparison by the same respondents, N ≤ 183)”，表 5 各指标 N 为 182、183、183、183；RQ1“Kendall’s coefficient of concordance … did not exceed .011 on any metric”，表 5 的 W 为 .001、.005、.004、.011；RQ2 表 6 及正文：信心 r = +.130、音质 r = −.182、外在认知负荷 r = +.171。
+- 核查记录（v3 回填）：2026-12-23 重新获取原始出处，逐项定位关键数字，并为教学设计要点标注【出处】/【推论】。
+- 人工核对记录：2026-12-23 取得 IEEE Access 正式发表版全文 PDF 并逐项定位，原先标“待人工核对”的条目均已确认，数字不变。

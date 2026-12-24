@@ -60,7 +60,7 @@
     "last_checked": null,
     "note": ""
    },
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-23",
    "source_urls": [
     "https://educationendowmentfoundation.org.uk/news/ai-tool-reduced-primary-teachers-lesson-planning-time-by-a-quarter-but-views-on-the-tool-were-mixed",
     "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/aila-teacher-choices-trial",
@@ -73,7 +73,7 @@
     "小学",
     "采纳率"
    ],
-   "status": "待复核",
+   "status": "已更新",
    "evidence_score": 5,
    "quick_card_zh": {
     "做了什么": "英格兰 KS2 小学教师用 Oak National Academy 免费的 AI 备课助手 Aila 从零备课，一次生成教案、幻灯片、小测和练习纸；EEF 委托 NFER 做了 10 周的随机对照评估。",
@@ -89,7 +89,7 @@
     "What you need": "A teacher account, a curriculum or resource base you trust (Aila is aligned to England's national curriculum), and time to review every output.",
     "Biggest pitfall": "Handing teachers a tool does not create lasting use; usage kept falling over the 10 weeks."
    },
-   "followup_due": "2027-12-22",
+   "followup_due": "2027-12-23",
    "path": "cases/k12/001-uk-eef-aila-lesson-planning-rct.md",
    "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/k12/001-uk-eef-aila-lesson-planning-rct.md",
    "en": {
@@ -900,7 +900,8 @@
    "verified_date": "2026-12-23",
    "source_urls": [
     "https://arxiv.org/abs/2409.03512",
-    "https://learning.tsinghua.edu.cn/"
+    "https://learning.tsinghua.edu.cn/",
+    "https://learning.tsinghua.edu.cn/xxyfzxm/aitown/maic.htm"
    ],
    "tags": [
     "多智能体课堂",
@@ -910,7 +911,7 @@
     "在线课程",
     "学习分析"
    ],
-   "status": "待复核",
+   "status": "已更新",
    "evidence_score": 2,
    "quick_card_zh": {
     "做了什么": "清华大学在 MAIC 平台上开了两门由 AI 教师、AI 助教和四类性格各异的 AI 学伴共同授课的课程；教师只需上传课件并校对系统生成的教学脚本，500 多名学生志愿者参加了三个多月。",
@@ -1408,7 +1409,7 @@
     "last_checked": null,
     "note": ""
    },
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-23",
    "source_urls": [
     "https://doi.org/10.1109/ACCESS.2026.3756639",
     "https://www.nagaokaut.ac.jp/e/news/riac/20261217_4890.html"
@@ -1421,7 +1422,7 @@
     "语音合成",
     "高中"
    ],
-   "status": "待复核",
+   "status": "已更新",
    "evidence_score": 3,
    "quick_card_zh": {
     "做了什么": "长冈技术科学大学团队用 Claude 3.5 Sonnet 把教材生成 Marp 幻灯片和讲稿，再用 Gemini TTS 合成语音视频课；第 1、2 阶段后各设一道教师审核关卡。一所县立高中的 245 名高一学生依次看了教师录音版、单人 TTS 版和“专家—新手”对话 TTS 版。",
@@ -1437,7 +1438,7 @@
     "What you need": "Access to an LLM and a TTS service, a fixed layout and script template, and time for review and a test listen.",
     "Biggest pitfall": "AI worked examples can contradict themselves (all four shops \"within a 10-minute walk\", then one listed at 15 minutes in the table). Without review you teach an error, and the \"dialogue\" format is not automatically better."
    },
-   "followup_due": "2027-12-22",
+   "followup_due": "2027-12-23",
    "path": "cases/k12/014-jp-nagaoka-llm-tts-lesson-video-system.md",
    "url": "https://github.com/oMygpt/ai-teaching-cases/blob/main/cases/k12/014-jp-nagaoka-llm-tts-lesson-video-system.md",
    "en": {

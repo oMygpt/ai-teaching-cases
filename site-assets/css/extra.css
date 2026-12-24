@@ -32,3 +32,35 @@
 }
 .atc-card h3 { margin-top: 0.6rem; font-size: 0.85rem; }
 .atc-meta, .atc-score { color: var(--md-default-fg-color--light); font-size: 0.7rem; margin: 0.2rem 0; }
+
+.atc-glance { margin: 0.3rem 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.atc-chip {
+  font-size: 0.65rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 1rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color--light);
+}
+.atc-chip.atc-good { border-color: var(--md-primary-fg-color); color: var(--md-primary-fg-color); }
+.atc-chip.atc-warn { border-color: #c77700; color: #c77700; }
+
+/* 首页 Home */
+.atc-hero { margin: 0.5rem 0 1.5rem; }
+.atc-hero p { font-size: 0.9rem; max-width: 42rem; }
+.atc-stats { color: var(--md-default-fg-color--light); }
+.md-typeset .grid.cards > ul > li, .md-typeset .grid > .card { padding: 0.6rem 0.9rem; }
+
+/* 案例页底部 Case footer */
+.atc-related { border-top: 1px solid var(--md-default-fg-color--lightest); margin-top: 2rem; padding-top: 0.5rem; }
+
+/* 打印：只留正文，方便“打印 / 存为 PDF”发给同事 Print: content only */
+@media print {
+  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-search, .md-top,
+  .md-source, .headerlink, .atc-controls, .md-content__button { display: none !important; }
+  .md-main__inner { margin: 0 !important; }
+  .md-content { max-width: 100% !important; margin: 0 !important; }
+  .md-typeset { font-size: 10.5pt; }
+  .md-typeset a { color: inherit; text-decoration: underline; }
+  .md-typeset table:not([class]) { font-size: 9pt; }
+  .atc-card, .md-typeset details, .md-typeset table { break-inside: avoid; }
+}

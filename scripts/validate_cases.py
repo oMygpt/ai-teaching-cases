@@ -234,7 +234,7 @@ def check_patterns(case_ids: set) -> list[tuple[str, list[str]]]:
 
 
 MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
-SKIP_DIRS = {".git", "site", "_site_src", "node_modules", ".venv", "templates"}
+SKIP_DIRS = {".git", "site", "_site_src", "node_modules", ".venv", "templates", "web"}  # web/ 是网站模板，链接按网站路径写
 
 
 def check_relative_links() -> list[tuple[str, list[str]]]:

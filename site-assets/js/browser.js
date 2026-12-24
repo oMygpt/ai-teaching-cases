@@ -9,7 +9,10 @@
       stage: "学段", ai_role: "AI 角色", subject_area: "学科", cost: "成本", minScore: "证据强度至少",
       tested: "只看撤掉 AI 后测过的", teacher: "只看任课教师实施的", reset: "清除筛选",
       score: "证据强度", open: "阅读全文", happened: "效果如何", tryit: "我可以怎么试", pitfall: "最大的坑",
-      kHappened: "效果如何", kTry: "我可以怎么试", kPitfall: "最大的坑"
+      kHappened: "效果如何", kTry: "我可以怎么试", kPitfall: "最大的坑",
+      cCost: "成本", cPrep: "教师准备", cTested: "撤掉 AI 测过",
+      costMap: { "免费工具即可复现": "免费", "需付费订阅或商业产品": "付费", "需机构平台或定制开发": "需平台", "出处未披露": "未披露" },
+      prepMap: { "低": "少", "中": "中", "高": "多" }
     },
     en: {
       search: "Search title, subject, country, tags…", all: "All", count: "{n} cases", none: "No matching cases",
@@ -17,7 +20,10 @@
       tested: "Tested without AI only", teacher: "Classroom-teacher implemented only", reset: "Clear filters",
       score: "Evidence", open: "Read the case (Chinese, with English quick card)", happened: "What happened",
       tryit: "Try it yourself", pitfall: "Biggest pitfall",
-      kHappened: "What happened", kTry: "Try it yourself", kPitfall: "Biggest pitfall"
+      kHappened: "What happened", kTry: "Try it yourself", kPitfall: "Biggest pitfall",
+      cCost: "Cost", cPrep: "Teacher prep", cTested: "Tested without AI",
+      costMap: { "免费工具即可复现": "Free", "需付费订阅或商业产品": "Paid", "需机构平台或定制开发": "Platform", "出处未披露": "n/d" },
+      prepMap: { "低": "Low", "中": "Medium", "高": "High" }
     }
   };
   var TEACHER = ["任课教师", "研究团队设计、教师实施"];
@@ -107,6 +113,21 @@
       return true;
     }
 
+    // EEF 式速览标识：成本、教师准备量、是否撤掉 AI 测过
+    function chip(name, value, cls) {
+      return el("span", { "class": "atc-chip " + (cls || ""), text: name + " " + value });
+    }
+    function glance(c) {
+      var pr = c.practicality || {}, ed = c.evidence_detail || {};
+      var tested = ed.tested_without_ai || "";
+      var testedText = en ? ((c.en || {}).tested_without_ai || tested) : tested;
+      return el("p", { "class": "atc-glance" }, [
+        chip(t.cCost, t.costMap[pr.cost_access] || pr.cost_access || "–", pr.cost_access === "免费工具即可复现" ? "atc-good" : ""),
+        chip(t.cPrep, t.prepMap[pr.teacher_prep] || pr.teacher_prep || "–", pr.teacher_prep === "低" ? "atc-good" : ""),
+        chip(t.cTested, testedText || "–", tested === "是" ? "atc-good" : (tested === "否" ? "atc-warn" : ""))
+      ]);
+    }
+
     function card(c) {
       var qc = en ? c.quick_card_en : c.quick_card_zh;
       var href = siteRoot + c.path.replace(/\.md$/, ".html");
@@ -117,6 +138,7 @@
         el("h3", {}, [el("a", { href: href, text: c.id + " " + (en ? c.title_en : c.title) })]),
         el("p", { "class": "atc-meta", text: meta }),
         el("p", { "class": "atc-score", text: t.score + " " + dots + " " + score + "/5 · " + label(c, "evidence_level") }),
+        glance(c),
         el("p", {}, [el("strong", { text: t.happened + ": " }), document.createTextNode(pick(qc, t.kHappened))]),
         el("p", {}, [el("strong", { text: t.tryit + ": " }), document.createTextNode(pick(qc, t.kTry))]),
         el("p", {}, [el("strong", { text: t.pitfall + ": " }), document.createTextNode(pick(qc, t.kPitfall))]),

@@ -5,7 +5,7 @@
 - 案例总数：**19**（随机对照试验 9 条）；模式页 **6** 个
 - 学段分布：K12 5、高校 11、终身学习 3
 - 覆盖国家/地区：**14** 个（中国 3、土耳其 1、尼日利亚 1、德国 1、新加坡 1、日本 1、智利 1、泰国 1、澳大利亚 1、美国 3、英国 1、荷兰 1、菲律宾 1、跨国（146 个国家） 1、韩国 1）
-- 用免费工具即可复现：9 条；待复核：3 条
+- 用免费工具即可复现：9 条；待复核：0 条
 - **证据强度**（0–5，●越多越可靠）是编者的启发式评分，算法见 [SCHEMA.md 第 5 节](SCHEMA.md#5-证据强度05编者启发式评分)。
 
 ## 教学模式（跨案例综合）
@@ -159,9 +159,7 @@
 
 这些案例的部分数字暂时无法在原文中重新确认，详见各卡“关键数字定位”中标“待人工核对”的条目。
 
-- [ATC-001](cases/k12/001-uk-eef-aila-lesson-planning-rct.md) 英国 Oak National Academy 的 AI 备课助手 Aila：E…
-- [ATC-009](cases/higher-ed/009-cn-tsinghua-maic-multi-agent-classroom.md) 清华大学 MAIC 多智能体课堂：AI 教师、AI 助教与 AI 学伴共同授课，…
-- [ATC-014](cases/k12/014-jp-nagaoka-llm-tts-lesson-video-system.md) 日本长冈技术科学大学半自动 AI 课程视频生成系统：245 名高中生自评显示 T…
+（无）
 
 ## 回访计划
 
@@ -169,8 +167,7 @@
 
 | 编号 | 回访状态 | 到期日 |
 |---|---|---|
-| [ATC-001](cases/k12/001-uk-eef-aila-lesson-planning-rct.md) | 未回访 | 2027-12-22 |
-| [ATC-014](cases/k12/014-jp-nagaoka-llm-tts-lesson-video-system.md) | 未回访 | 2027-12-22 |
+| [ATC-001](cases/k12/001-uk-eef-aila-lesson-planning-rct.md) | 未回访 | 2027-12-23 |
 | [ATC-002](cases/k12/002-sg-northoaks-primary-sls-ai-assistants.md) | 未回访 | 2027-12-23 |
 | [ATC-003](cases/higher-ed/003-us-harvard-ps2-ai-tutor-rct.md) | 未回访 | 2027-12-23 |
 | [ATC-004](cases/higher-ed/004-au-sydney-biology-cogniti-agents.md) | 未回访 | 2027-12-23 |
@@ -183,6 +180,7 @@
 | [ATC-011](cases/higher-ed/011-de-munster-llm-patient-simulation-feedback-rct.md) | 未回访 | 2027-12-23 |
 | [ATC-012](cases/higher-ed/012-nl-graduate-programming-llm-substitutive-use.md) | 未回访 | 2027-12-23 |
 | [ATC-013](cases/lifelong/013-global-stanford-code-in-place-gpt4-rct.md) | 未回访 | 2027-12-23 |
+| [ATC-014](cases/k12/014-jp-nagaoka-llm-tts-lesson-video-system.md) | 未回访 | 2027-12-23 |
 | [ATC-015](cases/higher-ed/015-kr-pusan-5e-earth-science-lesson-planning.md) | 未回访 | 2027-12-23 |
 | [ATC-016](cases/higher-ed/016-cn-music-teacher-education-genai-lesson-planning.md) | 未回访 | 2027-12-23 |
 | [ATC-017](cases/higher-ed/017-ph-preservice-filipino-lesson-plan-experiment.md) | 未回访 | 2027-12-23 |

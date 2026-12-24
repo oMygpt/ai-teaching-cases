@@ -14,9 +14,12 @@ use_directory_urls: false
 theme:
   name: material
   language: zh
+  # 不从 Google Fonts 加载字体（隐私；也便于中国大陆访问），使用系统字体
+  font: false
   features:
     - navigation.sections
     - navigation.top
+    - navigation.footer
     - navigation.instant
     - search.highlight
     - content.code.copy
@@ -39,6 +42,8 @@ plugins:
       lang:
         - zh
         - en
+  # 案例卡 frontmatter 里的 tags 显示在标题下方，并汇总到 tags.md
+  - tags
 
 markdown_extensions:
   - tables

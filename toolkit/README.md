@@ -17,6 +17,14 @@
 | 量规 | [AI 融合教案评分量规（六维）](rubrics/ai-integrated-lesson-plan-rubric.md) | ATC-016 | [P04](../patterns/P04-ai-drafts-teacher-localizes.md) |
 | 流程 | [AI 助教同行盲评改进循环](process/ai-ta-review-loop.md) | ATC-006 | [P02](../patterns/P02-guardrailed-tutor-hints-not-answers.md)、[P06](../patterns/P06-chat-logs-as-learning-data.md) |
 | 流程 | [每周对话记录抽查流程](process/chat-log-review-routine.md) | ATC-004、006、007、019 | [P06](../patterns/P06-chat-logs-as-learning-data.md) |
+| 课堂 | [AI 素养第一课：AI 会错，要会核对（40 分钟教案）](lessons/ai-literacy-first-lesson.md) | ATC-002、007、012、018 | [P01](../patterns/P01-teach-usage-not-just-access.md)、[P02](../patterns/P02-guardrailed-tutor-hints-not-answers.md) |
+| 规则 | [课程 AI 使用说明模板（三档）](policies/course-ai-use-statement.md) | ATC-007、012、018、004；悉尼大学两轨评估 | [P01](../patterns/P01-teach-usage-not-just-access.md)、[P05](../patterns/P05-test-without-ai.md) |
+| 评价 | [作业与评价改造指南](assessment/assessment-redesign.md) | ATC-007、012、019、003、004、008；悉尼大学两轨评估 | [P05](../patterns/P05-test-without-ai.md) |
+| 沟通 | [给家长的一封信（中小学）](communication/parent-letter.md) | ATC-002、007、008 | [P01](../patterns/P01-teach-usage-not-just-access.md)、[P02](../patterns/P02-guardrailed-tutor-hints-not-answers.md) |
+| 清单 | [选择 AI 教学工具的检查清单（学校与教研组）](checklists/choosing-an-ai-tool.md) | ATC-007、004、008、001、013 等 | [P02](../patterns/P02-guardrailed-tutor-hints-not-answers.md)、[P05](../patterns/P05-test-without-ai.md) |
+| 教研 | [教研工作坊包（60 / 90 分钟）](pd/teacher-workshop-kit.md) | ATC-007、018、019、001 | 全部 |
+
+**按用途找**：上课用（提示词、学生指导、AI 素养第一课）· 定规矩（课程 AI 使用说明、作业与评价改造、家长信、选型清单）· 教研用（工作坊包、量规、对话记录抽查、AI 助教盲评）。
 
 ## 来源标注
 
