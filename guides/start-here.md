@@ -1,6 +1,6 @@
 # 从这里开始
 
-> [English](start-here.en.md)
+> [English](start-here.en.md) · 已经会用提示词了？看 [进阶路线与 5 题自测](roadmap.md)
 
 不同的人来这里，想找的东西不一样。选一个最接近你的身份，按顺序看三到五样东西就够了。
 

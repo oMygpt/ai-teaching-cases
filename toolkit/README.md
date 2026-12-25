@@ -6,7 +6,7 @@
 
 ## 目录
 
-> **先从 [提示词库](prompt-library/README.md) 开始**：50 条按场景分类、可一键复制的提示词，覆盖备课、出题、反馈、给学生用、课堂活动、沟通和教研。
+> **先从 [提示词库](prompt-library/README.md) 开始**：66 条可一键复制的提示词，覆盖备课、出题、反馈、给学生用、课堂活动、沟通、教研、分学科和差异化支持。
 
 
 | 类别 | 物料 | 来自 | 对应模式 |
@@ -52,7 +52,7 @@
 
 ## English summary
 
-Start with the [prompt library](prompt-library/README.md): 50 copy-ready prompts by task. Ready-to-use materials for teachers: prompt templates, student guidance messages, launch checklists, rubrics and team routines. Each item names the case it comes from.
+Start with the [prompt library](prompt-library/README.md): 66 copy-ready prompts by task and subject. Ready-to-use materials for teachers: prompt templates, student guidance messages, launch checklists, rubrics and team routines. Each item names the case it comes from.
 
 - **[Source]** marks text quoted verbatim from the original publication, with page numbers. Copyright stays with the original authors or publisher.
 - **[Author-provided]** marks material shared by authors with permission.

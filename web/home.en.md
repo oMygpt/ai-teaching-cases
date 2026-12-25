@@ -4,6 +4,7 @@ description: Source-verified AI teaching cases, cross-case patterns and a teache
 hide:
   - navigation
   - toc
+  - footer
 ---
 
 <!-- Site-only home template. Links are site paths relative to en/; comment markers starting with site: are filled by scripts/build_site.py. -->
@@ -16,13 +17,23 @@ Real classroom cases of teaching and learning with AI, each **verified line by l
 
 <!-- site:stats -->
 
-[Prompt library: 50 ready-to-use prompts](../toolkit/prompt-library/README.md){ .md-button .md-button--primary } [Start here](../guides/start-here.en.md){ .md-button } [Browse all cases](browse.md){ .md-button } [中文](../index.md){ .md-button }
+[中文](../index.md)
+
+[Prompts: search 66 ready-to-use](../toolkit/prompt-library/browse.md){ .md-button .md-button--primary } [Start here](../guides/start-here.en.md){ .md-button } [Browse all cases](browse.md){ .md-button }
 
 </div>
 
 ## I want to use AI to…
 
-<div class="grid cards" markdown>
+<div class="grid cards atc-home" markdown>
+
+-   **Get started**
+
+    ---
+
+    A reading path for your role, with something to try in 30 minutes.
+
+    [Start here](../guides/start-here.en.md) · [Prompt finder](../toolkit/prompt-library/browse.md) · [Next steps (Chinese)](../guides/roadmap.md)
 
 -   **Tutor students without handing out answers**
 
@@ -70,7 +81,7 @@ Real classroom cases of teaching and learning with AI, each **verified line by l
 
     Leading models now score 91–93% on pedagogy exam questions, so leaderboards no longer separate them. Test on your own students' mistakes.
 
-    [Model evaluation](../model-eval/README.md) · [Teacher protocol](../model-eval/teacher-eval-protocol.md)
+    [Model evaluation](../model-eval/README.md) · [Teacher protocol](../model-eval/teacher-eval-protocol.md) · [Score sheet](../model-eval/scoresheet.md)
 
 -   **Lead colleagues and set school rules**
 

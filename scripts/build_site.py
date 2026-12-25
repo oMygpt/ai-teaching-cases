@@ -72,6 +72,46 @@ LINK_RE = re.compile(r"(!?\[[^\]]*\]\()([^)\s]+)((?:\s+\"[^\"]*\")?\))")
 FENCE_RE = re.compile(r"^\s*```")
 
 
+PROMPT_DIR = "toolkit/prompt-library"
+
+
+def anchor(heading: str) -> str:
+    return re.sub(r"[^\w\- ]", "", heading.strip().lower()).replace(" ", "-")
+
+
+def load_prompts() -> list[dict]:
+    """把提示词库的 Markdown 解析成结构化数据，供网站的“提示词速查”页使用。Markdown 是唯一数据源。"""
+    out = []
+    for path in sorted((ROOT / PROMPT_DIR).glob("0*.md")):
+        text = path.read_text(encoding="utf-8")
+        category = re.sub(r"^[①-⑳]\s*", "", first_h1(text))
+        for sec in re.split(r"(?m)^(?=## PL-)", text)[1:]:
+            head = sec.split("\n", 1)[0][3:].strip()
+            pid, title = head.split(" ", 1)
+            meta = re.search(r"^- \*\*谁用\*\*：(.+)$", sec, re.M)
+            if not meta:
+                raise SystemExit(f"{path.name} {pid}：缺少“- **谁用**：…”一行")
+            fields = dict(who="", fit="", source="")
+            for i, part in enumerate(re.split(r" ?· \*\*(?=适用|来源)", meta.group(1))):
+                label, sep, value = part.partition("**：")
+                key = "who" if i == 0 else {"适用": "fit", "来源": "source"}[label]
+                value = part if i == 0 else value
+                fields[key] = re.sub(r"\[([^\]]+)\]\([^)]+\)|\*\*", lambda m: m.group(1) or "", value).strip()
+            main, _, details = sec.partition("<details")
+            zh = re.search(r"```text\n(.*?)\n```", main, re.S)
+            en = re.search(r"```text\n(.*?)\n```", details, re.S)
+            audience = [a for a, word in (("teacher", "老师"), ("teacher", "班主任"), ("student", "学生"))
+                        if word in re.sub(r"（[^）]*）", "", fields["who"])]
+            out.append({"id": pid, "title": title, "category": category, **fields,
+                        "audience": sorted(set(audience)) or ["teacher"],
+                        "zh": zh.group(1) if zh else "", "en": en.group(1) if en else "",
+                        "url": f"{path.stem}.html#{anchor(head)}"})
+    ids = [p["id"] for p in out]
+    if len(ids) != len(set(ids)):
+        raise SystemExit("提示词编号重复")
+    return out
+
+
 def collect() -> dict[str, str]:
     """返回 {仓库内路径: 网站内路径}。"""
     m: dict[str, str] = {}
@@ -234,6 +274,42 @@ def oneline(s: str, n: int = 0) -> str:
     return (s[: n - 1] + "…") if n and len(s) > n else s
 
 
+def lead(s: str, n: int) -> str:
+    """取开头的完整分句，避免把数字从中间截断。"""
+    out = ""
+    for part in re.split(r"(?<=[。；])", oneline(s)):
+        if out and len(out) + len(part) > n:
+            break
+        out += part
+    return out[:-1] + "。" if out.endswith("；") else out
+
+
+# 各页面属于进阶路线（guides/roadmap.md）的哪一阶段；页尾据此给出“下一步”
+ROADMAP = "guides/roadmap.md"
+STAGE_PAGES = {
+    1: ["toolkit/prompt-library/01-", "toolkit/prompt-library/02-", "toolkit/prompt-library/05-",
+        "toolkit/prompt-library/06-", "toolkit/prompts/phase-by-phase"],
+    2: ["toolkit/prompt-library/03-", "toolkit/prompt-library/04-", "toolkit/prompt-library/08-",
+        "toolkit/prompt-library/09-", "toolkit/student-guidance/", "toolkit/lessons/", "toolkit/assessment/",
+        "toolkit/policies/"],
+    3: ["toolkit/prompts/guardrailed", "toolkit/prompts/simulation", "toolkit/checklists/launching", "model-eval/"],
+    4: ["toolkit/process/", "toolkit/prompt-library/07-", "toolkit/rubrics/"],
+    5: ["toolkit/pd/", "toolkit/checklists/choosing", "toolkit/communication/"],
+}
+
+
+def next_step(src: str, dst: str) -> str:
+    stage = next((n for n, prefixes in STAGE_PAGES.items() if any(src.startswith(x) for x in prefixes)), None)
+    if stage is None:
+        return ""
+    heads = re.findall(r"(?m)^## (阶段 \d：.+)$", (ROOT / ROADMAP).read_text(encoding="utf-8"))
+    link = lambda n: f"[{heads[n - 1]}]({rel(ROADMAP, dst)}#{anchor(heads[n - 1])})"
+    text = f"这一页属于进阶路线的 {link(stage)}。"
+    if stage < len(heads):
+        text += f"做到之后，下一步是 {link(stage + 1)}。"
+    return f'\n<div class="atc-next" markdown>\n\n**下一步**：{text}\n\n</div>\n'
+
+
 def topic_pages(cases: list[dict]) -> list[dict]:
     """专题：按学科、学段、AI 用途。返回 [{kind, value, path, title, title_en, cases}]。"""
     out = []
@@ -252,7 +328,7 @@ def topic_pages(cases: list[dict]) -> list[dict]:
 def toolkit_items(mapping: dict[str, str]) -> list[dict]:
     items = []
     for src, dst in sorted(mapping.items()):
-        if src.startswith("toolkit/") and src.endswith(".md") and not src.endswith("README.md"):
+        if src.startswith("toolkit/") and src.endswith(".md") and not src.endswith(("README.md", "browse.md")):
             text = (ROOT / src).read_text(encoding="utf-8")
             h1 = first_h1(text) or Path(src).stem
             items.append({"path": dst, "title": h1, "short": short_title(h1), "ids": case_ids_in(text)})
@@ -434,12 +510,12 @@ def fill_home(text: str, lang: str, cases: list[dict], topics: list[dict], n_pat
         subjects = " · ".join(f"[{t['title']}]({rel(t['path'], dst)}) ({len(t['cases'])})" for t in subj)
     else:
         subjects = " · ".join(f"[{t['title_en']}]({rel('en/topics.md', dst)}#{t['slug']}) ({len(t['cases'])})" for t in subj)
-    latest = sorted(cases, key=lambda c: (str(c.get("verified_date")), c["id"]), reverse=True)[:6]
+    latest = sorted(cases, key=lambda c: (str(c.get("verified_date")), c["id"]), reverse=True)[:4]
     rows = []
     for c in latest:
         q = S.quick_card(c["_body"], lang)
         if zh:
-            rows.append(f"- **[{nav_title(c)}]({rel(c['_path'], dst)})**：{oneline(q.get('效果如何'), 90)}")
+            rows.append(f"- **[{nav_title(c)}]({rel(c['_path'], dst)})**：{lead(q.get('效果如何'), 70)}")
         else:
             rows.append(f"- **[{c['id']}]({rel(c['_path'], dst)})** {c.get('title_en')}")
     text = text.replace("<!-- site:stats -->", stats).replace("<!-- site:subjects -->", subjects)
@@ -487,11 +563,18 @@ def main() -> int:
             if fm_text and desc:
                 fm_text += "\ndescription: " + json.dumps(desc, ensure_ascii=False)
             text = (fm_text + "\n---\n" + body) if fm_text else body
+        footer = next_step(src, dst)
+        if footer:
+            text = text.rstrip() + "\n" + footer
         out.write_text(text, encoding="utf-8")
 
     for dst, text in generated.items():
         (OUT / dst).parent.mkdir(parents=True, exist_ok=True)
         (OUT / dst).write_text(text, encoding="utf-8")
+    prompts = load_prompts()
+    (OUT / "data").mkdir(parents=True, exist_ok=True)
+    (OUT / "data/prompts.json").write_text(json.dumps({"prompts": prompts}, ensure_ascii=False), encoding="utf-8")
+
     assets = ROOT / "site-assets"
     if assets.exists():
         shutil.copytree(assets, OUT / "assets", dirs_exist_ok=True)
@@ -523,7 +606,11 @@ def main() -> int:
     for t in tools:
         g = next((g for g, prefixes in TOOLKIT_GROUPS if any(t["path"].startswith(x) for x in prefixes)), "其他")
         tool_groups[g].append({t["short"]: t["path"]})
-    tool_groups["提示词库"].insert(0, page("提示词库总览", "toolkit/prompt-library/README.md"))
+    tool_groups["提示词库"] = [t for t in tool_groups["提示词库"]
+                          if not any(k in p for k in ("browse.md", "workflows.md") for p in t.values())]
+    tool_groups["提示词库"][:0] = [page("提示词库总览", "toolkit/prompt-library/README.md"),
+                              page("提示词速查（搜索与填空）", "toolkit/prompt-library/browse.md"),
+                              page("组合用法", "toolkit/prompt-library/workflows.md")]
     toolkit = [page("工具包总览", "toolkit/README.md")] + [section(g, items) for g, items in tool_groups.items()]
 
     def topic_nav(label):
@@ -536,7 +623,7 @@ def main() -> int:
 
     nav = [x for x in [
         page("首页", "index.md"),
-        page("从这里开始", "guides/start-here.md"),
+        section("从这里开始", [page("按身份找", "guides/start-here.md"), page("进阶路线与自测", "guides/roadmap.md")]),
         section("找案例", [page("案例浏览", "browse.md"), page("专题总览", "topics/index.md"),
                         topic_nav("学科"), topic_nav("学段"), topic_nav("AI 用途"),
                         page("标签", "tags.md"), page("案例索引", "cases-index.md"),
@@ -544,7 +631,9 @@ def main() -> int:
         section("教学模式", pattern_items),
         section("工具包", toolkit),
         section("模型评测", [page("怎么判断模型适不适合教学", "model-eval/README.md"),
-                         page("老师自己的模型评测", "model-eval/teacher-eval-protocol.md")]),
+                         page("老师自己的模型评测", "model-eval/teacher-eval-protocol.md"),
+                         page("学科测试题", "model-eval/test-bank.md"),
+                         page("在线评分表", "model-eval/scoresheet.md")]),
         section("读懂证据", [page("怎么读懂证据", "guides/reading-evidence.md"), page("术语表", "guides/glossary.md"),
                          page("常见问题", "guides/faq.md")]),
         section("参与", [page("参与贡献", "CONTRIBUTING.md"),

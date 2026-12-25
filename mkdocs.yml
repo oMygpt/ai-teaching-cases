@@ -17,6 +17,7 @@ theme:
   # 不从 Google Fonts 加载字体（隐私；也便于中国大陆访问），使用系统字体
   font: false
   features:
+    - navigation.tabs
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -65,6 +66,10 @@ extra_css:
   - assets/css/extra.css
 extra_javascript:
   - assets/js/browser.js
+  - assets/js/a11y.js
+  - assets/js/roadmap.js
+  - assets/js/prompts.js
+  - assets/js/scoresheet.js
 
 validation:
   omitted_files: warn

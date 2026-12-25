@@ -2,6 +2,14 @@
 
 > 每次发布的主要变化。案例卡的更正记录写在各自卡片的“核查记录”里，流程见 [审核与更正](docs/review-process.md)。
 
+## 2026-12-25 · 提示词与模型评测扩充
+
+- 新增 [进阶路线](guides/roadmap.md)：5 个阶段、5 题自测，工具包和评测页尾给出“下一步”。
+- 首页与全站：加顶部导航标签栏，提高颜色对比度，修正英文页语言标记。
+- 新增 [提示词速查页](toolkit/prompt-library/browse.md)：搜索、按类别和使用者筛选、填空后复制。
+- 提示词库从 50 条增加到 66 条：[分学科](toolkit/prompt-library/08-subjects.md) 10 条、[差异化支持与班级工作](toolkit/prompt-library/09-inclusion-class.md) 6 条；新增 5 套 [组合用法](toolkit/prompt-library/workflows.md)。新增条目没有经过实证检验。
+- 模型评测新增 [学科测试题](model-eval/test-bank.md)（5 套）、[在线评分表](model-eval/scoresheet.md)、8 项 2026 年研究的解读和“看评测先问五个问题”；评测流程加入可选的加强版施压话术。
+
 ## 2026-12-24 · 提示词库与模型评测
 
 - [提示词库](toolkit/prompt-library/README.md)：50 条可一键复制的提示词，分备课、出题与测评、反馈与批改、给学生用、课堂活动、沟通与事务、教研 7 类，中英双语。来源包括 Lilach 与 Ethan Mollick 的提示词库（CC BY 4.0）、Google LearnLM 系统指令示例（Apache 2.0）、ATC-018 原文提示词，以及依据本库案例编写的模板。

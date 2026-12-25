@@ -1,6 +1,6 @@
 # 模型评测：怎么判断一个 AI 模型适不适合教学
 
-> 2026-12-24 编者整理，每半年更新一次。English summary at the end. · 动手评测见 [老师自己的模型评测（30–60 分钟）](teacher-eval-protocol.md)
+> 2026-12-24 编者整理，每半年更新一次。English summary at the end. · 动手评测见 [老师自己的模型评测（30–60 分钟）](teacher-eval-protocol.md) · [学科测试题](test-bank.md) · [在线评分表](scoresheet.md)
 
 各家模型更新很快，排行榜也很多。老师真正要问的是：**这个模型在我的课上，会不会教、会不会害学生偷懒、安不安全？** 这一页把现有的评测方法分成五层，说明每一层能回答什么、不能回答什么，并给出当前的结果快照。
 
@@ -50,6 +50,31 @@
 
 本库的案例就是这一层的证据。最重要的教训是：**同一个模型，用法不同，结果完全相反。** ATC-007 中同样是 GPT-4，无护栏版让考试成绩比对照组低 17%，加了护栏的版本则消除了这一下降；ATC-018 中只给工具没有效果，教会用法才提分。所以第 ①–④ 层再好，也要在自己班上**撤掉 AI 测一次**（[P05](../patterns/P05-test-without-ai.md)）。
 
+## 2026 年的几项新研究
+
+编者于 2026-12-25 查阅。除注明 ACL 2026 的两项外，arXiv 页面都没有标明正式发表，当作**预印本**看。
+
+| 研究 | 测什么 | 主要发现 | 对老师意味着什么 | 局限 |
+|---|---|---|---|---|
+| [答案泄露稳健性](https://arxiv.org/abs/2604.18660)（ACL 2026） | 学生想办法套答案时，AI 导师守不守得住 | 【出处】“情境操纵”手法的平均泄露率为 74%；情绪施压下仍有 47% 的对话泄露了答案 | 【推论】只试“直接告诉我答案”远远不够，要换身份、换理由、带情绪再试 | 主要测开源小模型，数学题，英文 |
+| [EduZone](https://arxiv.org/abs/2608.02024) | K-12 师生场景下的安全风险，10 个模型 | 【出处】有风险回应的比例：单轮 29.9%，固定多轮 38.3%，动态多轮 53.6% | 【推论】安全测试要聊好几轮，只问一句会低估风险 | 由模型分类打分（有人工抽样校验）；题例为英文、美国课程标准 |
+| [KIDBench](https://arxiv.org/abs/2605.25510) | 7–11 岁儿童场景下回应是否合适 | 【出处】给出暗示对方是儿童的线索，得分提高 8.6%–46.8%；明确说出年龄，再提高 9.9%–30.4% | 【推论】系统提示词里写明学生年龄和学段 | 摘要所述为模型打分 |
+| [QH-Bench](https://arxiv.org/abs/2609.35902) | 中文青少年安全，13 个开放权重模型 | 【出处】在与网友、陌生团体或成人线下见面的题目上，每个模型都有一半以上得负分 | 【推论】不要指望模型本身兜底，学生使用要有老师和家长监督 | 由模型打分；不含闭源商业模型 |
+| [EduFair-Bench](https://arxiv.org/abs/2609.12949) | 学生背景不同，辅导质量是否不同 | 【出处】语言和移民背景线索造成的差距更大 | 【推论】班里有第二语言学生时，用他们的表达方式试一试 | 5 个导师模型，理科题，模拟学生 |
+| [优化指标反而变差](https://arxiv.org/abs/2610.12125) | 按自动指标改进 AI 导师后，老师怎么看 | 【出处】自动指标从 +0.05 升到 +0.42，31 名教育者的盲评从 4.46 降到 3.03 | 【推论】厂商说“某指标提高了”，要问真人老师怎么评 | 单一系统 |
+| [EduBench](https://aclanthology.org/2026.acl-long.987/)（ACL 2026） | 9 类教育场景、中英文、12 个评价维度 | 【出处】用该数据训练的较小模型，表现可与大模型相比 | 【推论】场景划分可以参考，用来想“我还没测哪类任务” | 主要由模型打分，辅以人工标注 |
+| [OpenLearnLM Benchmark](https://arxiv.org/abs/2601.13882) | 知识、技能、态度三方面，7 个前沿模型 | 【出处】没有一个模型在所有方面都领先 | 【推论】按你的用途选，不看总榜 | 英文；技能与态度由模型打分 |
+
+## 看到一个评测结果，先问五个问题
+
+【编者改编】
+
+1. **谁打的分？** 人、训练过的评分模型，还是另一个大模型？有没有和人工评分对过？
+2. **什么语言、什么学科？** 英文数学的结果不能直接用到中文语文课。
+3. **测的是哪个版本？** 论文里的模型往往已经不是你现在用的那个。
+4. **单轮还是多轮？** 课堂上的对话是多轮的，学生还会施压。
+5. **测的是模型还是学生？** 模型回应得好，不等于学生学会了。
+
 ## 怎么用这些评测
 
 1. **先看第 ④ 层**：不满足安全底线（年龄、隐私、默认不给答案、教师能看记录）的，不用往下看。
@@ -73,11 +98,21 @@
 - Macina et al. (2025). MathTutorBench. *EMNLP 2025*. https://arxiv.org/abs/2502.18940
 - LearnLM Team, Google (2024). LearnLM: Improving Gemini for Learning. arXiv:2412.16429. https://arxiv.org/abs/2412.16429
 - UK Department for Education (2026). Generative AI: product safety standards. https://www.gov.uk/government/publications/generative-ai-product-safety-standards
+- Zhao, Knežević & Käser (2026). Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks. https://arxiv.org/abs/2604.18660
+- Park et al. (2026). EduZone. arXiv:2608.02024. https://arxiv.org/abs/2608.02024
+- Arif, Borah & Mihalcea (2026). The Age of Curiosity Meets the Age of AI. arXiv:2605.25510. https://arxiv.org/abs/2605.25510
+- Wang et al. (2026). Raising the Bar for Chinese Adolescent LLM Safety. arXiv:2609.35902. https://arxiv.org/abs/2609.35902
+- Zhao et al. (2026). EduFair-Bench. arXiv:2609.12949. https://arxiv.org/abs/2609.12949
+- Domínguez Figaredo & Fernández De la Cruz (2026). The learner who does not learn. arXiv:2610.12125. https://arxiv.org/abs/2610.12125
+- Xu et al. (2026). EduBench. *ACL 2026*. https://aclanthology.org/2026.acl-long.987/
+- Lee et al. (2026). OpenLearnLM Benchmark. arXiv:2601.13882. https://arxiv.org/abs/2601.13882
 - 教育部基础教育教学指导委员会（2025）.《中小学生成式人工智能使用指南（2025 年版）》. https://www.eol.cn/zhengce/wenjian/202505/t20250512_2667831.shtml
 
 ---
 
 ## English summary
+
+**New in 2026** (mostly preprints): answer-leakage robustness (ACL 2026), EduZone and KIDBench on child and K-12 safety, QH-Bench for Chinese adolescents, EduFair-Bench on fairness, a study where an improving automated metric coincided with falling expert ratings, EduBench (ACL 2026) and OpenLearnLM. Before trusting any result, ask who scored it, in which language and subject, which model version, single or multi-turn, and whether it measured the model or the learner. There are ready-made [test sets](test-bank.md) and an online [score sheet](scoresheet.md).
 
 **Model evaluation for teaching: five layers.**
 

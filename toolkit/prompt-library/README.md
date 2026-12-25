@@ -1,6 +1,6 @@
 # 提示词库：老师拿来就能用
 
-> 共 50 条，按老师的工作场景分成 7 类。每条都可以一键复制，并写明来源、依据和用前要改的地方。English: each prompt has an English version, folded under it.
+> 共 66 条，按老师的工作场景分成 9 类。**[提示词速查页](browse.md)**可以搜索、填空后直接复制；[组合用法](workflows.md)把几条串成一件完整的事。每条都可以一键复制，并写明来源、依据和用前要改的地方。English: each prompt has an English version, folded under it.
 
 ## 先看这五条用法
 
@@ -21,6 +21,8 @@
 | [⑤ 课堂活动与思维训练](05-activities.md) | PL-40 学生当老师，教 AI · PL-41 唱反调 · PL-42 事前验尸 · PL-43 用故事检验概念 · PL-44 文本细读“四个 A” · PL-45 角色模拟 + 量表反馈 · PL-46 结对练习课的开场 · PL-47 辩论陪练 |
 | [⑥ 沟通与事务](06-communication.md) | PL-50 给家长的通知 · PL-51 学期评语（教师写要点，AI 只润色）· PL-52 会议纪要 · PL-53 活动方案 · PL-54 课程 AI 使用说明起草 |
 | [⑦ 教研与自我提升](07-pd-reflection.md) | PL-60 课后反思 · PL-61 设计你自己的 AI 助教 · PL-62 设计你自己的 AI 导师 · PL-63 试点计划 · PL-64 攻破你的 AI 助手 · PL-65 读一篇研究 |
+| [⑧ 分学科](08-subjects.md) | PL-70 数学一题讲透 · PL-71 理科情境引入 · PL-72 探究实验设计 · PL-73 语文阅读提问 · PL-74 作文修改教练 · PL-75 外语情境对话 · PL-76 辨析史料 · PL-77 编程调试 · PL-78 高校选题追问 · PL-79 项目式学习 |
+| [⑨ 差异化支持与班级工作](09-inclusion-class.md) | PL-80 易读版改写 · PL-81 特殊需要活动调整 · PL-82 拓展任务 · PL-83 家长沟通预演 · PL-84 主题班会 · PL-85 多语词汇支架 |
 
 ## 来源与许可
 
@@ -43,7 +45,7 @@
 
 ## English summary
 
-There are 50 copy-ready prompts in seven groups: lesson planning; questions and assessment; feedback; student-facing tutors; classroom activities; communication; and PD and reflection. Each prompt states its source, the evidence behind it, and what to change before use.
+There are 66 copy-ready prompts in nine groups: lesson planning; questions and assessment; feedback; student-facing tutors; classroom activities; communication; PD and reflection; subject-specific; and inclusion and class work. A [prompt finder](browse.md) offers search and fill-in-the-blanks on the website. Each prompt states its source, the evidence behind it, and what to change before use.
 
 **Five rules.**
 

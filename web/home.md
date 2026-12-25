@@ -4,6 +4,7 @@ description: 经过原文核实的全球 AI 辅助教学案例、教学模式与
 hide:
   - navigation
   - toc
+  - footer
 ---
 
 <!-- 网站首页模板（只用于网站）。链接写网站内路径；site: 开头的注释标记由 scripts/build_site.py 填充。 -->
@@ -16,13 +17,23 @@ hide:
 
 <!-- site:stats -->
 
-[提示词库：50 条拿来就用](toolkit/prompt-library/README.md){ .md-button .md-button--primary } [从这里开始](guides/start-here.md){ .md-button } [浏览全部案例](browse.md){ .md-button } [English](en/index.md){ .md-button }
+[English](en/index.md)
+
+[提示词：66 条搜索即用](toolkit/prompt-library/browse.md){ .md-button .md-button--primary } [从这里开始](guides/start-here.md){ .md-button } [浏览全部案例](browse.md){ .md-button }
 
 </div>
 
 ## 我想用 AI……
 
-<div class="grid cards" markdown>
+<div class="grid cards atc-home" markdown>
+
+-   **第一次用 AI**
+
+    ---
+
+    按你的身份给一条阅读路径，30 分钟内能读完并试一次。
+
+    [从这里开始](guides/start-here.md) · [进阶路线](guides/roadmap.md) · [常见问题](guides/faq.md)
 
 -   **辅导学生，又不让他们抄答案**
 
@@ -70,7 +81,7 @@ hide:
 
     主流模型在教学法选择题上都接近满分，排行榜已经分不出高下。要用你自己学生的错误去测。
 
-    [模型评测](model-eval/README.md) · [30 分钟自测流程](model-eval/teacher-eval-protocol.md) · [攻破你的 AI 助手](toolkit/prompt-library/07-pd-reflection.md)
+    [模型评测](model-eval/README.md) · [30 分钟自测流程](model-eval/teacher-eval-protocol.md) · [在线评分表](model-eval/scoresheet.md) · [攻破你的 AI 助手](toolkit/prompt-library/07-pd-reflection.md)
 
 -   **带同事、定学校规则**
 

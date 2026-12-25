@@ -64,3 +64,62 @@
   .md-typeset table:not([class]) { font-size: 9pt; }
   .atc-card, .md-typeset details, .md-typeset table { break-inside: avoid; }
 }
+
+/* 提示词速查 Prompt browser */
+.atc-list > [hidden] { display: none; }
+.md-typeset details.atc-prompt { margin: 0; font-size: 0.72rem; }
+.atc-prompt > summary .atc-chip { margin-left: 0.5rem; }
+.atc-fill { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.4rem 0.8rem; margin: 0.5rem 0; }
+.atc-fill label span { display: block; color: var(--md-default-fg-color--light); }
+.atc-fill .atc-wide { grid-column: 1 / -1; }
+.atc-fill input, .atc-fill textarea, .atc-score-input {
+  width: 100%;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.2rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+.md-typeset pre.atc-output {
+  white-space: pre-wrap;
+  background: var(--md-code-bg-color);
+  color: var(--md-code-fg-color);
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.2rem;
+  line-height: 1.6;
+}
+.atc-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+
+/* 评分表 Score sheet */
+.atc-sheet { overflow-x: auto; }
+.md-typeset .atc-sheet table { display: table; min-width: 100%; }
+.atc-sheet select { background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.atc-verdict-bad { color: #c77700; font-weight: 700; }
+.md-typeset pre.atc-output[hidden] { display: none; }
+
+/* 对比度：主题默认的 teal 在白底上约 3.7:1，低于 WCAG AA 的 4.5:1 */
+[data-md-color-primary="teal"] {
+  --md-primary-fg-color: #00695c;
+  --md-primary-fg-color--light: #00796b;
+  --md-primary-fg-color--dark: #004d40;
+  --md-typeset-a-color: #00695c;
+}
+[data-md-color-scheme="slate"][data-md-color-primary="teal"] { --md-typeset-a-color: #4db6ac; }
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary) { color: #4db6ac; border-color: #4db6ac; }
+[data-md-color-scheme="default"] { --md-default-fg-color--light: rgba(0, 0, 0, 0.66); }
+/* 正文里的链接不能只靠颜色区分 */
+.md-typeset p a:not(.md-button):not(.headerlink), .md-typeset li a:not(.headerlink) { text-decoration: underline; text-underline-offset: 0.15em; }
+/* 首页 8 张卡片：宽屏 4 列，中屏 2 列，手机 1 列 */
+@media screen and (min-width: 60em) { .md-typeset .atc-home.grid { grid-template-columns: repeat(4, 1fr); } }
+@media screen and (min-width: 40em) and (max-width: 59.99em) { .md-typeset .atc-home.grid { grid-template-columns: repeat(2, 1fr); } }
+/* 标签栏未选中项和页脚版权行默认半透明，对比度不够 */
+.md-tabs__link { opacity: 1; }
+.md-tabs__item--active .md-tabs__link { font-weight: 700; text-decoration: underline; text-underline-offset: 0.35em; }
+.md-footer-meta .md-copyright, .md-footer-meta .md-copyright__highlight { color: rgba(255, 255, 255, 0.78); }
+.md-footer-meta .md-copyright a { color: #fff; }
+
+/* 进阶路线自测 */
+.atc-quiz fieldset { border: 0; padding: 0; margin: 0 0 0.6rem; }
+.atc-quiz label { margin-right: 1.2rem; }
+.atc-result { font-weight: 700; }
+.atc-next { border-top: 1px solid var(--md-default-fg-color--lightest); margin-top: 2rem; padding-top: 0.5rem; }
