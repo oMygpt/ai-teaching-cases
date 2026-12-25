@@ -2,7 +2,7 @@
 # 构建：python3 scripts/build_site.py && mkdocs build -f mkdocs.gen.yml --strict
 site_name: 全球 AI 辅助教学案例库 · AI Teaching Cases
 site_description: 经过原文核实的全球 AI 辅助教学案例、教学模式与教师工具包 / Source-verified AI teaching cases, patterns and a teacher toolkit
-site_url: https://omygpt.github.io/ai-teaching-cases/
+site_url: https://aiedu.chunlin.ch/
 repo_url: https://github.com/oMygpt/ai-teaching-cases
 repo_name: oMygpt/ai-teaching-cases
 edit_uri: ""

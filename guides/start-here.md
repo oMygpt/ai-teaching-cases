@@ -23,7 +23,7 @@
 2. [AI 素养第一课](../toolkit/lessons/ai-literacy-first-lesson.md)：一节 40 分钟、任何学科都能上的课。
 3. [三封“导师式用法”指导邮件](../toolkit/student-guidance/uai-three-emails.md)：三条可以直接发给学生的提示词。
 4. [上线 AI 学习工具前的检查清单](../toolkit/checklists/launching-an-ai-tool.md)：第一次让学生用之前过一遍。
-5. 在 [案例浏览](https://omygpt.github.io/ai-teaching-cases/browse.html) 里勾选“免费工具即可复现”，找一个和你学段相近的案例。
+5. 在 [案例浏览](https://aiedu.chunlin.ch/browse.html) 里勾选“免费工具即可复现”，找一个和你学段相近的案例。
 
 ### 我已经在课上用 AI
 
@@ -49,7 +49,7 @@
 
 ### 我在师范院校培养教师
 
-1. [教师教育专题](https://omygpt.github.io/ai-teaching-cases/topics/subject-teacher-education.html)：韩国、中国、菲律宾三个职前教师备课案例。
+1. [教师教育专题](https://aiedu.chunlin.ch/topics/subject-teacher-education.html)：韩国、中国、菲律宾三个职前教师备课案例。
 2. [P04 AI 出初稿，教师做本土化与把关](../patterns/P04-ai-drafts-teacher-localizes.md)。
 3. [AI 融合教案评分量规](../toolkit/rubrics/ai-integrated-lesson-plan-rubric.md)、[分环节备课提示词结构](../toolkit/prompts/phase-by-phase-lesson-planning.md)。
 4. [UNESCO 教师 AI 能力框架对应表](../docs/frameworks/unesco-ai-cft.md)：哪些能力已有案例，哪些还空着。
@@ -63,7 +63,7 @@
 
 ## 找不到你要的？
 
-- 按学科、学段或 AI 用途看：[专题](https://omygpt.github.io/ai-teaching-cases/topics/index.html)
-- 想知道别人在哪里翻过车：[避坑清单](https://omygpt.github.io/ai-teaching-cases/pitfalls.html)
+- 按学科、学段或 AI 用途看：[专题](https://aiedu.chunlin.ch/topics/index.html)
+- 想知道别人在哪里翻过车：[避坑清单](https://aiedu.chunlin.ch/pitfalls.html)
 - 术语看不懂：[术语表](glossary.md)
 - 其他问题：[常见问题](faq.md)，或 [提交问题](https://github.com/oMygpt/ai-teaching-cases/issues/new/choose)

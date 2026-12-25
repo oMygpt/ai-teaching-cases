@@ -20,4 +20,4 @@ git -c user.name=alonegg -c user.email=alonegg@users.noreply.github.com \
     commit -q -m "Deploy site from ${SHA}"
 git push -q -f "$REMOTE" gh-pages
 rm -rf "$TMP"
-echo "已发布 ${SHA} 到 gh-pages；约 1 分钟后在 https://omygpt.github.io/ai-teaching-cases/ 生效"
+echo "已发布 ${SHA} 到 gh-pages；约 1 分钟后在 https://aiedu.chunlin.ch/ 生效"

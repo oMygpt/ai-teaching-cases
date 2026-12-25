@@ -6,7 +6,7 @@
   - 网站首页来自 web/home.md、web/home.en.md（只用于网站）；README.md → overview.md（项目概览），
     INDEX.md → cases-index.md，英文版放在 en/ 下；
   - 重写相对链接：目标也在网站里就改成网站内的相对路径；不在网站里（脚本、表单 .yml 等）就改成 GitHub 链接；
-    指向本网站的绝对链接（https://omygpt.github.io/ai-teaching-cases/…）改成相对链接，便于本地预览和严格校验；
+    指向本网站的绝对链接（https://aiedu.chunlin.ch/…）改成相对链接，便于本地预览和严格校验；
   - 在每张案例卡标题下插入“案例速览”表，在卡片末尾插入“相关内容”（模式、工具、其他语言、专题、引用、纠错），
     并把速读卡“效果如何”写进页面描述；
   - 生成案例浏览页、专题页（按学科、学段、AI 用途）、避坑清单、标签页，以及首页上的统计、学科入口和最新案例；
@@ -36,7 +36,7 @@ ROOT = S.ROOT
 OUT = ROOT / "_site_src"
 GEN_CFG = ROOT / "mkdocs.gen.yml"
 REPO_URL = "https://github.com/oMygpt/ai-teaching-cases"
-SITE_URL = "https://omygpt.github.io/ai-teaching-cases/"
+SITE_URL = "https://aiedu.chunlin.ch/"
 
 # 进入网站的目录与单个文件（相对仓库根目录）
 INCLUDE_DIRS = ["cases", "patterns", "toolkit", "model-eval", "guides", "practice-notes", "research-digest", "translations",

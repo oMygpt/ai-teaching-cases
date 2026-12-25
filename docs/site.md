@@ -18,7 +18,7 @@ mkdocs build -f mkdocs.gen.yml --strict  # 构建到 site/，有失效链接时�
 
 - 把案例卡、模式页、工具包、实践笔记、研究速递、多语言版本、通讯、报告和部分 docs 复制进 `_site_src/`。
 - 网站首页来自只用于网站的模板 `web/home.md`、`web/home.en.md`（链接按网站路径写，统计、学科入口和最新案例由脚本填充）；`README.md` / `README.en.md` 成为“项目概览”页 `overview.html` / `en/overview.html`；`INDEX.md` / `INDEX.en.md` 成为案例索引页。
-- 仓库文档里指向本网站的绝对链接（`https://omygpt.github.io/ai-teaching-cases/…`）在网站里改成相对链接，所以 GitHub 上和网站上都能点。
+- 仓库文档里指向本网站的绝对链接（`https://aiedu.chunlin.ch/…`）在网站里改成相对链接，所以 GitHub 上和网站上都能点。
 - 重写相对链接：目标页面也在网站里，就改成网站内链接；不在网站里（脚本、表单配置等），就改成 GitHub 上的链接。
 - 每张案例卡标题下插入“案例速览”表：学段、国家、学科、AI 角色、证据、证据强度、是否撤掉 AI 测过、实施者、模型时代、成本、核查日期。
 - 生成**案例浏览**页（中文 `browse.html`、英文 `en/browse.html`）：读取 `data/cases.json`，可以按学段、AI 角色、学科、成本、证据强度筛选，可以只看撤掉 AI 测过的、只看任课教师实施的，并显示每个案例的速读卡。
@@ -29,7 +29,7 @@ mkdocs build -f mkdocs.gen.yml --strict  # 构建到 site/，有失效链接时�
 
 ## 部署
 
-网站发布在公开仓库 **oMygpt/ai-teaching-cases**：https://omygpt.github.io/ai-teaching-cases/
+网站发布在公开仓库 **oMygpt/ai-teaching-cases**：https://aiedu.chunlin.ch/
 
 - 内容用 `bash scripts/publish_to_org.sh` 从维护源仓库同步到公开仓库（见 [publishing.md](publishing.md)）。
 - 公开仓库每次 `main` 更新时，`.github/workflows/pages.yml` 自动构建并部署（Settings → Pages → Source 为 GitHub Actions）。这个工作流只在公开仓库运行。

@@ -15,7 +15,7 @@ Pick the role closest to yours and work through three to five items. Case write-
 
 ## By role
 
-**New to teaching with AI.** Start with the [first AI-literacy lesson](../toolkit/lessons/ai-literacy-first-lesson.md), the [three guidance emails](../toolkit/student-guidance/uai-three-emails.md) and the [launch checklist](../toolkit/checklists/launching-an-ai-tool.md). Then filter the [case browser](https://omygpt.github.io/ai-teaching-cases/en/browse.html) for "Free tools are enough".
+**New to teaching with AI.** Start with the [first AI-literacy lesson](../toolkit/lessons/ai-literacy-first-lesson.md), the [three guidance emails](../toolkit/student-guidance/uai-three-emails.md) and the [launch checklist](../toolkit/checklists/launching-an-ai-tool.md). Then filter the [case browser](https://aiedu.chunlin.ch/en/browse.html) for "Free tools are enough".
 
 **Already using AI in class.**
 
@@ -32,10 +32,10 @@ Pick the role closest to yours and work through three to five items. Case write-
 - For school rules, use the [parent letter](../toolkit/communication/parent-letter.md) and the [course AI-use statement](../toolkit/policies/course-ai-use-statement.md).
 - To judge vendor claims, read [How to read the evidence](reading-evidence.en.md).
 
-**Teacher educator.** See the [Teacher education topic](https://omygpt.github.io/ai-teaching-cases/topics/subject-teacher-education.html) (Korea, China, the Philippines) and [P04 AI drafts, teacher localises](../patterns/P04-ai-drafts-teacher-localizes.en.md). For lesson planning, use the [rubric](../toolkit/rubrics/ai-integrated-lesson-plan-rubric.md) and the [phase-by-phase planning prompts](../toolkit/prompts/phase-by-phase-lesson-planning.md). The [UNESCO AI CFT map](../docs/frameworks/unesco-ai-cft.md) shows which competencies have cases.
+**Teacher educator.** See the [Teacher education topic](https://aiedu.chunlin.ch/topics/subject-teacher-education.html) (Korea, China, the Philippines) and [P04 AI drafts, teacher localises](../patterns/P04-ai-drafts-teacher-localizes.en.md). For lesson planning, use the [rubric](../toolkit/rubrics/ai-integrated-lesson-plan-rubric.md) and the [phase-by-phase planning prompts](../toolkit/prompts/phase-by-phase-lesson-planning.md). The [UNESCO AI CFT map](../docs/frameworks/unesco-ai-cft.md) shows which competencies have cases.
 
 **Researcher.** See the [open questions](../patterns/open-questions.en.md), the [open data](../data/README.md) (CC BY 4.0), the [schema](../SCHEMA.md) and the [research digest](../research-digest/README.md).
 
 ## More
 
-Browse the [topics](https://omygpt.github.io/ai-teaching-cases/en/topics.html) or the [pitfall digest](https://omygpt.github.io/ai-teaching-cases/en/pitfalls.html). Look up terms in the [glossary](glossary.md) and the [FAQ](faq.md), or [open an issue](https://github.com/oMygpt/ai-teaching-cases/issues/new/choose).
+Browse the [topics](https://aiedu.chunlin.ch/en/topics.html) or the [pitfall digest](https://aiedu.chunlin.ch/en/pitfalls.html). Look up terms in the [glossary](glossary.md) and the [FAQ](faq.md), or [open an issue](https://github.com/oMygpt/ai-teaching-cases/issues/new/choose).
