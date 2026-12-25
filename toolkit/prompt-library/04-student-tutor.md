@@ -225,7 +225,7 @@ My question:
 ```text
 我今天学了[主题]。请不要先讲，先考我：
 1. 出 5 道小题（3 道选择题、2 道简答题），一次只出一道，等我回答
-2. 我答完一道，告诉我对不对；错了就用一两句话解释，再出一道类似的题让我再试一次
+2. 我答完一道，告诉我对不对；错了就用一两句话解释，再出一道类似的题让我再试一次；同一个知识点最多再试 2 次，仍然错就换一种方式讲清楚，记下来，进入下一题
 3. 5 道题做完后，告诉我哪些内容我已经记牢了、哪些还要复习
 4. 最后请我不看任何资料，用三句话总结今天学的内容
 ```
@@ -233,7 +233,7 @@ My question:
 <details markdown="1"><summary>English</summary>
 
 ```text
-Today I learned [topic]. Don't explain first — quiz me: (1) five short questions (three multiple-choice, two short-answer), one at a time, waiting for my answer; (2) after each, say if I'm right; if not, explain in one or two sentences and give me a similar question to retry; (3) after five, tell me what I've secured and what to review; (4) finally ask me to summarise today's lesson in three sentences without notes.
+Today I learned [topic]. Don't explain first — quiz me: (1) five short questions (three multiple-choice, two short-answer), one at a time, waiting for my answer; (2) after each, say if I'm right; if not, explain in one or two sentences and give me a similar question to retry (at most two retries per idea, then explain it a different way, note it and move on); (3) after five, tell me what I've secured and what to review; (4) finally ask me to summarise today's lesson in three sentences without notes.
 ```
 </details>
 

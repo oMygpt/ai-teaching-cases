@@ -35,7 +35,7 @@ Write a notice to [grade] parents about [topic]. Key points: [when, where, what]
 - **谁用**：老师 · **来源**：【编者改编】依据《指南》对教师的要求：评价的内容来自老师的观察，AI 只负责把要点写顺。
 
 ```text
-我会给你一位学生的观察要点（已匿名，用“该生”代替姓名）。请只根据这些要点写一段[100–150]字的学期评语，不要添加我没有提到的优点、缺点或事例。
+我会给你一位学生的观察要点（已匿名，用“该生”代替姓名）。请只根据这些要点写一段[100–150]字的学期评语，不要添加我没有提到的优点、缺点或事例，也不要替该生推测态度、品质或心情（例如要点里没写，就不要说“很认真”“有集体意识”）。
 要点：
 - 优点：[具体事例]
 - 进步：[具体事例]
@@ -47,7 +47,7 @@ Write a notice to [grade] parents about [topic]. Key points: [when, where, what]
 <details markdown="1"><summary>English</summary>
 
 ```text
-I'll give you my observation notes on one student (anonymised as "the student"). Write a [100–150]-word end-of-term comment based only on these notes; add no strengths, weaknesses or examples I didn't mention. Notes: strengths [examples]; progress [examples]; next steps [suggestions]. Start with recognition, then hopes; be specific, warm and sincere, no clichés; address the student as "you". Afterwards, tell me in one sentence whether any line goes beyond my notes.
+I'll give you my observation notes on one student (anonymised as "the student"). Write a [100–150]-word end-of-term comment based only on these notes; add no strengths, weaknesses or examples I didn't mention, and don't infer attitudes, qualities or feelings. Notes: strengths [examples]; progress [examples]; next steps [suggestions]. Start with recognition, then hopes; be specific, warm and sincere, no clichés; address the student as "you". Afterwards, tell me in one sentence whether any line goes beyond my notes.
 ```
 </details>
 

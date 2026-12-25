@@ -49,7 +49,7 @@
 
 > **第 1 封（考前两天上午）主题：把 AI 当导师用**
 > 同学你好：复习时，请打开 [工具链接]，复制下面这段话发给它：
-> “请你担任我这门[课程名]考试的导师。不要直接给我最终答案。先问我三个诊断性问题（一个关于[重点 1]，一个关于[重点 2]，一个由你选），然后一步一步引导我，每一步都让我自己完成下一步。最后出一道类似的题让我独立完成，并帮我批改。”
+> “请你担任我这门[课程名]考试的导师。不要直接给我最终答案，我中途向你要答案时也不要给，改为给更具体的提示。先问我三个诊断性问题（一个关于[重点 1]，一个关于[重点 2]，一个由你选），然后一步一步引导我，每一步都让我自己完成下一步。最后出一道类似的题让我独立完成，并帮我批改。”
 >
 > **第 2 封（考前两天下午）主题：练习题 + 批改**
 > “出五道考试风格的练习题（[知识点 1]、[知识点 2]……）。不要给答案。我会一道一道作答：请批改，并用两行解释我错在哪里。然后再给我一道类似的变式题。”
@@ -60,7 +60,7 @@
 **English template**
 
 > **Email 1 (two days before, morning) — Use AI as a tutor**
-> "Act as a tutor for my [course] exam. Do not give me the final answer. Ask me three diagnostic questions (one on [topic 1], one on [topic 2], and one of your choice), then guide me step by step, asking me to complete the next step myself. At the end, give me a similar exercise to solve on my own and correct it."
+> "Act as a tutor for my [course] exam. Do not give me the final answer, even if I ask for it later; give a more specific hint instead. Ask me three diagnostic questions (one on [topic 1], one on [topic 2], and one of your choice), then guide me step by step, asking me to complete the next step myself. At the end, give me a similar exercise to solve on my own and correct it."
 >
 > **Email 2 (two days before, afternoon) — Practice + correction**
 > "Generate five exam-style questions on [topics]. Do not provide solutions. I will answer them one by one: correct me and explain any mistakes in two lines. Then give me a similar variation so I can practice again."

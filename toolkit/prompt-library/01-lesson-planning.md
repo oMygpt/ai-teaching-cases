@@ -142,6 +142,7 @@ Original: Lilach & Ethan Mollick, "Active learning co-creator", [More Useful Thi
 我的学生是[地区]的[年级]学生，他们熟悉的生活场景有：[例如：县城、农村、家里开店、坐地铁上学、当地的节日或特产]。
 请把其中的例子、人名、情境改成我的学生熟悉的样子，但不要改变知识点、难度和数据关系。
 用表格列出：原来的内容 | 改写后 | 为什么这样改。
+人名用虚构的常见名字，不要用本班学生的真实姓名。
 如果某个情境改了以后会让题目的数学或科学关系不成立，请保留原样并说明。
 ```
 
@@ -150,7 +151,7 @@ Original: Lilach & Ethan Mollick, "Active learning co-creator", [More Useful Thi
 ```text
 Here is a [lesson plan / problem / reading]: [paste].
 My students are [grade] students in [place]; familiar contexts include [examples].
-Rewrite the examples, names and situations to fit my students without changing the concepts, difficulty or numerical relationships. Return a table: original | rewritten | why. If a change would break the mathematical or scientific relationship, keep the original and say so.
+Rewrite the examples, names and situations to fit my students without changing the concepts, difficulty or numerical relationships. Return a table: original | rewritten | why. Use invented common names, not the names of real students in my class. If a change would break the mathematical or scientific relationship, keep the original and say so.
 ```
 </details>
 
